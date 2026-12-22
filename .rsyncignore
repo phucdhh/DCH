@@ -4,3 +4,4 @@ node_modules
 *.pdf
 .env
 .playwright-mcp
+out/

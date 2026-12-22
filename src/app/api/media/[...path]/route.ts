@@ -11,6 +11,8 @@ const CONTENT_TYPES: Record<string, string> = {
   ".jpeg": "image/jpeg",
   ".mp3": "audio/mpeg",
   ".ogg": "audio/ogg",
+  ".opus": "audio/opus",
+  ".vtt": "text/vtt",
   ".wav": "audio/wav",
   ".mp4": "video/mp4",
   ".glb": "model/gltf-binary",
