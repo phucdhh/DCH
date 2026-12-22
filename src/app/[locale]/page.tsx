@@ -4,8 +4,9 @@ import { getDictionary } from "@/i18n";
 import { isLocale } from "@/i18n/config";
 import { prisma } from "@/lib/prisma";
 
-// Ảnh nhà dài Ê Đê (tư liệu tu-lieu) làm nền hero; lớp phủ mờ giữ chữ dễ đọc.
-const HERO_BG = "/api/media/tu-lieu/268-nha-dai-hero.webp";
+// Ảnh nhà dài Ê Đê (tư liệu tu-lieu, lật ngang) làm nền hero;
+// chỉ vùng chứa chữ bên trái được làm mờ, bên phải giữ ảnh rõ.
+const HERO_BG = "/api/media/tu-lieu/260-nha-dai-flip.webp";
 
 const spaceKeys = ["explore", "language", "notebook", "experience", "studio", "community"] as const;
 const spaceIcons: Record<(typeof spaceKeys)[number], string> = {
@@ -50,15 +51,25 @@ export default async function HomePage({
     <>
       {/* Hero theo mockup ẢNH 1 */}
       <section className="relative overflow-hidden bg-forest-900 text-white">
-        {/* Ảnh nhà dài Ê Đê làm nền hero; lớp phủ gradient + blur giữ chữ rõ */}
+        {/* Ảnh nhà dài Ê Đê làm nền hero */}
         <div
           aria-hidden
           className="absolute inset-0 bg-cover bg-center"
           style={{ backgroundImage: `url(${HERO_BG})` }}
         />
+        {/* Phủ tối tăng dần từ trái (vùng chữ) sang phải để chữ rõ mà ảnh phải vẫn sáng */}
         <div
           aria-hidden
-          className="absolute inset-0 bg-gradient-to-b from-forest-900/85 via-forest-900/60 to-forest-900/90 backdrop-blur-[2px]"
+          className="absolute inset-0 bg-gradient-to-r from-forest-900/85 via-forest-900/50 to-forest-900/20"
+        />
+        {/* Làm mờ có mask: chỉ vùng chữ bên trái mờ, bên phải giữ ảnh sắc nét */}
+        <div
+          aria-hidden
+          className="absolute inset-0 backdrop-blur-[3px]"
+          style={{
+            maskImage: "linear-gradient(to right, black 40%, transparent 78%)",
+            WebkitMaskImage: "linear-gradient(to right, black 40%, transparent 78%)",
+          }}
         />
         <div className="relative mx-auto max-w-6xl px-4 py-20 sm:py-24">
           <p className="text-[11px] font-bold tracking-[0.3em] text-gold-300 uppercase">
@@ -69,7 +80,11 @@ export default async function HomePage({
             <span className="block text-gold-400">{t.heroTitle2}</span>
           </h1>
           <p className="mt-5 max-w-xl text-sm leading-relaxed text-sage-100/90 sm:text-base">
-            {t.heroDesc}
+            {t.heroDesc.map((line) => (
+              <span key={line} className="block">
+                {line}
+              </span>
+            ))}
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Link

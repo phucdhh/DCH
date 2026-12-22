@@ -25,7 +25,10 @@
     "heroEyebrow": "DIGITAL CENTRAL HIGHLANDS · TÂY NGUYÊN SỐ",
     "heroTitle1": "Di sản sống động.",
     "heroTitle2": "Ngôn ngữ kết nối.",
-    "heroDesc": "Khám phá những câu chuyện văn hóa đặc sắc của 5 tỉnh Tây Nguyên, học tiếng Anh song ngữ từ chính di sản và trải nghiệm không gian số tương tác.",
+    "heroDesc": [
+      "Khám phá văn hóa đặc sắc của Tây Nguyên,",
+      "học tiếng Anh song ngữ và trải nghiệm tương tác với di sản."
+    ],
     "heroCta1": "Bắt đầu khám phá",
     "heroCta2": "Khám phá không gian số",
     "stats": [

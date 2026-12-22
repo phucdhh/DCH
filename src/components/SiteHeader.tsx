@@ -21,8 +21,11 @@ export default function SiteHeader({ locale, nav }: { locale: Locale; nav: NavIt
         <Link href={`/${locale}`} className="flex shrink-0 items-center gap-2.5">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/dch_logo.svg" alt="" className="h-9 w-9" />
-          <span className="text-sm font-black tracking-wider text-forest-900">
-            DCH
+          {/* Wordmark 3 hàng, mỗi hàng một màu trong logo */}
+          <span className="flex flex-col text-[10px] leading-[1.2] font-extrabold tracking-wider">
+            <span className="text-gold-400">Digital</span>
+            <span className="text-forest-600">Central</span>
+            <span className="text-forest-900">Highlands</span>
           </span>
         </Link>
 

@@ -25,7 +25,10 @@
     "heroEyebrow": "DIGITAL CENTRAL HIGHLANDS · TÂY NGUYÊN SỐ",
     "heroTitle1": "Living heritage.",
     "heroTitle2": "Connected languages.",
-    "heroDesc": "Discover the distinctive cultural stories of the 5 Central Highlands provinces, learn English through the heritage itself, and explore interactive digital spaces.",
+    "heroDesc": [
+      "Discover the distinctive culture of the Central Highlands,",
+      "learn bilingual English and experience heritage interactively."
+    ],
     "heroCta1": "Start exploring",
     "heroCta2": "Explore digital spaces",
     "stats": [
