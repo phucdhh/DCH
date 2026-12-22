@@ -30,16 +30,16 @@
     "heroCta2": "Explore digital spaces",
     "stats": [
       {
-        "value": "05",
-        "label": "Highland provinces"
+        "value": "–",
+        "label": "Heritage items"
       },
       {
-        "value": "06+",
-        "label": "Flagship heritage"
+        "value": "–",
+        "label": "English lessons"
       },
       {
-        "value": "02",
-        "label": "Languages VI – EN"
+        "value": "–",
+        "label": "Artifacts"
       },
       {
         "value": "128",
@@ -49,7 +49,7 @@
     "journeyEyebrow": "START YOUR JOURNEY",
     "journeyTitle": "Every heritage is a story",
     "journeyDesc": "Travel through cultural cross-sections and meet the people, spaces and values passed down through generations.",
-    "journeyAll": "View all 8 heritage items",
+    "journeyAll": "View all heritage items",
     "journeyCards": [
       {
         "chip": "Music & arts",

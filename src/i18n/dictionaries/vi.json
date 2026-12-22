@@ -30,16 +30,16 @@
     "heroCta2": "Khám phá không gian số",
     "stats": [
       {
-        "value": "05",
-        "label": "Tỉnh Tây Nguyên"
+        "value": "–",
+        "label": "Di sản"
       },
       {
-        "value": "06+",
-        "label": "Di sản tiêu biểu"
+        "value": "–",
+        "label": "bài học tiếng Anh"
       },
       {
-        "value": "02",
-        "label": "Ngôn ngữ VI – EN"
+        "value": "–",
+        "label": "Hiện vật"
       },
       {
         "value": "128",
@@ -49,7 +49,7 @@
     "journeyEyebrow": "START YOUR JOURNEY",
     "journeyTitle": "Mỗi di sản là một câu chuyện",
     "journeyDesc": "Đi qua những lát cắt văn hóa, tìm hiểu con người, không gian và những giá trị được trao truyền qua nhiều thế hệ.",
-    "journeyAll": "Xem tất cả 8 di sản",
+    "journeyAll": "Xem tất cả di sản",
     "journeyCards": [
       {
         "chip": "Âm nhạc & nghệ thuật",

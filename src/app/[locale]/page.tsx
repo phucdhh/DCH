@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getDictionary } from "@/i18n";
 import { isLocale } from "@/i18n/config";
+import { prisma } from "@/lib/prisma";
 
 const spaceKeys = ["explore", "language", "notebook", "experience", "studio", "community"] as const;
 const spaceIcons: Record<(typeof spaceKeys)[number], string> = {
@@ -28,6 +29,19 @@ export default async function HomePage({
   if (!isLocale(locale)) notFound();
   const dict = await getDictionary(locale);
   const t = dict.home;
+
+  // Số liệu trang chủ đếm trực tiếp từ DB: di sản, bài học tiếng Anh, hiện vật;
+  // thành viên cộng đồng giữ theo từ điển.
+  const [heritageCount, lessonCount, artifactCount] = await Promise.all([
+    prisma.place.count({ where: { status: "published" } }),
+    prisma.lesson.count({ where: { status: "published" } }),
+    prisma.artifact.count(),
+  ]);
+  const liveCounts = [heritageCount, lessonCount, artifactCount];
+  const stats = t.stats.map((s, i) => ({
+    ...s,
+    value: i < liveCounts.length ? String(liveCounts[i]).padStart(2, "0") : s.value,
+  }));
 
   return (
     <>
@@ -67,7 +81,7 @@ export default async function HomePage({
             </Link>
           </div>
           <div className="mt-14 grid grid-cols-2 gap-6 sm:grid-cols-4">
-            {t.stats.map((s) => (
+            {stats.map((s) => (
               <div key={s.label}>
                 <p className="text-2xl font-bold text-gold-300">{s.value}</p>
                 <p className="mt-1 text-xs text-sage-100/80">{s.label}</p>
