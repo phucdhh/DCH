@@ -29,7 +29,18 @@ export default function QuizBlock({
 
   if (items.length === 0) return null;
 
-  const score = items.filter((q) => q.correct && picked[q.id] === q.correct).length;
+  // correct lưu dạng chữ ("B") hoặc chỉ số ("1") → quy về key chỉ số của opts
+  const correctKeyOf = (q: LessonQuizItem): string | null =>
+    q.correct
+      ? /^[0-9]$/.test(q.correct)
+        ? q.correct
+        : String(q.correct.charCodeAt(0) - 65)
+      : null;
+
+  const score = items.filter((q) => {
+    const ck = correctKeyOf(q);
+    return ck !== null && picked[q.id] === ck;
+  }).length;
   const allAnswered = items.every((q) => picked[q.id]);
 
   const optionText = (q: LessonQuizItem, key: string): string => {
@@ -45,11 +56,13 @@ export default function QuizBlock({
     <div className="space-y-6">
       {items.map((q, index) => {
     const chosen = picked[q.id];
-    const isCorrect = graded && q.correct && chosen === q.correct;
-    const isWrong = graded && q.correct && chosen && chosen !== q.correct;
+    const correctKey = correctKeyOf(q);
+    const isCorrect = graded && correctKey !== null && chosen === correctKey;
+    const isWrong =
+      graded && correctKey !== null && chosen && chosen !== correctKey;
     const explain = graded ? explainText(q) : null;
     const optionClass = (key: string): string => {
-      if (graded && q.correct === key) {
+      if (graded && correctKey === key) {
         return "border-forest-700 bg-forest-50 text-forest-900";
       }
       if (chosen === key) {
@@ -85,7 +98,7 @@ export default function QuizBlock({
               </div>
             ) : null}
             <div className="mt-3 grid gap-2 sm:grid-cols-2">
-              {Object.entries(q.opts).map(([key]) => (
+              {Object.entries(q.opts).map(([key], oi) => (
                 <button
                   key={key}
                   type="button"
@@ -95,7 +108,7 @@ export default function QuizBlock({
                     graded ? "cursor-default" : ""
                   }`}
                 >
-                  {key.toUpperCase()}. {optionText(q, key)}
+                  {String.fromCharCode(65 + oi)}. {optionText(q, key)}
                 </button>
               ))}
             </div>
