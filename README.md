@@ -61,8 +61,6 @@
 | 🎮 Trò chơi tương tác | Học mà chơi, chơi mà học |
 | 🇬🇧 Học tiếng Anh | Học qua nội dung văn hoá bản địa |
 
-> 📸 *Ảnh chụp màn hình: thêm vào thư mục `docs/images/` rồi chèn tại đây.*
-
 ## 6. Công nghệ
 
 - **Backend:** Node.js LTS + TypeScript, Next.js (App Router) — API routes trong cùng codebase
@@ -119,9 +117,6 @@ _(Cập nhật theo dự án thực tế)_
 - [ ] Tối ưu cho điện thoại và kết nối chậm
 - [ ] Tuân thủ chuẩn truy cập web (WCAG)
 - [ ] Theo dõi tiến độ học và huy hiệu cho người học
-- [ ] Kiểm thử tự động và CI/CD
-
-_(Điều chỉnh các mục đã/chưa hoàn thành cho đúng thực tế.)_
 
 ## 10. Đóng góp
 
