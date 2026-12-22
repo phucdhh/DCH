@@ -54,17 +54,20 @@
       {
         "chip": "Âm nhạc & nghệ thuật",
         "caption": "DI SẢN UNESCO · TÂY NGUYÊN",
-        "title": "Không gian văn hóa Cồng chiêng"
+        "title": "Không gian văn hóa Cồng chiêng",
+        "slug": "khong-gian-cong-chieng-tay-nguyen"
       },
       {
         "chip": "Kiến trúc",
         "caption": "KHÔNG GIAN BẢO TÀNG · ĐĂK LĂK",
-        "title": "Nhà dài truyền thống Ê Đê"
+        "title": "Nhà dài truyền thống Ê Đê",
+        "slug": "nha-dai-truyen-thong-e-de"
       },
       {
         "chip": "Nghề thủ công",
         "caption": "NGHỆ TRUYỀN THỐNG · TÂY NGUYÊN",
-        "title": "Nghệ thuật Dệt thổ cẩm"
+        "title": "Nghệ thuật Dệt thổ cẩm",
+        "slug": "nghe-thuat-det-tho-cam-tay-nguyen"
       }
     ],
     "spacesEyebrow": "EXPLORE THE SPACES",

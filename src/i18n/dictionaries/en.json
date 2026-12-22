@@ -54,17 +54,20 @@
       {
         "chip": "Music & arts",
         "caption": "UNESCO HERITAGE · CENTRAL HIGHLANDS",
-        "title": "Gong Culture Space"
+        "title": "Gong Culture Space",
+        "slug": "khong-gian-cong-chieng-tay-nguyen"
       },
       {
         "chip": "Architecture",
         "caption": "MUSEUM SPACE · DAK LAK",
-        "title": "Traditional Ê Đê Long House"
+        "title": "Traditional Ê Đê Long House",
+        "slug": "nha-dai-truyen-thong-e-de"
       },
       {
         "chip": "Crafts",
         "caption": "TRADITIONAL CRAFT · CENTRAL HIGHLANDS",
-        "title": "Brocade Weaving Art"
+        "title": "Brocade Weaving Art",
+        "slug": "nghe-thuat-det-tho-cam-tay-nguyen"
       }
     ],
     "spacesEyebrow": "EXPLORE THE SPACES",

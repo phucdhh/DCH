@@ -100,9 +100,10 @@ export default async function HomePage({
         </div>
         <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {t.journeyCards.map((card, i) => (
-            <article
+            <Link
               key={card.title}
-              className="overflow-hidden rounded-2xl border border-sage-200 bg-white shadow-sm"
+              href={`/${locale}/explore/${card.slug}`}
+              className="overflow-hidden rounded-2xl border border-sage-200 bg-white shadow-sm transition hover:border-forest-700 hover:shadow-md"
             >
               <div
                 aria-hidden
@@ -116,11 +117,11 @@ export default async function HomePage({
                 </span>
                 <p className="mt-2 text-[10px] tracking-wide text-stone-400">{card.caption}</p>
                 <h3 className="mt-1 font-semibold text-forest-900">{card.title}</h3>
-                <span className="mt-3 inline-block rounded-full border border-sage-200 px-3 py-1.5 text-xs text-stone-500">
-                  {dict.common.soon}
+                <span className="mt-3 inline-block text-xs font-semibold text-forest-700">
+                  {dict.common.details} →
                 </span>
               </div>
-            </article>
+            </Link>
           ))}
         </div>
       </section>
