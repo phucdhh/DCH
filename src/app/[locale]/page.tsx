@@ -57,10 +57,14 @@ export default async function HomePage({
           className="absolute inset-0 bg-cover bg-center"
           style={{ backgroundImage: `url(${HERO_BG})` }}
         />
-        {/* Phủ tối tăng dần từ trái (vùng chữ) sang phải; bên phải giữ ảnh sáng rõ */}
+        {/* Phủ tối: nửa phải trong suốt hoàn toàn, từ giữa tăng dần lên 68% ở mép trái */}
         <div
           aria-hidden
-          className="absolute inset-0 bg-gradient-to-r from-forest-900/85 via-forest-900/45 to-forest-900/5"
+          className="absolute inset-0"
+          style={{
+            background:
+              "linear-gradient(to right, rgba(20,51,39,0.68) 0%, rgba(20,51,39,0) 50%, rgba(20,51,39,0) 100%)",
+          }}
         />
         {/* Làm mờ có mask: chỉ vùng chữ bên trái mờ, bên phải giữ ảnh sắc nét */}
         <div
