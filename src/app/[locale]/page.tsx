@@ -4,6 +4,9 @@ import { getDictionary } from "@/i18n";
 import { isLocale } from "@/i18n/config";
 import { prisma } from "@/lib/prisma";
 
+// Ảnh nhà dài Ê Đê (tư liệu tu-lieu) làm nền hero; lớp phủ mờ giữ chữ dễ đọc.
+const HERO_BG = "/api/media/tu-lieu/268-nha-dai-hero.webp";
+
 const spaceKeys = ["explore", "language", "notebook", "experience", "studio", "community"] as const;
 const spaceIcons: Record<(typeof spaceKeys)[number], string> = {
   explore: "🗺️",
@@ -47,13 +50,15 @@ export default async function HomePage({
     <>
       {/* Hero theo mockup ẢNH 1 */}
       <section className="relative overflow-hidden bg-forest-900 text-white">
+        {/* Ảnh nhà dài Ê Đê làm nền hero; lớp phủ gradient + blur giữ chữ rõ */}
         <div
           aria-hidden
-          className="absolute inset-0 opacity-[0.10]"
-          style={{
-            backgroundImage:
-              "repeating-linear-gradient(45deg, #e8c08a 0 2px, transparent 2px 16px)",
-          }}
+          className="absolute inset-0 bg-cover bg-center"
+          style={{ backgroundImage: `url(${HERO_BG})` }}
+        />
+        <div
+          aria-hidden
+          className="absolute inset-0 bg-gradient-to-b from-forest-900/85 via-forest-900/60 to-forest-900/90 backdrop-blur-[2px]"
         />
         <div className="relative mx-auto max-w-6xl px-4 py-20 sm:py-24">
           <p className="text-[11px] font-bold tracking-[0.3em] text-gold-300 uppercase">
