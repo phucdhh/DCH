@@ -108,6 +108,8 @@
       "galleryTitle": "Thư viện hình ảnh",
       "sphereBadge": "360°",
       "storyTitle": "Câu chuyện",
+      "lessonTitle": "Bài học tiếng Anh",
+      "lessonVocab": "Từ vựng theo chủ đề",
       "speakTitle": "Luyện nói",
       "grammarTitle": "Ngữ pháp",
       "vgTitle": "Từ vựng",
@@ -146,7 +148,8 @@
       "quizDone": "Kết quả:",
       "quizCorrect": "Chính xác!",
       "quizWrong": "Chưa đúng — xem giải thích bên dưới.",
-      "quizExplain": "Giải thích"
+      "quizExplain": "Giải thích",
+      "quizListening": "Bài nghe"
     },
     "notebook": {
       "eyebrow": "MY COLLECTION",

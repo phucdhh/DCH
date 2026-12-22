@@ -151,6 +151,7 @@ export default async function LessonDetailPage({ params }: Props) {
               correct: p.quizCorrect,
               wrong: p.quizWrong,
               explain: p.quizExplain,
+              listening: p.quizListening,
             }}
           />
         </section>

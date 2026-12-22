@@ -33,6 +33,9 @@ export type LessonQuizItem = {
   correct: string | null;
   explain: string | null;
   explainEn: string | null;
+  qtype: string | null;
+  track: string | null;
+  passage: string | null;
 };
 
 export type LessonGalleryItem = { url: string; thumb?: string; sphere?: boolean };
@@ -57,9 +60,12 @@ export async function listGameQuestions(
     optsEn: (q.optsEn ?? null) as Record<string, string> | null,
     topic: q.topic,
     correct: q.correct,
-    explain: q.explain,
-    explainEn: q.explainEn,
-  }));
+      explain: q.explain,
+      explainEn: q.explainEn,
+      qtype: q.qtype,
+      track: q.track,
+      passage: q.passage,
+    }));
   if (out.length >= limit) return out;
 
   const vocab = await prisma.vocabItem.findMany({
@@ -115,6 +121,9 @@ export async function listGameQuestions(
       correct,
       explain: item.explain,
       explainEn: item.explain,
+      qtype: null,
+      track: null,
+      passage: null,
     });
   }
   return out;
@@ -273,6 +282,9 @@ export async function getPublishedLesson(
       correct: q.correct,
       explain: q.explain,
       explainEn: q.explainEn,
+      qtype: q.qtype,
+      track: q.track,
+      passage: q.passage,
     })),
   };
 }

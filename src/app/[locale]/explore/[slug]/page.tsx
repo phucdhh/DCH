@@ -5,6 +5,8 @@ import { isLocale, type Locale } from "@/i18n/config";
 import { notFound } from "next/navigation";
 import { getPublishedPlace } from "@/lib/places";
 import { getPublishedArtifact } from "@/lib/artifacts";
+import { getPublishedLesson } from "@/lib/lessons";
+import QuizBlock from "@/components/QuizBlock";
 
 // Một slug dùng chung cho cả địa điểm và hiện vật (slug duy nhất trong từng
 // bảng); nếu trùng, địa điểm được ưu tiên.
@@ -70,6 +72,7 @@ export default async function ExploreDetailPage({
   if (item.kind === "place") {
     const place = item.place;
     const d = place.rich;
+    const lesson = await getPublishedLesson(locale, place.slug);
     const Card = ({ title, body }: { title: string; body: string }) => (
       <div className="rounded-2xl border border-sage-200 bg-cream-50 px-4 py-4">
         <h3 className="text-sm font-semibold text-forest-900">{title}</h3>
@@ -268,6 +271,55 @@ export default async function ExploreDetailPage({
               </div>
             ) : null}
           </div>
+        ) : null}
+        {lesson ? (
+          <section className="mt-10 rounded-2xl border border-sage-200 bg-white p-5 sm:p-6">
+            <p className="text-[11px] font-bold tracking-[0.25em] text-forest-700 uppercase">
+              {p.lessonTitle}
+            </p>
+            <h2 className="mt-2 text-xl font-bold text-forest-900">{lesson.name}</h2>
+            <p className="mt-1 text-xs text-stone-500">
+              {lesson.minutes ? `${lesson.minutes} ${dict.pages.language.minutes}` : null}
+              {lesson.level ? ` · ${lesson.level}` : null}
+            </p>
+            {lesson.short ? (
+              <p className="mt-3 text-sm leading-6 text-stone-600">{lesson.short}</p>
+            ) : null}
+            {lesson.vocab.length > 0 ? (
+              <div className="mt-4">
+                <p className="text-xs font-semibold tracking-wide text-forest-800 uppercase">
+                  {p.lessonVocab}
+                </p>
+                <div className="mt-2 flex flex-wrap gap-1.5">
+                  {lesson.vocab.map((v) => (
+                    <span
+                      key={v.termEn}
+                      className="rounded-full bg-sage-100 px-2 py-0.5 text-[10px] text-forest-800"
+                    >
+                      {v.termEn} — {v.termVi}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            ) : null}
+            {lesson.quizzes.length > 0 ? (
+              <div className="mt-4">
+                <QuizBlock
+                  items={lesson.quizzes}
+                  locale={locale}
+                  labels={{
+                    check: dict.pages.language.quizCheck,
+                    restart: dict.pages.language.quizRestart,
+                    done: dict.pages.language.quizDone,
+                    correct: dict.pages.language.quizCorrect,
+                    wrong: dict.pages.language.quizWrong,
+                    explain: dict.pages.language.quizExplain,
+                    listening: dict.pages.language.quizListening,
+                  }}
+                />
+              </div>
+            ) : null}
+          </section>
         ) : null}
         {d && (d.credit || d.sources || d.statusNote) ? (
           <div className="mt-10 rounded-2xl border border-sage-200 bg-sage-50 px-4 py-4 text-xs text-stone-500">

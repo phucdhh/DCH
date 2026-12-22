@@ -108,6 +108,8 @@
       "galleryTitle": "Image library",
       "sphereBadge": "360°",
       "storyTitle": "Story",
+      "lessonTitle": "English lesson",
+      "lessonVocab": "Topic vocabulary",
       "speakTitle": "Speaking practice",
       "grammarTitle": "Grammar",
       "vgTitle": "Vocabulary",
@@ -146,7 +148,8 @@
       "quizDone": "Score:",
       "quizCorrect": "Correct!",
       "quizWrong": "Not quite — see the explanation below.",
-      "quizExplain": "Explanation"
+      "quizExplain": "Explanation",
+      "quizListening": "Listening"
     },
     "notebook": {
       "eyebrow": "MY COLLECTION",
