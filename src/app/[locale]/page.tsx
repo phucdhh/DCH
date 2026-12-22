@@ -57,18 +57,18 @@ export default async function HomePage({
           className="absolute inset-0 bg-cover bg-center"
           style={{ backgroundImage: `url(${HERO_BG})` }}
         />
-        {/* Phủ tối tăng dần từ trái (vùng chữ) sang phải để chữ rõ mà ảnh phải vẫn sáng */}
+        {/* Phủ tối tăng dần từ trái (vùng chữ) sang phải; bên phải giữ ảnh sáng rõ */}
         <div
           aria-hidden
-          className="absolute inset-0 bg-gradient-to-r from-forest-900/85 via-forest-900/50 to-forest-900/20"
+          className="absolute inset-0 bg-gradient-to-r from-forest-900/85 via-forest-900/45 to-forest-900/5"
         />
         {/* Làm mờ có mask: chỉ vùng chữ bên trái mờ, bên phải giữ ảnh sắc nét */}
         <div
           aria-hidden
           className="absolute inset-0 backdrop-blur-[3px]"
           style={{
-            maskImage: "linear-gradient(to right, black 40%, transparent 78%)",
-            WebkitMaskImage: "linear-gradient(to right, black 40%, transparent 78%)",
+            maskImage: "linear-gradient(to right, black 38%, transparent 68%)",
+            WebkitMaskImage: "linear-gradient(to right, black 38%, transparent 68%)",
           }}
         />
         <div className="relative mx-auto max-w-6xl px-4 py-20 sm:py-24">
@@ -100,9 +100,10 @@ export default async function HomePage({
               {t.heroCta2}
             </Link>
           </div>
-          <div className="mt-14 grid grid-cols-2 gap-6 sm:grid-cols-4">
+          {/* Số liệu canh lề trái, các cột mảnh màu trắng ngăn cách */}
+          <div className="mt-14 grid w-fit grid-cols-2 gap-6 sm:flex sm:gap-0 sm:divide-x sm:divide-white/30">
             {stats.map((s) => (
-              <div key={s.label}>
+              <div key={s.label} className="sm:px-6 sm:first:pl-0">
                 <p className="text-2xl font-bold text-gold-300">{s.value}</p>
                 <p className="mt-1 text-xs text-sage-100/80">{s.label}</p>
               </div>

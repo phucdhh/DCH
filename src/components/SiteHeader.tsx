@@ -18,9 +18,9 @@ export default function SiteHeader({ locale, nav }: { locale: Locale; nav: NavIt
   return (
     <header className="sticky top-0 z-40 border-b border-sage-200/70 bg-cream/95 backdrop-blur">
       <div className="mx-auto flex h-16 max-w-6xl items-center gap-3 px-4">
-        <Link href={`/${locale}`} className="flex shrink-0 items-center gap-2.5">
+        <Link href={`/${locale}`} className="-ml-2 flex shrink-0 items-center gap-2.5">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/dch_logo.svg" alt="" className="h-9 w-9" />
+          <img src="/dch_logo.svg" alt="" className="h-12 w-12" />
           {/* Wordmark 3 hàng, mỗi hàng một màu trong logo */}
           <span className="flex flex-col text-[10px] leading-[1.2] font-extrabold tracking-wider">
             <span className="text-gold-400">Digital</span>
