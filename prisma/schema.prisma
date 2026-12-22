@@ -1,0 +1,426 @@
+// Mô hình dữ liệu Digital Central Highlands.
+// Ghi chú:
+// - Mọi nội dung có bản dịch qua bảng Translation (locale: vi | en).
+// - Place dùng lat/lng tạm thời; sẽ nâng cấp sang PostGIS geometry(Point,4326)
+//   khi migration (cần CREATE EXTENSION postgis trên DB).
+// - Media bắt buộc credit + license (yêu cầu đạo đức/pháp lý).
+// - Schema theo Prisma 6 (url = env(...) hợp lệ); pi-lens bundler chạy rule Prisma 7
+//   nên server/runner prisma đã tắt trong .pi-lens.json. Kiểm tra schema thật:
+//   npx prisma validate + prisma migrate deploy (deploy.sh dùng CLI 6.19.3).
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  visitor
+  learner
+  editor
+  admin
+}
+
+enum ContentStatus {
+  draft
+  review
+  published
+}
+
+enum MediaKind {
+  image
+  audio
+  video
+  panorama
+  document
+}
+
+model User {
+  id           Int       @id @default(autoincrement())
+  email        String    @unique
+  passwordHash String?
+  displayName  String?
+  role         Role      @default(visitor)
+  createdAt    DateTime  @default(now())
+
+  favorites    Favorite[]
+  gameAttempts GameAttempt[]
+  progress     UserProgress[]
+  vocabReviews VocabReview[]
+  auditLogs    AuditLog[]
+}
+
+model EthnicGroup {
+  id   Int    @id @default(autoincrement())
+  slug String @unique
+  name String
+
+  artifacts    Artifact[]
+  instruments  Instrument[]
+  performances Performance[]
+}
+
+model Province {
+  id   Int    @id @default(autoincrement())
+  slug String @unique
+  name String
+
+  places Place[]
+}
+
+model Place {
+  id           Int           @id @default(autoincrement())
+  slug         String        @unique
+  provinceId   Int?
+  province     Province?     @relation(fields: [provinceId], references: [id])
+  lat          Float?
+  lng          Float?
+  category     String?
+  coverMediaId Int?
+  coverMedia   Media?        @relation("PlaceCover", fields: [coverMediaId], references: [id])
+  status       ContentStatus @default(draft)
+  createdAt    DateTime      @default(now())
+
+  tours360     Tour360[]
+  artifacts    Artifact[]
+  performances Performance[]
+  details      PlaceDetail?
+  galleries    PlaceGallery[]
+}
+
+// Nội dung chi tiết song ngữ của di sản (nguồn tu-lieu lưu trữ 2026-12-22).
+model PlaceDetail {
+  id             Int      @id @default(autoincrement())
+  placeId        Int      @unique
+  place          Place    @relation(fields: [placeId], references: [id], onDelete: Cascade)
+  summaryVi      String?
+  summaryEn      String?
+  infoVi         String?
+  infoEn         String?
+  storyVi        String?
+  storyEn        String?
+  locationVi     String?
+  locationEn     String?
+  periodVi       String?
+  periodEn       String?
+  typeVi         String?
+  typeEn         String?
+  community      String?
+  keywords       String?
+  minutes        Int?
+  credit         String?
+  sources        String?
+  statusNote     String?
+  speakPractices Json?
+  grammarTitle   String?
+  grammarNote    String?
+  vgTitle        String?
+  vgNote         String?
+  writePrompt    String?
+  deepTeaser     String?
+  campSettings   Json?
+  hasFilm        Boolean  @default(false)
+  createdAt      DateTime @default(now())
+}
+
+// Ảnh trong thư viện di sản, giữ thứ tự hiển thị + cờ panorama 360.
+model PlaceGallery {
+  id       Int     @id @default(autoincrement())
+  placeId  Int
+  mediaId  Int
+  position Int     @default(0)
+  sphere   Boolean @default(false)
+  place    Place   @relation(fields: [placeId], references: [id], onDelete: Cascade)
+  media    Media   @relation("PlaceGalleryMedia", fields: [mediaId], references: [id])
+
+  @@unique([placeId, mediaId])
+}
+
+model Tour360 {
+  id       Int    @id @default(autoincrement())
+  placeId  Int
+  place    Place  @relation(fields: [placeId], references: [id])
+  titleKey String
+
+  scenes TourScene[]
+}
+
+model TourScene {
+  id          Int       @id @default(autoincrement())
+  tourId      Int
+  tour        Tour360   @relation(fields: [tourId], references: [id])
+  mediaId     Int
+  media       Media     @relation(fields: [mediaId], references: [id])
+  order       Int       @default(0)
+  yaw         Float?
+  pitch       Float?
+
+  hotspots     TourHotspot[]
+  hotspotsFrom TourHotspot[] @relation("HotspotScene")
+}
+
+model TourHotspot {
+  id            Int        @id @default(autoincrement())
+  sceneId       Int
+  scene         TourScene  @relation(fields: [sceneId], references: [id])
+  yaw           Float
+  pitch         Float
+  type          String
+  targetSceneId Int?
+  targetScene   TourScene? @relation("HotspotScene", fields: [targetSceneId], references: [id])
+  artifactId    Int?
+  artifact      Artifact?  @relation(fields: [artifactId], references: [id])
+  textKey       String?
+
+  @@index([sceneId])
+}
+
+model Artifact {
+  id            Int           @id @default(autoincrement())
+  slug          String        @unique
+  ethnicGroupId Int?
+  ethnicGroup   EthnicGroup?  @relation(fields: [ethnicGroupId], references: [id])
+  placeId       Int?
+  place         Place?        @relation(fields: [placeId], references: [id])
+  coverMediaId  Int?
+  coverMedia    Media?        @relation("ArtifactCover", fields: [coverMediaId], references: [id])
+  era           String?
+  material      String?
+  status        ContentStatus @default(draft)
+
+  hotspots TourHotspot[]
+}
+
+model Instrument {
+  id            Int          @id @default(autoincrement())
+  slug          String       @unique
+  ethnicGroupId Int?
+  ethnicGroup   EthnicGroup? @relation(fields: [ethnicGroupId], references: [id])
+  category      String?
+  howToPlayKey  String?
+  coverMediaId  Int?
+  coverMedia    Media?       @relation("InstrumentCover", fields: [coverMediaId], references: [id])
+
+  audioTracks AudioTrack[]
+}
+
+model Performance {
+  id           Int       @id @default(autoincrement())
+  slug         String    @unique
+  ethnicGroupId Int?
+  ethnicGroup   EthnicGroup? @relation(fields: [ethnicGroupId], references: [id])
+  type         String?
+  placeId      Int?
+  place        Place?    @relation(fields: [placeId], references: [id])
+  coverMediaId Int?
+  coverMedia   Media?    @relation("PerformanceCover", fields: [coverMediaId], references: [id])
+
+  audioTracks AudioTrack[]
+}
+
+model AudioTrack {
+  id              Int      @id @default(autoincrement())
+  mediaId         Int      @unique
+  media           Media    @relation(fields: [mediaId], references: [id])
+  instrumentId    Int?
+  instrument      Instrument? @relation(fields: [instrumentId], references: [id])
+  performanceId   Int?
+  performance     Performance? @relation(fields: [performanceId], references: [id])
+  durationSeconds Int?
+}
+
+model Media {
+  id          Int       @id @default(autoincrement())
+  kind        MediaKind
+  path        String
+  mime        String?
+  width       Int?
+  height      Int?
+  bytes       Int?
+  credit      String
+  license     String
+  source      String?
+  consentNote String?
+  altKey      String?
+  createdAt   DateTime  @default(now())
+
+  coverPlaces Place[]     @relation("PlaceCover")
+  coverArtifacts Artifact[] @relation("ArtifactCover")
+  coverLessons  Lesson[]  @relation("LessonCover")
+  coverInstruments Instrument[] @relation("InstrumentCover")
+  coverPerformances Performance[] @relation("PerformanceCover")
+  scenes      TourScene[]
+  audioTrack  AudioTrack?
+  galleryLinks PlaceGallery[] @relation("PlaceGalleryMedia")
+}
+
+model Game {
+  id     Int           @id @default(autoincrement())
+  slug   String        @unique
+  type   String
+  config Json?
+  status ContentStatus @default(draft)
+
+  attempts GameAttempt[]
+}
+
+model GameAttempt {
+  id        Int      @id @default(autoincrement())
+  userId    Int
+  user      User     @relation(fields: [userId], references: [id])
+  gameId    Int
+  game      Game     @relation(fields: [gameId], references: [id])
+  score     Int      @default(0)
+  duration  Int?
+  createdAt DateTime @default(now())
+
+  @@index([gameId])
+  @@index([userId])
+}
+
+model Lesson {
+  id                Int    @id @default(autoincrement())
+  slug              String @unique
+  wpId              Int?   @unique
+  level             String?
+  relatedEntityType String?
+  relatedEntityId   Int?
+  status            ContentStatus @default(draft)
+  minutes           Int?
+  zone              String?
+  tourMode          String?
+  film              Boolean       @default(false)
+  campConfig        Json?
+  deepConfig        Json?
+  grammarTitle      String?
+  grammarNote       String?
+  speakPrompts      Json?
+  writePrompt       String?
+  credit            String        @default("")
+  sources           String        @default("")
+  sourceUrl         String?
+  gallery           Json?
+  coverMediaId      Int?
+  coverMedia        Media?        @relation("LessonCover", fields: [coverMediaId], references: [id])
+
+  vocab    VocabItem[]
+  progress UserProgress[]
+  quizzes  QuizQuestion[]
+}
+
+model QuizQuestion {
+  id       Int           @id @default(autoincrement())
+  wpId     Int?          @unique
+  lessonId Int
+  lesson   Lesson        @relation(fields: [lessonId], references: [id])
+  q        String
+  qEn      String?
+  opts     Json
+  optsEn   Json?
+  qtype    String        @default("mcq")
+  passage  String?
+  topic    String?
+  track    String?
+  correct  String?
+  explain  String?
+  explainEn String?
+  status   ContentStatus @default(published)
+
+  @@index([lessonId])
+}
+
+model VocabItem {
+  id           Int     @id @default(autoincrement())
+  wpId         Int?    @unique
+  lessonId     Int
+  lesson       Lesson  @relation(fields: [lessonId], references: [id])
+  termEn       String
+  termVi       String?
+  pron         String?
+  pos          String?
+  defEn        String?
+  exampleVi    String?
+  topic        String?
+  audioMediaId Int?
+  example      String?
+
+  reviews VocabReview[]
+
+  @@index([lessonId])
+}
+
+model UserProgress {
+  id         Int      @id @default(autoincrement())
+  userId     Int
+  user       User     @relation(fields: [userId], references: [id])
+  lessonId   Int
+  lesson     Lesson   @relation(fields: [lessonId], references: [id])
+  status     String   @default("in_progress")
+  lastSeenAt DateTime @default(now())
+
+  @@unique([userId, lessonId])
+}
+
+model VocabReview {
+  id           Int      @id @default(autoincrement())
+  userId       Int
+  user         User     @relation(fields: [userId], references: [id])
+  vocabId      Int
+  vocab        VocabItem @relation(fields: [vocabId], references: [id])
+  ease         Float    @default(2.5)
+  nextReviewAt DateTime @default(now())
+
+  @@unique([userId, vocabId])
+}
+
+model Translation {
+  id         Int    @id @default(autoincrement())
+  entityType String
+  entityId   Int
+  locale     String
+  field      String
+  value      String
+
+  @@unique([entityType, entityId, locale, field])
+  @@index([locale])
+}
+
+model Favorite {
+  id         Int  @id @default(autoincrement())
+  userId     Int
+  user       User @relation(fields: [userId], references: [id])
+  entityType String
+  entityId   Int
+
+  @@unique([userId, entityType, entityId])
+}
+
+model AuditLog {
+  id        Int      @id @default(autoincrement())
+  userId    Int?
+  user      User?    @relation(fields: [userId], references: [id])
+  action    String
+  entity    String
+  entityId  Int?
+  createdAt DateTime @default(now())
+
+  @@index([userId])
+  @@index([entity, entityId])
+}
+
+model CommunityPost {
+  id         Int           @id @default(autoincrement())
+  authorName String
+  kind       String        @default("story")
+  title      String?
+  body       String
+  bodyEn     String?
+  points     Int           @default(0)
+  status     ContentStatus @default(published)
+  createdAt  DateTime      @default(now())
+
+  @@index([status, createdAt])
+}

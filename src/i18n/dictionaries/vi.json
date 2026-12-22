@@ -1,0 +1,234 @@
+{
+  "meta": {
+    "siteName": "Tây Nguyên số",
+    "title": "Digital Central Highlands – Tây Nguyên số",
+    "description": "Nền tảng số khám phá và kết nối di sản văn hóa Tây Nguyên (Việt Nam): câu chuyện song ngữ, bản đồ số, tham quan 360° và không gian học tiếng Anh qua di sản."
+  },
+  "nav": {
+    "home": "Trang chủ",
+    "explore": "Khám phá di sản",
+    "language": "Language Hub",
+    "notebook": "Sổ tay",
+    "experience": "Trải nghiệm",
+    "studio": "Sáng tạo",
+    "community": "Cộng đồng"
+  },
+  "common": {
+    "viewAll": "Xem tất cả",
+    "details": "Xem chi tiết",
+    "soon": "Sắp có bản chi tiết",
+    "comingSoon": "Nội dung của không gian này đang được biên soạn và thẩm định cùng cộng đồng.",
+    "backHome": "Về trang chủ",
+    "switchLanguage": "Đổi ngôn ngữ"
+  },
+  "home": {
+    "heroEyebrow": "DIGITAL CENTRAL HIGHLANDS · TÂY NGUYÊN SỐ",
+    "heroTitle1": "Di sản sống động.",
+    "heroTitle2": "Ngôn ngữ kết nối.",
+    "heroDesc": "Khám phá những câu chuyện văn hóa đặc sắc của 5 tỉnh Tây Nguyên, học tiếng Anh song ngữ từ chính di sản và trải nghiệm không gian số tương tác.",
+    "heroCta1": "Bắt đầu khám phá",
+    "heroCta2": "Khám phá không gian số",
+    "stats": [
+      {
+        "value": "05",
+        "label": "Tỉnh Tây Nguyên"
+      },
+      {
+        "value": "06+",
+        "label": "Di sản tiêu biểu"
+      },
+      {
+        "value": "02",
+        "label": "Ngôn ngữ VI – EN"
+      },
+      {
+        "value": "128",
+        "label": "Thành viên cộng đồng"
+      }
+    ],
+    "journeyEyebrow": "START YOUR JOURNEY",
+    "journeyTitle": "Mỗi di sản là một câu chuyện",
+    "journeyDesc": "Đi qua những lát cắt văn hóa, tìm hiểu con người, không gian và những giá trị được trao truyền qua nhiều thế hệ.",
+    "journeyAll": "Xem tất cả 8 di sản",
+    "journeyCards": [
+      {
+        "chip": "Âm nhạc & nghệ thuật",
+        "caption": "DI SẢN UNESCO · TÂY NGUYÊN",
+        "title": "Không gian văn hóa Cồng chiêng"
+      },
+      {
+        "chip": "Kiến trúc",
+        "caption": "KHÔNG GIAN BẢO TÀNG · ĐĂK LĂK",
+        "title": "Nhà dài truyền thống Ê Đê"
+      },
+      {
+        "chip": "Nghề thủ công",
+        "caption": "NGHỆ TRUYỀN THỐNG · TÂY NGUYÊN",
+        "title": "Nghệ thuật Dệt thổ cẩm"
+      }
+    ],
+    "spacesEyebrow": "EXPLORE THE SPACES",
+    "spacesTitle": "Bảy không gian, một hành trình",
+    "spacesDesc": "Mỗi không gian là một cách khác nhau để đến với di sản: xem, nghe, học, chơi và sáng tạo."
+  },
+  "pages": {
+    "explore": {
+      "eyebrow": "EXPLORE HERITAGE",
+      "title": "Khám phá di sản Tây Nguyên",
+      "desc": "Tìm hiểu các giá trị văn hóa vật thể và phi vật thể của cộng đồng chủ thể, địa bàn phân bố và câu chuyện song ngữ.",
+      "filters": [
+        "Tất cả",
+        "Âm nhạc",
+        "Kiến trúc",
+        "Nghề thủ công",
+        "Văn học"
+      ],
+      "empty": "Chưa có địa điểm nào được xuất bản.",
+      "mapTitle": "Bản đồ di sản",
+      "coordinates": "Toạ độ",
+      "back": "Về danh sách khám phá",
+      "artifactsTitle": "Hiện vật",
+      "artifactsEmpty": "Chưa có hiện vật nào được xuất bản.",
+      "era": "Thời kỳ",
+      "material": "Chất liệu",
+      "group": "Nhóm dân tộc",
+      "relatedPlace": "Địa điểm liên quan",
+      "locationLabel": "Địa điểm",
+      "periodLabel": "Thời gian",
+      "typeLabel": "Loại hình",
+      "communityLabel": "Cộng đồng",
+      "minutesLabel": "phút tham quan",
+      "keywordsLabel": "Từ khóa",
+      "galleryTitle": "Thư viện hình ảnh",
+      "sphereBadge": "360°",
+      "storyTitle": "Câu chuyện",
+      "speakTitle": "Luyện nói",
+      "grammarTitle": "Ngữ pháp",
+      "vgTitle": "Từ vựng",
+      "writeTitle": "Luyện viết",
+      "deepTitle": "Tìm hiểu sâu",
+      "campTitle": "Trạm trải nghiệm",
+      "campTiles": "Ghép ô",
+      "campMatch": "Ghép đôi",
+      "campMemory": "Lật thẻ",
+      "campCta": "Tới trạm trải nghiệm",
+      "creditLabel": "Hình ảnh",
+      "sourcesLabel": "Nguồn",
+      "statusLabel": "Trạng thái nội dung",
+      "filmBadge": "Có phim tài liệu"
+    },
+    "language": {
+      "eyebrow": "LANGUAGE HUB",
+      "title": "Học tiếng Anh qua di sản",
+      "desc": "Từ vựng chuyên đề, bài đọc hiểu song ngữ, luyện nghe phát âm và thực hành trải nghiệm ngay trong ngữ cảnh văn hóa Tây Nguyên.",
+      "empty": "Chưa có bài học nào — nội dung đang được biên tập.",
+      "minutes": "phút học",
+      "words": "từ vựng",
+      "readMore": "Đọc bài",
+      "story": "Câu chuyện",
+      "info": "Thông tin",
+      "grammar": "Ngữ pháp",
+      "speak": "Luyện nói",
+      "write": "Luyện viết",
+      "vocabTitle": "Từ vựng",
+      "quizTitle": "Kiểm tra nhanh",
+      "galleryTitle": "Hình ảnh",
+      "sourcesTitle": "Nguồn & ghi nhận",
+      "backList": "Về danh sách bài học",
+      "quizCheck": "Nộp bài",
+      "quizRestart": "Làm lại",
+      "quizDone": "Kết quả:",
+      "quizCorrect": "Chính xác!",
+      "quizWrong": "Chưa đúng — xem giải thích bên dưới.",
+      "quizExplain": "Giải thích"
+    },
+    "notebook": {
+      "eyebrow": "MY COLLECTION",
+      "title": "Sổ tay hành trình học tập",
+      "desc": "Theo dõi tiến độ học tiếng Anh qua di sản, ôn tập Flashcard 3D và lưu giữ ghi chú của riêng bạn."
+    },
+    "experience": {
+      "eyebrow": "EXPERIENCE LAB",
+      "title": "Không gian trải nghiệm số",
+      "desc": "Bản đồ check-in 5 tỉnh Tây Nguyên, tham quan 360°, phòng âm thanh và trò chơi phù hợp với mọi lứa tuổi.",
+      "mapTitle": "Bản đồ di sản",
+      "soundTitle": "Phòng âm thanh di sản",
+      "soundDesc": "Nhấn phát để nghe âm mẫu nhạc cụ và diễn xướng Tây Nguyên; nguồn và giấy phép ghi chú dưới từng thẻ.",
+      "performTitle": "Diễn xướng",
+      "performDesc": "Ghi âm, ghi hình hiện trường được biên soạn cùng nghệ nhân và cộng đồng.",
+      "playLabel": "Phát",
+      "pauseLabel": "Tạm dừng",
+      "soonLabel": "Âm mẫu đang sưu tầm",
+      "creditLabel": "Nguồn:",
+      "gameTitle": "Trò chơi di sản",
+      "gameDesc": "Trả lời từng câu hỏi di sản để tích điểm; chuỗi đúng liên tiếp được tính, kỷ lục lưu trên máy bạn.",
+      "qOf": "Câu {i}/{n}",
+      "next": "Câu tiếp",
+      "restart": "Chơi lại",
+      "score": "Điểm",
+      "best": "Kỷ lục",
+      "correct": "Chính xác!",
+      "wrong": "Chưa đúng",
+      "explain": "Giải thích",
+      "done": "Hoàn thành vòng chơi!",
+      "playAgain": "Chơi lại",
+      "noQuestions": "Chưa có câu hỏi nào được xuất bản."
+    },
+    "studio": {
+      "eyebrow": "CULTURE STUDIO",
+      "title": "Xưởng sáng tạo văn hóa",
+      "desc": "Thiết kế Poster di sản trực tiếp, tải xuống file ảnh PNG chất lượng cao và chia sẻ ngay lên Cộng đồng.",
+      "hint": "Thay đổi nội dung bên dưới để xem poster cập nhật theo thời gian thực.",
+      "themeLabel": "Chủ đề di sản",
+      "paletteLabel": "Phong cách màu nền",
+      "paletteForest": "Rừng già Tây Nguyên",
+      "paletteTextile": "Thổ cẩm đỏ — vàng",
+      "paletteDawn": "Sương sớm ban mai",
+      "sloganLabel": "Khẩu hiệu (tiêu đề)",
+      "messageLabel": "Thông điệp",
+      "authorLabel": "Tên tác giả",
+      "downloadLabel": "Tải PNG",
+      "shareLabel": "Chia sẻ lên Cộng đồng",
+      "shareSoon": "Cộng đồng sẽ sớm ra mắt",
+      "previewCaption": "Xem trước poster — cập nhật trực tiếp theo thời gian thực."
+    },
+    "community": {
+      "eyebrow": "COMMUNITY",
+      "title": "Cộng đồng kết nối văn hóa",
+      "desc": "Nơi người học, nhà giáo dục và người yêu văn hóa Tây Nguyên cùng chia sẻ câu chuyện song ngữ.",
+      "challengeEyebrow": "THỬ THÁCH DI SẢN · THÁNG 11–12/2026",
+      "challengeTitle": "Thử thách Tháng 11–12: Kể chuyện Tây Nguyên bằng tiếng Anh",
+      "challengeDesc": "Chia sẻ sản phẩm học tập của bạn để nhận điểm và xuất hiện trên bảng xếp hạng tháng.",
+      "challengeCta": "Tạo sản phẩm ngay →",
+      "formTitle": "Đăng bài mới cùng cộng đồng",
+      "kindLabel": "Loại bài",
+      "kindStory": "Câu chuyện",
+      "kindPoster": "Poster",
+      "kindLesson": "Bài học tự làm",
+      "authorLabel": "Tên của bạn",
+      "titleLabel": "Tiêu đề ngắn gọn",
+      "bodyLabel": "Nội dung chia sẻ",
+      "submitLabel": "Đăng bài",
+      "okLabel": "Đã đăng bài của bạn — cảm ơn!",
+      "errLabel": "Chưa đăng được — vui lòng kiểm tra lại thông tin.",
+      "filterAll": "Tất cả",
+      "pointsSuffix": " đ",
+      "feedEmpty": "Chưa có bài nào — hãy là người đầu tiên chia sẻ!",
+      "circleTitle": "CLB Tây Nguyên & Tiếng Anh",
+      "circleDesc": "Nhóm học tập mở theo tháng, sinh hoạt trực tuyến cuối tuần.",
+      "circleNext": "Buổi sinh hoạt tiếp theo: Thứ Bảy, 20/12 — kể chuyện sử thi Dam San bằng tiếng Anh.",
+      "circleCta": "Đăng ký nhắc nhở tham gia",
+      "circleSoon": "Sắp có",
+      "boardTitle": "Bảng xếp hạng tích cực",
+      "boardDesc": "Tính điểm từ bài đăng, check-in và sản phẩm được duyệt."
+    }
+  },
+  "footer": {
+    "about": "Nền tảng số khám phá và kết nối di sản văn hóa Tây Nguyên: câu chuyện song ngữ, bản đồ, tham quan 360° và không gian học tiếng Anh qua di sản.",
+    "exploreTitle": "Khám phá",
+    "projectTitle": "Về dự án",
+    "project": "Sản phẩm mẫu của Khoa Lịch sử – Trường Đại học Sư phạm, Đại học Huế (2026).",
+    "license": "Nội dung do dự án tạo ra được công bố theo CC BY-NC-SA 4.0, trừ khi có ghi chú khác.",
+    "rights": "© 2026 Tây Nguyên số – Digital Central Highlands."
+  }
+}

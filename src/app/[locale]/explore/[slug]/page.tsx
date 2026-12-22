@@ -1,0 +1,349 @@
+import Link from "next/link";
+import type { Metadata } from "next";
+import { getDictionary } from "@/i18n";
+import { isLocale, type Locale } from "@/i18n/config";
+import { notFound } from "next/navigation";
+import { getPublishedPlace } from "@/lib/places";
+import { getPublishedArtifact } from "@/lib/artifacts";
+
+// Một slug dùng chung cho cả địa điểm và hiện vật (slug duy nhất trong từng
+// bảng); nếu trùng, địa điểm được ưu tiên.
+async function findItem(locale: Locale, slug: string) {
+  const place = await getPublishedPlace(locale, slug);
+  if (place) return { kind: "place" as const, place };
+  const artifact = await getPublishedArtifact(locale, slug);
+  if (artifact) return { kind: "artifact" as const, artifact };
+  return null;
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string; slug: string }>;
+}): Promise<Metadata> {
+  const { locale, slug } = await params;
+  if (!isLocale(locale)) return {};
+  const item = await findItem(locale, slug);
+  if (!item) return {};
+  const dict = await getDictionary(locale);
+  const name = item.kind === "place" ? item.place.name : item.artifact.name;
+  const description =
+    item.kind === "place"
+      ? (item.place.description ?? dict.pages.explore.desc)
+      : (item.artifact.description ?? dict.pages.explore.desc);
+  return {
+    title: name,
+    description,
+    alternates: {
+      canonical: `/${locale}/explore/${slug}`,
+      languages: {
+        vi: `/vi/explore/${slug}`,
+        en: `/en/explore/${slug}`,
+        "x-default": `/vi/explore/${slug}`,
+      },
+    },
+  };
+}
+
+export default async function ExploreDetailPage({
+  params,
+}: {
+  params: Promise<{ locale: string; slug: string }>;
+}) {
+  const { locale, slug } = await params;
+  if (!isLocale(locale)) notFound();
+  const [dict, item] = await Promise.all([
+    getDictionary(locale),
+    findItem(locale, slug),
+  ]);
+  if (!item) notFound();
+  const p = dict.pages.explore;
+  const backLink = (
+    <Link
+      href={`/${locale}/explore`}
+      className="mt-8 inline-block rounded-full border border-sage-200 px-4 py-2 text-xs text-stone-600"
+    >
+      {p.back}
+    </Link>
+  );
+
+  if (item.kind === "place") {
+    const place = item.place;
+    const d = place.rich;
+    const Card = ({ title, body }: { title: string; body: string }) => (
+      <div className="rounded-2xl border border-sage-200 bg-cream-50 px-4 py-4">
+        <h3 className="text-sm font-semibold text-forest-900">{title}</h3>
+        <p className="mt-2 whitespace-pre-line text-xs leading-5 text-stone-600">
+          {body}
+        </p>
+      </div>
+    );
+    const facts: Array<[string, string | null]> = [
+      [p.locationLabel, d?.location ?? null],
+      [p.periodLabel, d?.period ?? null],
+      [p.typeLabel, d?.type ?? null],
+      [p.communityLabel, d?.community ?? null],
+    ];
+    const shownFacts = facts.filter(([, value]) => value);
+    return (
+      <section className="mx-auto max-w-4xl px-4 py-12">
+        <div className="flex flex-wrap gap-1">
+          {place.category ? (
+            <span className="inline-block rounded-full bg-sage-100 px-2 py-0.5 text-[10px] font-semibold tracking-wide text-forest-800">
+              {place.category}
+            </span>
+          ) : null}
+          {d?.type ? (
+            <span className="inline-block rounded-full border border-sage-200 px-2 py-0.5 text-[10px] text-stone-500">
+              {d.type}
+            </span>
+          ) : null}
+          {place.provinceName ? (
+            <span className="inline-block rounded-full border border-sage-200 px-2 py-0.5 text-[10px] text-stone-500">
+              {place.provinceName}
+            </span>
+          ) : null}
+          {d?.minutes ? (
+            <span className="inline-block rounded-full border border-sage-200 px-2 py-0.5 text-[10px] text-stone-500">
+              {d.minutes} {p.minutesLabel}
+            </span>
+          ) : null}
+          {d?.hasFilm ? (
+            <span className="inline-block rounded-full bg-gold-100 px-2 py-0.5 text-[10px] font-semibold text-forest-900">
+              {p.filmBadge}
+            </span>
+          ) : null}
+        </div>
+        <h1 className="mt-3 text-3xl font-semibold text-forest-900">
+          {place.name}
+        </h1>
+        {place.cover ? (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img
+            src={`/api/media/${place.cover.path}`}
+            alt={place.cover.altKey ?? place.name}
+            loading="lazy"
+            className="mt-6 w-full rounded-2xl border border-sage-200 object-cover"
+          />
+        ) : null}
+        {d?.summary ? (
+          <p className="mt-4 text-sm leading-6 text-stone-600 sm:text-base">
+            {d.summary}
+          </p>
+        ) : null}
+        {d?.info ? (
+          <p className="mt-3 whitespace-pre-line text-sm leading-6 text-stone-600">
+            {d.info}
+          </p>
+        ) : null}
+        {shownFacts.length > 0 ? (
+          <dl className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2">
+            {shownFacts.map(([label, value]) => (
+              <div
+                key={label}
+                className="rounded-xl border border-sage-200 bg-sage-50 px-4 py-3"
+              >
+                <dt className="text-[10px] font-bold tracking-[0.18em] text-forest-700 uppercase">
+                  {label}
+                </dt>
+                <dd className="mt-1 text-sm text-stone-700">{value}</dd>
+              </div>
+            ))}
+          </dl>
+        ) : null}
+        {d && d.keywords.length > 0 ? (
+          <div className="mt-4 flex flex-wrap items-center gap-1">
+            <span className="text-[10px] font-bold tracking-[0.18em] text-stone-400 uppercase">
+              {p.keywordsLabel}
+            </span>
+            {d.keywords.map((k) => (
+              <span
+                key={k}
+                className="rounded-full border border-sage-200 px-2 py-0.5 text-[10px] text-stone-500"
+              >
+                {k}
+              </span>
+            ))}
+          </div>
+        ) : null}
+        {place.gallery.length > 0 ? (
+          <div>
+            <h2 className="mt-10 text-lg font-semibold text-forest-900">
+              {p.galleryTitle}
+            </h2>
+            <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3">
+              {place.gallery.map((g) => (
+                <div
+                  key={g.path}
+                  className="relative overflow-hidden rounded-xl border border-sage-200"
+                >
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={`/api/media/${g.path}`}
+                    alt={place.name}
+                    loading="lazy"
+                    className="aspect-[4/3] w-full object-cover"
+                  />
+                  {g.sphere ? (
+                    <span className="absolute top-1 left-1 rounded-full bg-forest-900/80 px-2 py-0.5 text-[9px] font-bold text-cream-50">
+                      {p.sphereBadge}
+                    </span>
+                  ) : null}
+                </div>
+              ))}
+            </div>
+          </div>
+        ) : null}
+        {d?.story ? (
+          <div>
+            <h2 className="mt-10 text-lg font-semibold text-forest-900">
+              {p.storyTitle}
+            </h2>
+            <p className="mt-3 whitespace-pre-line text-sm leading-7 text-stone-600">
+              {d.story}
+            </p>
+          </div>
+        ) : null}
+        {d && d.speak.length > 0 ? (
+          <div>
+            <h2 className="mt-10 text-lg font-semibold text-forest-900">
+              {p.speakTitle}
+            </h2>
+            <ol className="mt-3 list-decimal space-y-1 pl-5 text-sm leading-6 text-stone-600">
+              {d.speak.map((s) => (
+                <li key={s}>{s}</li>
+              ))}
+            </ol>
+          </div>
+        ) : null}
+        {d &&
+        (d.grammarTitle ||
+          d.grammarNote ||
+          d.vgTitle ||
+          d.vgNote ||
+          d.writePrompt ||
+          d.deepTeaser ||
+          d.camp) ? (
+          <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2">
+            {d.grammarTitle || d.grammarNote ? (
+              <Card title={d.grammarTitle ?? ""} body={d.grammarNote ?? ""} />
+            ) : null}
+            {d.vgTitle || d.vgNote ? (
+              <Card title={d.vgTitle ?? ""} body={d.vgNote ?? ""} />
+            ) : null}
+            {d.writePrompt ? (
+              <Card title={p.writeTitle} body={d.writePrompt} />
+            ) : null}
+            {d.deepTeaser ? (
+              <Card title={p.deepTitle} body={d.deepTeaser} />
+            ) : null}
+            {d.camp ? (
+              <div className="rounded-2xl border border-sage-200 bg-cream-50 px-4 py-4">
+                <h3 className="text-sm font-semibold text-forest-900">
+                  {p.campTitle}
+                </h3>
+                <div className="mt-2 flex flex-wrap gap-1">
+                  {d.camp.tiles ? (
+                    <span className="rounded-full bg-sage-100 px-2 py-0.5 text-[10px] font-semibold text-forest-800">
+                      {p.campTiles}
+                    </span>
+                  ) : null}
+                  {d.camp.match ? (
+                    <span className="rounded-full bg-sage-100 px-2 py-0.5 text-[10px] font-semibold text-forest-800">
+                      {p.campMatch}
+                    </span>
+                  ) : null}
+                  {d.camp.memory ? (
+                    <span className="rounded-full bg-sage-100 px-2 py-0.5 text-[10px] font-semibold text-forest-800">
+                      {p.campMemory}
+                    </span>
+                  ) : null}
+                </div>
+                <Link
+                  href={`/${locale}/experience`}
+                  className="mt-3 inline-block text-xs text-forest-700 underline"
+                >
+                  {p.campCta}
+                </Link>
+              </div>
+            ) : null}
+          </div>
+        ) : null}
+        {d && (d.credit || d.sources || d.statusNote) ? (
+          <div className="mt-10 rounded-2xl border border-sage-200 bg-sage-50 px-4 py-4 text-xs text-stone-500">
+            {d.credit ? (
+              <p>
+                <span className="font-semibold text-forest-800">
+                  {p.creditLabel}: 
+                </span>
+                {d.credit}
+              </p>
+            ) : null}
+            {d.sources ? (
+              <p className="mt-1 whitespace-pre-line">
+                <span className="font-semibold text-forest-800">
+                  {p.sourcesLabel}: 
+                </span>
+                {d.sources}
+              </p>
+            ) : null}
+            {d.statusNote ? (
+              <p className="mt-1 italic">
+                {p.statusLabel}: {d.statusNote}
+              </p>
+            ) : null}
+          </div>
+        ) : null}
+        {place.lat !== null && place.lng !== null ? (
+          <p className="mt-4 text-xs text-stone-400">
+            {p.coordinates}: {place.lat}, {place.lng}
+          </p>
+        ) : null}
+        {backLink}
+      </section>
+    );
+  }
+
+  const artifact = item.artifact;
+  return (
+    <section className="mx-auto max-w-3xl px-4 py-12">
+      <div className="flex flex-wrap gap-1">
+        {artifact.ethnicGroupName ? (
+          <span className="inline-block rounded-full bg-sage-100 px-2 py-0.5 text-[10px] font-semibold tracking-wide text-forest-800">
+            {artifact.ethnicGroupName}
+          </span>
+        ) : null}
+        {artifact.era ? (
+          <span className="inline-block rounded-full border border-sage-200 px-2 py-0.5 text-[10px] text-stone-500">
+            {p.era}: {artifact.era}
+          </span>
+        ) : null}
+        {artifact.material ? (
+          <span className="inline-block rounded-full border border-sage-200 px-2 py-0.5 text-[10px] text-stone-500">
+            {p.material}: {artifact.material}
+          </span>
+        ) : null}
+      </div>
+      <h1 className="mt-3 text-3xl font-semibold text-forest-900">
+        {artifact.name}
+      </h1>
+      {artifact.description ? (
+        <p className="mt-4 whitespace-pre-line text-sm leading-6 text-stone-600">
+          {artifact.description}
+        </p>
+      ) : null}
+      {artifact.placeSlug ? (
+        <p className="mt-4 text-xs">
+          <span className="text-stone-400">{p.relatedPlace}: </span>
+          <Link
+            href={`/${locale}/explore/${artifact.placeSlug}`}
+            className="text-forest-700 underline"
+          >
+            {artifact.placeName ?? artifact.placeSlug}
+          </Link>
+        </p>
+      ) : null}
+      {backLink}
+    </section>
+  );
+}

@@ -1,0 +1,234 @@
+{
+  "meta": {
+    "siteName": "Tây Nguyên số",
+    "title": "Digital Central Highlands – Tây Nguyên số",
+    "description": "A digital platform exploring and connecting the cultural heritage of the Central Highlands (Vietnam): bilingual stories, digital maps, 360° tours and an English-learning space built on the heritage itself."
+  },
+  "nav": {
+    "home": "Home",
+    "explore": "Explore heritage",
+    "language": "Language Hub",
+    "notebook": "Notebook",
+    "experience": "Experience",
+    "studio": "Studio",
+    "community": "Community"
+  },
+  "common": {
+    "viewAll": "View all",
+    "details": "View details",
+    "soon": "Detail page coming soon",
+    "comingSoon": "The content of this space is being prepared and reviewed together with the community.",
+    "backHome": "Back to home",
+    "switchLanguage": "Switch language"
+  },
+  "home": {
+    "heroEyebrow": "DIGITAL CENTRAL HIGHLANDS · TÂY NGUYÊN SỐ",
+    "heroTitle1": "Living heritage.",
+    "heroTitle2": "Connected languages.",
+    "heroDesc": "Discover the distinctive cultural stories of the 5 Central Highlands provinces, learn English through the heritage itself, and explore interactive digital spaces.",
+    "heroCta1": "Start exploring",
+    "heroCta2": "Explore digital spaces",
+    "stats": [
+      {
+        "value": "05",
+        "label": "Highland provinces"
+      },
+      {
+        "value": "06+",
+        "label": "Flagship heritage"
+      },
+      {
+        "value": "02",
+        "label": "Languages VI – EN"
+      },
+      {
+        "value": "128",
+        "label": "Community members"
+      }
+    ],
+    "journeyEyebrow": "START YOUR JOURNEY",
+    "journeyTitle": "Every heritage is a story",
+    "journeyDesc": "Travel through cultural cross-sections and meet the people, spaces and values passed down through generations.",
+    "journeyAll": "View all 8 heritage items",
+    "journeyCards": [
+      {
+        "chip": "Music & arts",
+        "caption": "UNESCO HERITAGE · CENTRAL HIGHLANDS",
+        "title": "Gong Culture Space"
+      },
+      {
+        "chip": "Architecture",
+        "caption": "MUSEUM SPACE · DAK LAK",
+        "title": "Traditional Ê Đê Long House"
+      },
+      {
+        "chip": "Crafts",
+        "caption": "TRADITIONAL CRAFT · CENTRAL HIGHLANDS",
+        "title": "Brocade Weaving Art"
+      }
+    ],
+    "spacesEyebrow": "EXPLORE THE SPACES",
+    "spacesTitle": "Seven spaces, one journey",
+    "spacesDesc": "Each space is a different way to meet the heritage: see, listen, learn, play and create."
+  },
+  "pages": {
+    "explore": {
+      "eyebrow": "EXPLORE HERITAGE",
+      "title": "Explore Central Highlands heritage",
+      "desc": "Discover tangible and intangible cultural values of the host communities, their distribution and bilingual stories.",
+      "filters": [
+        "All",
+        "Music",
+        "Architecture",
+        "Crafts",
+        "Literature"
+      ],
+      "empty": "No places have been published yet.",
+      "mapTitle": "Heritage map",
+      "coordinates": "Coordinates",
+      "back": "Back to explore",
+      "artifactsTitle": "Artifacts",
+      "artifactsEmpty": "No artifacts have been published yet.",
+      "era": "Era",
+      "material": "Material",
+      "group": "Ethnic group",
+      "relatedPlace": "Related place",
+      "locationLabel": "Location",
+      "periodLabel": "Period",
+      "typeLabel": "Type",
+      "communityLabel": "Community",
+      "minutesLabel": "minute visit",
+      "keywordsLabel": "Keywords",
+      "galleryTitle": "Image library",
+      "sphereBadge": "360°",
+      "storyTitle": "Story",
+      "speakTitle": "Speaking practice",
+      "grammarTitle": "Grammar",
+      "vgTitle": "Vocabulary",
+      "writeTitle": "Writing practice",
+      "deepTitle": "Explore deeper",
+      "campTitle": "Experience station",
+      "campTiles": "Tile match",
+      "campMatch": "Pair match",
+      "campMemory": "Memory flip",
+      "campCta": "Go to experience station",
+      "creditLabel": "Images",
+      "sourcesLabel": "Sources",
+      "statusLabel": "Content status",
+      "filmBadge": "Documentary film"
+    },
+    "language": {
+      "eyebrow": "LANGUAGE HUB",
+      "title": "Learn English through heritage",
+      "desc": "Thematic vocabulary, bilingual reading passages, pronunciation listening practice and hands-on experiences set in the Central Highlands cultural context.",
+      "empty": "No lessons yet — content is being prepared.",
+      "minutes": "min",
+      "words": "words",
+      "readMore": "Read lesson",
+      "story": "Story",
+      "info": "Information",
+      "grammar": "Grammar",
+      "speak": "Speaking practice",
+      "write": "Writing practice",
+      "vocabTitle": "Vocabulary",
+      "quizTitle": "Quick quiz",
+      "galleryTitle": "Gallery",
+      "sourcesTitle": "Credits & sources",
+      "backList": "Back to lessons",
+      "quizCheck": "Submit",
+      "quizRestart": "Retry",
+      "quizDone": "Score:",
+      "quizCorrect": "Correct!",
+      "quizWrong": "Not quite — see the explanation below.",
+      "quizExplain": "Explanation"
+    },
+    "notebook": {
+      "eyebrow": "MY COLLECTION",
+      "title": "My learning journey notebook",
+      "desc": "Track your English-through-heritage progress, review 3D flashcards and keep your own notes."
+    },
+    "experience": {
+      "eyebrow": "EXPERIENCE LAB",
+      "title": "Digital experience lab",
+      "desc": "Check-in map across 5 provinces, 360° tours, a sound room and games for all ages.",
+      "mapTitle": "Heritage map",
+      "soundTitle": "Heritage sound room",
+      "soundDesc": "Press play for instrument and performance samples; source and license are noted under each card.",
+      "performTitle": "Performances",
+      "performDesc": "Field recordings and footage compiled with artisans and communities.",
+      "playLabel": "Play",
+      "pauseLabel": "Pause",
+      "soonLabel": "Sample recording pending",
+      "creditLabel": "Source:",
+      "gameTitle": "Heritage quiz game",
+      "gameDesc": "Answer heritage questions to score points; streaks count and your best score is kept on this device.",
+      "qOf": "Question {i}/{n}",
+      "next": "Next question",
+      "restart": "Play again",
+      "score": "Score",
+      "best": "Best",
+      "correct": "Correct!",
+      "wrong": "Not quite",
+      "explain": "Explanation",
+      "done": "Round complete!",
+      "playAgain": "Play again",
+      "noQuestions": "No published questions yet."
+    },
+    "studio": {
+      "eyebrow": "CULTURE STUDIO",
+      "title": "Culture creation studio",
+      "desc": "Design heritage posters directly, download high-quality PNG files and share them with the Community.",
+      "hint": "Edit the fields below to see the poster update in real time.",
+      "themeLabel": "Heritage theme",
+      "paletteLabel": "Background palette",
+      "paletteForest": "Old-growth forest",
+      "paletteTextile": "Textile red-gold",
+      "paletteDawn": "Morning mist",
+      "sloganLabel": "Slogan (title)",
+      "messageLabel": "Message",
+      "authorLabel": "Author name",
+      "downloadLabel": "Download PNG",
+      "shareLabel": "Share to Community",
+      "shareSoon": "Community launches soon",
+      "previewCaption": "Poster preview — updates live as you type."
+    },
+    "community": {
+      "eyebrow": "COMMUNITY",
+      "title": "A community connecting cultures",
+      "desc": "A place for learners, educators and lovers of Central Highlands culture to share bilingual stories.",
+      "challengeEyebrow": "HERITAGE CHALLENGE · NOV–DEC 2026",
+      "challengeTitle": "Nov–Dec challenge: Tell the story of the Central Highlands in English",
+      "challengeDesc": "Share your learning artefacts to earn points and climb the monthly leaderboard.",
+      "challengeCta": "Create something now →",
+      "formTitle": "Post something with the community",
+      "kindLabel": "Post type",
+      "kindStory": "Story",
+      "kindPoster": "Poster",
+      "kindLesson": "Self-made lesson",
+      "authorLabel": "Your name",
+      "titleLabel": "Short title",
+      "bodyLabel": "What you want to share",
+      "submitLabel": "Post",
+      "okLabel": "Your post is live — thank you!",
+      "errLabel": "Could not post — please check the fields.",
+      "filterAll": "All",
+      "pointsSuffix": " pts",
+      "feedEmpty": "No posts yet — be the first to share!",
+      "circleTitle": "Central Highlands & English Club",
+      "circleDesc": "An open monthly study group meeting online on weekends.",
+      "circleNext": "Next session: Saturday, 20/12 — telling the Dam San epic in English.",
+      "circleCta": "Register for reminders",
+      "circleSoon": "Soon",
+      "boardTitle": "Positive leaderboard",
+      "boardDesc": "Points from posts, check-ins and approved artefacts."
+    }
+  },
+  "footer": {
+    "about": "A digital platform exploring and connecting the cultural heritage of the Central Highlands: bilingual stories, maps, 360° tours and an English-learning space built on the heritage.",
+    "exploreTitle": "Explore",
+    "projectTitle": "About the project",
+    "project": "A sample product of the Faculty of History – University of Sciences, Hue University (2026).",
+    "license": "Project-created content is published under CC BY-NC-SA 4.0 unless noted otherwise.",
+    "rights": "© 2026 Tây Nguyên số – Digital Central Highlands."
+  }
+}

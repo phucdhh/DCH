@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-taynguyen-50: #fdf8f3;
+  --color-taynguyen-100: #f8ead9;
+  --color-taynguyen-600: #a05c2c;
+  --color-taynguyen-700: #83491f;
+  --color-taynguyen-900: #4a2711;
+
+  /* Bảng màu theo mockup: xanh rêu + vàng gold + sage + kem */
+  --color-forest-600: #2e6b52;
+  --color-forest-700: #245743;
+  --color-forest-800: #1c4636;
+  --color-forest-900: #143327;
+  --color-gold-300: #e8c08a;
+  --color-gold-400: #d9a15c;
+  --color-gold-500: #c98d43;
+  --color-sage-50: #f2f6f0;
+  --color-sage-100: #e4ede1;
+  --color-sage-200: #cfe0cb;
+  --color-cream: #f7f5f0;
+  --color-cream-50: #f7f5f0;
+  --color-cream-100: #eae5d9;
+}

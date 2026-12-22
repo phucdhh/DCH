@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    
+    <linearGradient id="roofLeftGrad" x1="50%" y1="0%" x2="25%" y2="100%">
+      <stop offset="0%" stop-color="#FFD00B" />
+      <stop offset="55%" stop-color="#FFA500" />
+      <stop offset="82%" stop-color="#4AB8D8" />
+      <stop offset="100%" stop-color="#1E88E5" />
+    </linearGradient>
+    <linearGradient id="roofRightGrad" x1="50%" y1="0%" x2="75%" y2="100%">
+      <stop offset="0%" stop-color="#FFD00B" />
+      <stop offset="55%" stop-color="#FF9800" />
+      <stop offset="82%" stop-color="#4AB8D8" />
+      <stop offset="100%" stop-color="#1E88E5" />
+    </linearGradient>
+
+    
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE033" />
+      <stop offset="50%" stop-color="#FFB300" />
+      <stop offset="100%" stop-color="#FF7F00" />
+    </linearGradient>
+    <linearGradient id="pillarGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF8800" />
+      <stop offset="50%" stop-color="#FFC400" />
+      <stop offset="100%" stop-color="#FF7F00" />
+    </linearGradient>
+
+    
+    <linearGradient id="ridgeLeftGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#52D5FF" />
+      <stop offset="100%" stop-color="#1480FF" />
+    </linearGradient>
+    <linearGradient id="ridgeRightGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F70FF" />
+      <stop offset="100%" stop-color="#0342E3" />
+    </linearGradient>
+    <linearGradient id="wallBlueGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0B4AD4" />
+      <stop offset="50%" stop-color="#1478FF" />
+      <stop offset="100%" stop-color="#22A1FF" />
+    </linearGradient>
+
+    
+    <radialGradient id="gongOuterGrad" cx="45%" cy="38%" r="60%">
+      <stop offset="0%" stop-color="#FFE466" />
+      <stop offset="45%" stop-color="#F5A623" />
+      <stop offset="85%" stop-color="#D97A00" />
+      <stop offset="100%" stop-color="#A85200" />
+    </radialGradient>
+    <radialGradient id="gongKnobGrad" cx="40%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#FFF099" />
+      <stop offset="45%" stop-color="#FFC226" />
+      <stop offset="85%" stop-color="#E08000" />
+      <stop offset="100%" stop-color="#B05500" />
+    </radialGradient>
+    <linearGradient id="gongRingGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF099" />
+      <stop offset="50%" stop-color="#FFB800" />
+      <stop offset="100%" stop-color="#B85C00" />
+    </linearGradient>
+  </defs>
+
+  
+  <g fill="url(#goldGrad)">
+    <path d="M512 132 L530 162 L512 190 L494 162 Z" />
+    <path d="M512 178 C482 150 452 158 438 182 C448 184 456 176 468 172 C480 168 492 176 502 188 Z" />
+    <path d="M512 178 C542 150 572 158 586 182 C576 184 568 176 556 172 C544 168 532 176 522 188 Z" />
+    
+    <path d="M322 224 C300 222 286 204 282 180 C294 188 300 198 310 196 C320 194 322 178 312 172 C328 176 336 196 328 214 Z" />
+    <path d="M702 224 C724 222 738 204 742 180 C730 188 724 198 714 196 C704 194 702 178 712 172 C696 176 688 196 696 214 Z" />
+  </g>
+
+  
+  <path d="M512 196 C432 216 364 218 320 202 C292 340 240 500 146 640 C248 682 380 704 512 704 L512 196 Z" fill="url(#roofLeftGrad)" />
+  <path d="M512 196 C592 216 660 218 704 202 C732 340 784 500 878 640 C776 682 644 704 512 704 L512 196 Z" fill="url(#roofRightGrad)" />
+
+  
+  <g stroke="#E67300" stroke-width="4" fill="none" opacity="0.85">
+    <path d="M315 244 C382 260 448 266 512 266 C576 266 642 260 709 244" />
+    <path d="M308 270 C376 286 446 292 512 292 C578 292 648 286 716 270" />
+  </g>
+
+  
+  <g stroke="#FFD00B" stroke-width="5" fill="none" opacity="0.9">
+    <path d="M180 595 C280 636 396 654 512 654 C628 654 744 636 844 595" />
+    <path d="M158 625 C266 668 389 688 512 688 C635 688 758 668 866 625" />
+  </g>
+
+  
+  <rect x="260" y="610" width="504" height="160" fill="url(#wallBlueGrad)" />
+  
+  <rect x="292" y="655" width="44" height="100" rx="2" fill="#0634A8" stroke="#FF9800" stroke-width="6" />
+  <rect x="688" y="655" width="44" height="100" rx="2" fill="#0634A8" stroke="#FF9800" stroke-width="6" />
+
+  
+  <rect x="288" y="770" width="32" height="110" fill="#0A54D8" />
+  <rect x="336" y="770" width="24" height="110" fill="#063B9E" />
+  <rect x="664" y="770" width="24" height="110" fill="#063B9E" />
+  <rect x="704" y="770" width="32" height="110" fill="#0A54D8" />
+
+  
+  <path d="M512 196 C472 340 400 440 292 520 L318 544 C418 468 480 374 512 288 Z" fill="url(#ridgeLeftGrad)" />
+  <path d="M512 196 C552 340 624 440 732 520 L706 544 C606 468 544 374 512 288 Z" fill="url(#ridgeRightGrad)" />
+
+  
+  <path d="M512 315 L368 502 L656 502 Z" fill="#0645C9" stroke="#FF9800" stroke-width="8" stroke-linejoin="round" />
+
+  
+  <g stroke="url(#goldGrad)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    
+    <rect x="208" y="728" width="176" height="42" stroke-width="8" />
+    <line x1="208" y1="728" x2="266" y2="770" />
+    <line x1="266" y1="728" x2="208" y2="770" />
+    <line x1="266" y1="728" x2="324" y2="770" />
+    <line x1="324" y1="728" x2="266" y2="770" />
+    <line x1="324" y1="728" x2="384" y2="770" />
+    <line x1="384" y1="728" x2="324" y2="770" />
+    
+    <rect x="640" y="728" width="176" height="42" stroke-width="8" />
+    <line x1="640" y1="728" x2="698" y2="770" />
+    <line x1="698" y1="728" x2="640" y2="770" />
+    <line x1="698" y1="728" x2="756" y2="770" />
+    <line x1="756" y1="728" x2="698" y2="770" />
+    <line x1="756" y1="728" x2="816" y2="770" />
+    <line x1="816" y1="728" x2="756" y2="770" />
+  </g>
+  <rect x="200" y="766" width="624" height="16" rx="4" fill="url(#goldGrad)" />
+
+  
+  <rect x="228" y="782" width="28" height="98" fill="url(#pillarGrad)" />
+  <rect x="378" y="670" width="30" height="210" fill="url(#pillarGrad)" />
+  <rect x="616" y="670" width="30" height="210" fill="url(#pillarGrad)" />
+  <rect x="768" y="782" width="28" height="98" fill="url(#pillarGrad)" />
+
+  
+  <g fill="url(#goldGrad)">
+    <polygon points="448,750 462,750 434,880 416,880" />
+    <polygon points="576,750 562,750 590,880 608,880" />
+    <rect x="444" y="778" width="136" height="14" rx="3" />
+    <rect x="436" y="812" width="152" height="14" rx="3" />
+    <rect x="428" y="846" width="168" height="14" rx="3" />
+  </g>
+
+  
+  <g id="bronze-gong" transform="translate(512, 588)">
+    
+    <circle cx="0" cy="0" r="154" fill="#0645C9" />
+    <circle cx="0" cy="0" r="144" fill="url(#gongOuterGrad)" stroke="url(#gongRingGrad)" stroke-width="6" />
+    
+    <circle cx="0" cy="0" r="122" fill="none" stroke="#B85C00" stroke-width="4" opacity="0.65" />
+    <circle cx="0" cy="0" r="96" fill="none" stroke="#B85C00" stroke-width="3" opacity="0.6" />
+    <circle cx="0" cy="0" r="78" fill="none" stroke="#FFE066" stroke-width="2" opacity="0.8" />
+
+    
+    <g fill="#C46A00" opacity="0.85">
+      <polygon points="0,-74 10,-46 -10,-46" />
+      <polygon points="0,74 10,46 -10,46" />
+      <polygon points="-74,0 -46,10 -46,-10" />
+      <polygon points="74,0 46,10 46,-10" />
+      <polygon points="-52,-52 -25,-39 -39,-25" />
+      <polygon points="52,-52 39,-25 25,-39" />
+      <polygon points="-52,52 -39,25 -25,39" />
+      <polygon points="52,52 25,39 39,25" />
+    </g>
+
+    
+    <circle cx="0" cy="0" r="42" fill="#A85200" opacity="0.45" />
+    <circle cx="0" cy="0" r="36" fill="url(#gongKnobGrad)" />
+    <ellipse cx="-11" cy="-12" rx="12" ry="8" fill="#FFF8CC" opacity="0.55" transform="rotate(-35 -11 -12)" />
+  </g>
+</svg>

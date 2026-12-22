@@ -1,0 +1,188 @@
+import { getDictionary } from "@/i18n";
+import { isLocale } from "@/i18n/config";
+import { notFound } from "next/navigation";
+import PageBanner from "@/components/PageBanner";
+import ExploreMap from "@/components/ExploreMap";
+import AudioPlayer from "@/components/AudioPlayer";
+import HeritageGame from "@/components/HeritageGame";
+import { listPublishedPlaces } from "@/lib/places";
+import { listInstruments, listPerformances } from "@/lib/music";
+import { listGameQuestions } from "@/lib/lessons";
+
+// Không gian trải nghiệm số: bản đồ di sản,
+// phòng âm thanh di sản (nhạc cụ) và diễn xướng.
+export default async function ExperiencePage({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
+  if (!isLocale(locale)) notFound();
+  const dict = await getDictionary(locale);
+  const p = dict.pages.experience;
+  const [places, instruments, performances, gameQuestions] = await Promise.all([
+    listPublishedPlaces(locale),
+    listInstruments(locale),
+    listPerformances(locale),
+    listGameQuestions(locale, 10),
+  ]);
+  const mapPlaces = places
+    .filter((pl) => pl.lat != null && pl.lng != null)
+    .map((pl) => ({
+      slug: pl.slug,
+      name: pl.name,
+      lat: pl.lat as number,
+      lng: pl.lng as number,
+      category: pl.category,
+    }));
+
+  return (
+    <>
+      <PageBanner eyebrow={p.eyebrow} title={p.title} desc={p.desc} />
+
+      {mapPlaces.length > 0 ? (
+        <section className="mx-auto max-w-6xl px-4 py-10">
+          <h2 className="text-lg font-bold text-forest-900">{p.mapTitle}</h2>
+          <div className="mt-4">
+            <ExploreMap
+              places={mapPlaces}
+              locale={locale}
+              detailsLabel={dict.common.details}
+            />
+          </div>
+        </section>
+      ) : null}
+
+      <section className="mx-auto max-w-6xl px-4 py-10">
+        <h2 className="text-lg font-bold text-forest-900">{p.soundTitle}</h2>
+        <p className="mt-1 max-w-3xl text-sm text-stone-600">{p.soundDesc}</p>
+        <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {instruments.map((item) => (
+            <article
+              key={item.slug}
+              className="flex flex-col overflow-hidden rounded-2xl border border-sage-200 bg-white shadow-sm"
+            >
+              {item.coverPath ? (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img
+                  src={`/api/media/${item.coverPath}`}
+                  alt={item.name}
+                  className="h-40 w-full object-cover"
+                  loading="lazy"
+                />
+              ) : null}
+              <div className="flex flex-1 flex-col gap-2 p-4">
+                <div className="flex flex-wrap gap-1.5">
+                  {item.category ? (
+                    <span className="rounded-full bg-sage-100 px-2 py-0.5 text-[11px] font-medium text-forest-800">
+                      {item.category}
+                    </span>
+                  ) : null}
+                  {item.groupName ? (
+                    <span className="rounded-full bg-cream-100 px-2 py-0.5 text-[11px] font-medium text-stone-600">
+                      {item.groupName}
+                    </span>
+                  ) : null}
+                </div>
+                <h3 className="text-base font-bold text-forest-900">{item.name}</h3>
+                {item.howToPlay ? (
+                  <p className="text-xs leading-relaxed text-stone-600">{item.howToPlay}</p>
+                ) : null}
+                <div className="mt-auto pt-2">
+                  <AudioPlayer
+                    src={item.audio ? `/api/media/${item.audio.path}` : null}
+                    duration={item.audio?.durationSeconds ?? null}
+                    playLabel={p.playLabel}
+                    pauseLabel={p.pauseLabel}
+                    soonLabel={p.soonLabel}
+                  />
+                  {item.audio ? (
+                    <p className="mt-1.5 text-[10px] text-stone-400">
+                      {p.creditLabel} {item.audio.credit} · {item.audio.license}
+                    </p>
+                  ) : null}
+                </div>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-6xl px-4 py-10">
+        <h2 className="text-lg font-bold text-forest-900">{p.performTitle}</h2>
+        <p className="mt-1 max-w-3xl text-sm text-stone-600">{p.performDesc}</p>
+        <div className="mt-6 grid gap-6 sm:grid-cols-2">
+          {performances.map((item) => (
+            <article
+              key={item.slug}
+              className="flex flex-col overflow-hidden rounded-2xl border border-sage-200 bg-white shadow-sm sm:flex-row"
+            >
+              {item.coverPath ? (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img
+                  src={`/api/media/${item.coverPath}`}
+                  alt={item.name}
+                  className="h-40 w-full object-cover sm:h-auto sm:w-48"
+                  loading="lazy"
+                />
+              ) : null}
+              <div className="flex flex-1 flex-col gap-2 p-4">
+                <div className="flex flex-wrap gap-1.5">
+                  {item.type ? (
+                    <span className="rounded-full bg-sage-100 px-2 py-0.5 text-[11px] font-medium text-forest-800">
+                      {item.type}
+                    </span>
+                  ) : null}
+                  {item.groupName ? (
+                    <span className="rounded-full bg-cream-100 px-2 py-0.5 text-[11px] font-medium text-stone-600">
+                      {item.groupName}
+                    </span>
+                  ) : null}
+                </div>
+                <h3 className="text-base font-bold text-forest-900">{item.name}</h3>
+                {item.howToPlay ? (
+                  <p className="text-xs leading-relaxed text-stone-600">{item.howToPlay}</p>
+                ) : null}
+                <div className="mt-auto pt-2">
+                  <AudioPlayer
+                    src={item.audio ? `/api/media/${item.audio.path}` : null}
+                    duration={item.audio?.durationSeconds ?? null}
+                    playLabel={p.playLabel}
+                    pauseLabel={p.pauseLabel}
+                    soonLabel={p.soonLabel}
+                  />
+                  {item.audio ? (
+                    <p className="mt-1.5 text-[10px] text-stone-400">
+                      {p.creditLabel} {item.audio.credit} · {item.audio.license}
+                    </p>
+                  ) : null}
+                </div>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+      <section className="mx-auto max-w-6xl px-4 py-10">
+        <HeritageGame
+          items={gameQuestions}
+          locale={locale}
+          labels={{
+            title: p.gameTitle,
+            desc: p.gameDesc,
+            qOf: p.qOf,
+            next: p.next,
+            restart: p.restart,
+            score: p.score,
+            best: p.best,
+            correct: p.correct,
+            wrong: p.wrong,
+            explain: p.explain,
+            done: p.done,
+            playAgain: p.playAgain,
+            noQuestions: p.noQuestions,
+          }}
+        />
+      </section>
+    </>
+  );
+}

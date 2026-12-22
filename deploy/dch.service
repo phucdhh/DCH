@@ -1,0 +1,25 @@
+# systemd unit cho app Next.js trên LXC (chạy bằng systemd, không Docker)
+# Cài đặt: sudo cp deploy/dch.service /etc/systemd/system/ && sudo systemctl daemon-reload
+# và: sudo systemctl enable --now dch
+[Unit]
+Description=Digital Central Highlands (dch.pedu.vn)
+After=network-online.target postgresql.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=dch
+WorkingDirectory=/opt/dch/.next/standalone
+Environment=NODE_ENV=production
+Environment=PORT=3000
+Environment=HOSTNAME=127.0.0.1
+# Thư mục lưu ảnh upload (tạo sẵn: sudo mkdir -p /var/dch/media && sudo chown dch:dch /var/dch/media)
+Environment=MEDIA_DIR=/var/dch/media
+# DATABASE_URL nằm ở /etc/dch/db-secrets (chmod 600, không commit vào git)
+EnvironmentFile=/etc/dch/db-secrets
+ExecStart=/usr/bin/node server.js
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

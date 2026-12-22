@@ -1,0 +1,101 @@
+{
+  "_note": "Giai đoạn 3: nhạc cụ + diễn xướng Tây Nguyên. Ảnh Commons (credit/license ghi từng mục); âm mẫu tách từ File:Gong and Drum.ogv (CC BY-SA 3.0, User:Dragfyre) bằng ffmpeg libmp3lame. Chạy: node scripts/seed/seed-music.mjs",
+  "instruments": [
+    {
+      "slug": "cong-chieng-tay-nguyen",
+      "nameVi": "Cồng chiêng Tây Nguyên",
+      "nameEn": "Central Highlands gongs",
+      "ethnicGroup": null,
+      "category": "cồng chiêng",
+      "howToPlayVi": "Chiêng đồng treo trên giá gỗ, đánh bằng dùi bọc nóc; cả ensemble đánh theo mô-pattern lồng ghép, là nền nhạc cho múa và lễ hội nhà rông.",
+      "howToPlayEn": "Bronze gongs hang from a wooden frame and are struck with padded beaters; ensembles play interlocking patterns that accompany dancing and communal-house festivals.",
+      "image": {
+        "file": "File:Cong chieng Tay nguyen.jpg",
+        "credit": "Mai Trung Dung, Public domain"
+      },
+      "audio": {
+        "localFile": "audio-src/gong-and-drum.mp3",
+        "durationSeconds": 9.98,
+        "credit": "Âm thanh tách từ File:Gong and Drum.ogv, User:Dragfyre, CC BY-SA 3.0",
+        "license": "CC BY-SA 3.0"
+      }
+    },
+    {
+      "slug": "dan-ro-ba-na",
+      "nameVi": "Đàn Roh (Ba Na)",
+      "nameEn": "Roh zither (Ba Na)",
+      "ethnicGroup": "ba-na",
+      "category": "đàn dây",
+      "howToPlayVi": "Đàn dây của người Ba Na, đặt trước nhà rông; gảy/dượt tay trong dịp lễ hội và sinh hoạt cộng đồng buôn.",
+      "howToPlayEn": "A Ba Na string zither kept at the communal house; plucked and stroked during festivals and village community life.",
+      "image": {
+        "file": "File:Zither, Ba Na (Roh) - Vietnam Museum of Ethnology - Hanoi, Vietnam - DSC03316.JPG",
+        "credit": "Daderot, CC0"
+      },
+      "audio": null
+    },
+    {
+      "slug": "dan-xodang-rade",
+      "nameVi": "Đàn Xodang (Rade)",
+      "nameEn": "Xodang gong-zither (Rade)",
+      "ethnicGroup": "gia-rai",
+      "category": "đàn gõ dây",
+      "howToPlayVi": "Nhạc cụ truyền thống của người Rade ở Tây Nguyên; chơi trong dịp lễ hội, tiếp khách và báo hiệu của buôn làng.",
+      "howToPlayEn": "A traditional Rade instrument of the Central Highlands; played at festivals, for honoured guests and as village signals.",
+      "image": {
+        "file": "File:Goong zither, Xodang - Vietnam Museum of Ethnology - Hanoi, Vietnam - DSC03262.JPG",
+        "credit": "Daderot, CC0"
+      },
+      "audio": null
+    },
+    {
+      "slug": "ken-rlet-mnong",
+      "nameVi": "K'en Rlet (M'nong)",
+      "nameEn": "K'en rlet mouth organ (M'nong)",
+      "ethnicGroup": "m-nong",
+      "category": "hơi",
+      "howToPlayVi": "K'en rlet là k'en miệng (hòa tấu bằng hơi thổi qua ống tre) của người M'nong vùng Preh; thổi cùng lúc nhiều管 để tạo hòa âm.",
+      "howToPlayEn": "The M'nong mouth organ of the Preh area: breath blown through bamboo pipes sounds several pipes at once to create harmony.",
+      "image": {
+        "file": "File:Ken rlet (mouth organ), Mnong (Preh) - Vietnam Museum of Ethnology - Hanoi, Vietnam - DSC03254.JPG",
+        "credit": "Daderot, CC0"
+      },
+      "audio": null
+    },
+    {
+      "slug": "trung-co-tu",
+      "nameVi": "Trống Cơ Tu",
+      "nameEn": "Co Tu drum",
+      "ethnicGroup": null,
+      "category": "trống",
+      "howToPlayVi": "Trống da thuộc vùng Cơ Tu; đánh trong lễ hội, múa và rước, giữ nhịp cho các điệu múa chân trời.",
+      "howToPlayEn": "A hide drum of the Co Tu area; beaten at festivals, dances and processions, keeping rhythm for dance pieces.",
+      "image": {
+        "file": "File:Drum, Co Tu - Vietnam Museum of Ethnology - Hanoi, Vietnam - DSC03256.JPG",
+        "credit": "Daderot, CC0"
+      },
+      "audio": null
+    }
+  ],
+  "performances": [
+    {
+      "slug": "bien-dien-cong-chieng-ensemble",
+      "nameVi": "Hợp tấu cồng chiêng Tây Nguyên",
+      "nameEn": "Central Highlands gong ensemble",
+      "type": "nhạc cụ",
+      "placeId": null,
+      "howToPlayVi": "Ghi âm hiện trường một hợp tấu cồng chiêng kèm trống (10 giây, tách từ tư liệu video CC BY-SA 3.0 trên Commons).",
+      "howToPlayEn": "Field recording of a gong-and-drum ensemble (10 s, extracted from a CC BY-SA 3.0 video on Commons).",
+      "image": {
+        "file": "File:Tay Nguyen gongs.JPG",
+        "credit": "Dotuanhungdaklak, CC BY-SA 3.0"
+      },
+      "audio": {
+        "localFile": "audio-src/gong-and-drum.mp3",
+        "durationSeconds": 9.98,
+        "credit": "Âm thanh tách từ File:Gong and Drum.ogv, User:Dragfyre, CC BY-SA 3.0",
+        "license": "CC BY-SA 3.0"
+      }
+    }
+  ]
+}

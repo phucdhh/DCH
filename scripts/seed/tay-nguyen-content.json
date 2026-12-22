@@ -1,0 +1,265 @@
+{
+  "_note": "Seed contentcrawl từ khoá Tây Nguyên (2026-12-22). Ảnh từ Wikimedia Commons (resolve thumb 1600px lúc seed). Mô tả là BẢN THẢO cho nhóm nghiên cứu rà lại. Credit/license ghi theo extmetadata Commons.",
+  "provinces": [
+    {
+      "slug": "kon-tum",
+      "name": "Kon Tum"
+    },
+    {
+      "slug": "gia-lai",
+      "name": "Gia Lai"
+    },
+    {
+      "slug": "dak-lak",
+      "name": "Đắk Lắk"
+    },
+    {
+      "slug": "lam-dong",
+      "name": "Lâm Đồng"
+    }
+  ],
+  "ethnicGroups": [
+    {
+      "slug": "e-de",
+      "name": "Ê Đê"
+    },
+    {
+      "slug": "m-nong",
+      "name": "M'nong"
+    },
+    {
+      "slug": "ba-na",
+      "name": "Ba Na"
+    },
+    {
+      "slug": "co-ho",
+      "name": "Cơ Ho"
+    },
+    {
+      "slug": "gia-rai",
+      "name": "Jarai"
+    }
+  ],
+  "places": [
+    {
+      "slug": "nha-rong-ba-na",
+      "name": "Nhà rông người Ba Na",
+      "category": "kiến trúc truyền thống",
+      "province": "kon-tum",
+      "desc": "Nhà rông của người Ba Na là ngôi nhà cộng đồng giữa buôn, dựng trên cột gỗ lớn với mái nhọn lợp cỏ tranh hình lưỡi rìu vươn lên cao; nơi bàn việc làng, tiếp khách và bảo lưu phong tục truyền thống.",
+      "image": {
+        "file": "File:BahnarRong.jpg",
+        "credit": "User:Doron, CC BY-SA 3.0"
+      }
+    },
+    {
+      "slug": "nha-rong-go-giua-buon",
+      "name": "Nhà rông gỗ giữa buôn làng",
+      "category": "kiến trúc truyền thống",
+      "province": null,
+      "desc": "Nhà rông được dựng bằng tre, gỗ và cỏ tranh ngay tại khu vực trung tâm buôn; chiều cao có thể tới 18 m với dáng mái đặc trưng của không gian văn hóa Tây Nguyên.",
+      "image": {
+        "file": "File:Nhà rông (26149678118).jpg",
+        "credit": "Vinnie Cartabiano, CC BY 2.0"
+      }
+    },
+    {
+      "slug": "nha-rong-co-dang-mai-loi-rua",
+      "name": "Nhà rông cổ dáng mái lưỡi rìu",
+      "category": "kiến trúc truyền thống",
+      "province": null,
+      "desc": "Mái nhà rông nhọn xuôi dốc hình lưỡi rìu là nét kiến trúc đặc trưng của các buôn làng thiểu số Tây Nguyên; thân nhà to hơn nhiều lần nhà ở thường và rất cao.",
+      "image": {
+        "file": "File:Nhà Rông.jpg",
+        "credit": "A Young Bé, CC BY-SA 3.0"
+      }
+    },
+    {
+      "slug": "nha-cong-dong-gia-rai",
+      "name": "Nhà cộng đồng người Jarai",
+      "category": "kiến trúc truyền thống",
+      "province": "gia-lai",
+      "desc": "Nhà cộng đồng (nhà rông) của người Jarai là không gian sinh hoạt chung của buôn làng vùng Gia Lai; nơi tổ chức lễ hội, cồng chiêng và tiếp khách theo phong tục truyền thống.",
+      "image": {
+        "file": "File:Community Hall of Jarai Indigenous People.jpg",
+        "credit": "SOPHEAP92, CC BY-SA 4.0"
+      }
+    },
+    {
+      "slug": "nha-dai-m-nong",
+      "name": "Nhà dài người M'nong",
+      "category": "kiến trúc truyền thống",
+      "province": null,
+      "desc": "Nhà dài (nhà chung) của người M'nong là kiểu nhà sàn mái liên hoàn của các buôn làng vùng Đắk Lắk; phản ánh tổ chức xã hội mẫu hệ và phong tục ăn ở tập thể truyền thống.",
+      "image": {
+        "file": "File:House of peoble M'Nong.jpg",
+        "credit": "DXLINH, CC BY-SA 3.0"
+      }
+    },
+    {
+      "slug": "thac-pongour",
+      "name": "Thác Pongour",
+      "category": "danh lam thắng cảnh",
+      "province": "lam-dong",
+      "desc": "Thác trên sông Đa Nim thuộc xã Đức Trọng, Lâm Đồng, cách Đà Lạt chừng 50 km về hướng Nam; còn gọi là thác Bảy Tầng vì đổ từ độ cao gần 40 m, trải rộng hơn 100 m qua hệ thống đá bậc thang 7 tầng, bao quanh bởi rừng nguyên sinh khoảng 2,5 ha.",
+      "image": {
+        "file": "File:ThacPongour.jpg",
+        "credit": "Tú My, CC BY-SA 3.0"
+      },
+      "lat": 11.68837,
+      "lng": 108.266485,
+      "coordSource": "vi.wikipedia.org prop=coordinates"
+    },
+    {
+      "slug": "vu-quoc-gia-yok-don",
+      "name": "Vườn quốc gia Yok Đôn",
+      "category": "danh lam thắng cảnh",
+      "province": "dak-lak",
+      "lat": 12.9583,
+      "lng": 107.65,
+      "desc": "Vườn quốc gia được thành lập năm 1992 với diện tích 1.155,45 km², thuộc loại IUCN II; một trong những khu rừng thường xanh/khô hạn còn rộng của Tây Nguyên, thành phố gần nhất là Buôn Ma Thuột.",
+      "image": {
+        "file": "File:Yokdon01.JPG",
+        "credit": "Đỗ Tuấn Hưng, CC BY-SA 3.0"
+      }
+    },
+    {
+      "slug": "da-lat",
+      "name": "Đà Lạt",
+      "category": "danh lam thắng cảnh",
+      "province": "lam-dong",
+      "desc": "Thành phố cao nguyên của Lâm Đồng giữa cao nguyên Lang Biang; khí hậu mát mẻ quanh năm, là điểm đến nổi tiếng của toàn vùng Tây Nguyên.",
+      "image": {
+        "file": "File:Da Lat - Viet Nam.jpg",
+        "credit": "Tuong Lam Photos, CC BY-SA 4.0"
+      },
+      "lat": 11.940381,
+      "lng": 108.436866,
+      "coordSource": "vi.wikipedia.org prop=coordinates"
+    },
+    {
+      "slug": "buon-ma-thuot",
+      "name": "Buôn Ma Thuột",
+      "category": "danh lam thắng cảnh",
+      "province": "dak-lak",
+      "desc": "Trung tâm hành chính, văn hóa của tỉnh Đắk Lắk và là trái tim của không gian văn hóa cồng chiêng Tây Nguyên; quảng trường thành phố là nơi diễn ra lễ hội cà phê thường niên.",
+      "image": {
+        "file": "File:Quãng trường buôn ma thuột ngày lễ hội cà phê.jpg",
+        "credit": "JacobDavis19912000, CC BY-SA 4.0"
+      },
+      "lat": 12.684696,
+      "lng": 108.050915,
+      "coordSource": "vi.wikipedia.org prop=coordinates"
+    },
+    {
+      "slug": "nha-tho-da-da-lat",
+      "name": "Nhà thờ đá Đà Lạt",
+      "category": "danh lam thắng cảnh",
+      "province": "lam-dong",
+      "desc": "Nhà thờ đá (Cathedral of Da Lat) do người Pháp xây dựng đầu thế kỷ 20; công trình kiến trúc Gothic tiêu biểu giữa lòng thành phố Đà Lạt.",
+      "image": {
+        "file": "File:Cathedral of Da Lat 05.jpg",
+        "credit": "Diane Selwyn, Public domain"
+      },
+      "lat": 11.93640278,
+      "lng": 108.43763889,
+      "coordSource": "vi.wikipedia.org prop=coordinates"
+    }
+  ],
+  "artifacts": [
+    {
+      "slug": "bo-cong-chieng-tay-nguyen",
+      "name": "Bộ cồng chiêng Tây Nguyên",
+      "desc": "Bộ cồng chiêng gồm nhiều chiếc cỡ khác nhau treo trên giá gỗ; là nhạc cụ cộng đồng tiêu biểu của đồng bào Tây Nguyên, được chơi trong lễ hội, mừng nhà mới, cưới hỏi và tang lễ.",
+      "image": {
+        "file": "File:Bộ cồng chiêng.jpg",
+        "credit": "Bùi Thụy Đào Nguyên, CC BY-SA 3.0"
+      }
+    },
+    {
+      "slug": "cong-chieng-bao-tang-lam-dong",
+      "name": "Cồng chiêng trong Bảo tàng Lâm Đồng",
+      "desc": "Sưu tầm cồng chiêng của các dân tộc Lâm Đồng trưng bày trong bảo tàng; tư liệu cho thấy chiều sâu lịch sử của nhạc cụ đồng phương Nam.",
+      "image": {
+        "file": "File:Lam Dong Museum 09.JPG",
+        "credit": "Diane Selwyn, Public domain"
+      }
+    },
+    {
+      "slug": "cong-chieng-tay-nguyen-trung-bay",
+      "name": "Cồng chiêng Tây Nguyên trưng bày",
+      "desc": "Các chiếc cồng chiêng đồng được sắp xếp theo cỡ; mỗi chiếc một âm sắc, ghép thành chuỗi giao tiếp tinh thần của buôn làng Tây Nguyên.",
+      "image": {
+        "file": "File:Tay Nguyen gongs.JPG",
+        "credit": "Đỗ Tuấn Hưng, CC BY-SA 3.0"
+      }
+    },
+    {
+      "slug": "chieng-dong",
+      "name": "Chiêng đồng",
+      "desc": "Chiêng đồng đơn lẻ — đơn vị cơ bản của họ nhạc cụ cồng chiêng Tây Nguyên; mặt chiêng thường khắc hoa văn truyền thống.",
+      "image": {
+        "file": "File:Chiêng đồng.jpg",
+        "credit": "Trúc Đồng, CC BY-SA 4.0"
+      }
+    },
+    {
+      "slug": "drum-go-da-voi-gia-rai",
+      "name": "Drum gỗ da voi người Jarai",
+      "desc": "Trống gỗ khoét từ thân cây lớn, phủ da voi — nhạc cụ nghi lễ của người Jarai; hiện lưu giữ tại Bảo tàng Lịch sử Việt Nam.",
+      "ethnic": "gia-rai",
+      "image": {
+        "file": "File:Big drum, Giarai people, tree trunk with elephant skin - Museum of Vietnamese History - Ho Chi Minh City - DSC05777.JPG",
+        "credit": "Daderot, CC0"
+      }
+    },
+    {
+      "slug": "ca-phe-buon-ma-thuot",
+      "name": "Cà phê Buôn Ma Thuột",
+      "desc": "Đắk Lắk là thủ phủ cà phê của cả nước; những hàng cà phê quanh quảng trường Buôn Ma Thuột là địa chỉ quen thuộc của người yêu cà phê mỗi mùa lễ hội.",
+      "place": "buon-ma-thuot",
+      "image": {
+        "file": "File:Hàng cà phê ở quãng trường.jpg",
+        "credit": "JacobDavis19912000, CC BY-SA 4.0"
+      }
+    },
+    {
+      "slug": "com-lam-tay-nguyen",
+      "name": "Cơm lam Tây Nguyên",
+      "desc": "Gạo nếp được nhồi vào ống tre rồi nướng trên than hồng; cơm lam có mùi tre thơm, là lương thực truyền thống của dân tộc Tây Nguyên trên đường đi rẫy và trong lễ hội.",
+      "image": {
+        "file": "File:Cơm lam Tây Nguyên.jpg",
+        "credit": "Lam Nguyen, CC BY 2.0"
+      }
+    },
+    {
+      "slug": "ruou-can",
+      "name": "Rượu cần",
+      "desc": "Rượu lên men từ gạo nếp trong hũ/vò; người uống hút qua ống tre gọi là cần — nghi thức giao tiếp cộng đồng không thể thiếu trong nhà rông và lễ hội.",
+      "image": {
+        "file": "File:Ruou can jars in E De long house.png",
+        "credit": "Binh Giang, Public domain"
+      }
+    },
+    {
+      "slug": "le-hoi-ca-phe-buon-ma-thuot",
+      "name": "Lễ hội cà phê Buôn Ma Thuột",
+      "desc": "Ngày hội văn hóa – kinh tế của thành phố Buôn Ma Thuột; quy tụ không gian cà phê, cồng chiêng và các chương trình đường phố, pháo bông như trong ảnh.",
+      "place": "buon-ma-thuot",
+      "image": {
+        "file": "File:Pháo bông trong lễ hội cà phê.jpg",
+        "credit": "JacobDavis19912000, CC BY-SA 4.0"
+      }
+    },
+    {
+      "slug": "le-hoi-thuong-nien-m-nong-buon-don",
+      "name": "Lễ hội thường niên người M'nong ở Buôn Đôn",
+      "desc": "Lễ hội thường niên của người M'nong trên đất Buôn Đôn (vùng Yok Đôn) với cồng chiêng và các nghi lễ mừng may mắn; tư liệu chụp năm 2012.",
+      "ethnic": "m-nong",
+      "image": {
+        "file": "File:DKoehl Buon Don annual hunting ceremony 2012.jpg",
+        "credit": "Dan Koehl, CC BY 3.0"
+      }
+    }
+  ]
+}
