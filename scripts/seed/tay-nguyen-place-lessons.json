@@ -1,0 +1,384 @@
+{
+  "_note": "Bài học tiếng Anh cho 25 place thiếu lesson + 2 bài lễ hội (2026-12-24). Vocab: en/vi/pos/def/exampleVi/topic. Quiz: optsVi/optsEn theo thứ tự a-d, correct là chữ cái.",
+  "lessons": [
+    {
+      "slug": "nha-rong-kon-klor",
+      "level": "A2",
+      "minutes": 15,
+      "vocab": [
+        { "en": "communal house", "vi": "nhà cộng đồng", "pos": "n.", "def": "a house used by the whole village", "exVi": "Nhà rông Kon Klor là nhà cộng đồng của buôn.", "topic": "architecture" },
+        { "en": "roof", "vi": "mái nhà", "pos": "n.", "def": "the top cover of a building", "exVi": "Mái nhà rông rất cao và nổi bật.", "topic": "architecture" },
+        { "en": "staircase", "vi": "cầu thang", "pos": "n.", "def": "steps between levels", "exVi": "Cầu thang dẫn lên sàn nhà rông.", "topic": "architecture" },
+        { "en": "courtyard", "vi": "sân làng", "pos": "n.", "def": "an open space inside a village", "exVi": "Từ sân làng, quan sát hệ cột nhà rông.", "topic": "village" }
+      ],
+      "quiz": [
+        { "q": "Nhà rông Kon Klor nằm ở tỉnh nào?", "qEn": "Which province is Kon Klor communal house in?", "optsVi": ["Kon Tum", "Lâm Đồng", "Đắk Lắk", "Gia Lai"], "optsEn": ["Kon Tum", "Lam Dong", "Dak Lak", "Gia Lai"], "correct": "a", "exVi": "Kon Klor thuộc thành phố Kon Tum.", "exEn": "Kon Klor is in Kon Tum city." },
+        { "q": "Từ sân làng, du khách nên quan sát điều gì?", "qEn": "From the village yard, what should visitors observe?", "optsVi": ["Hệ cột và cầu thang", "Màu sơn tường", "Số tầng hầm", "Kích thước cửa sổ"], "optsEn": ["The columns and staircase", "The wall paint", "The basement", "The window size"], "correct": "a", "exVi": "Nguồn gợi ý quan sát hệ cột và cầu thang dẫn lên sàn.", "exEn": "The source suggests observing the columns and stairs to the floor." }
+      ]
+    },
+    {
+      "slug": "nha-tho-go-kon-tum",
+      "level": "A2",
+      "minutes": 15,
+      "vocab": [
+        { "en": "timber", "vi": "gỗ", "pos": "n.", "def": "wood used in building", "exVi": "Nhà thờ gỗ Kon Tum dựng bằng gỗ.", "topic": "architecture" },
+        { "en": "column", "vi": "cột", "pos": "n.", "def": "a upright pillar", "exVi": "Hàng cột gỗ tạo nên mặt đứng nhà thờ.", "topic": "architecture" },
+        { "en": "facade", "vi": "mặt đứng", "pos": "n.", "def": "the front of a building", "exVi": "Mặt đứng nhà thờ gợi nhắc nhà sàn Tây Nguyên.", "topic": "architecture" },
+        { "en": "stilt house", "vi": "nhà sàn", "pos": "n.", "def": "a house raised on posts", "exVi": "Chi tiết nhà sàn xuất hiện trong kiến trúc nhà thờ.", "topic": "architecture" }
+      ],
+      "quiz": [
+        { "q": "Chi tiết nào của nhà thờ gỗ Kon Tum gợi kiến trúc nhà sàn?", "qEn": "Which detail recalls stilt-house architecture?", "optsVi": ["Hàng cột gỗ", "Mái ngói đỏ", "Tháp chuông", "Cửa vòm"], "optsEn": ["The timber columns", "The red tile roof", "The bell tower", "The arched door"], "correct": "a", "exVi": "Nguồn: tìm chi tiết gợi kiến trúc nhà sàn trên hàng cột và mặt đứng.", "exEn": "Look for stilt-house elements on the columns and facade." }
+      ]
+    },
+    {
+      "slug": "toa-giam-muc-kon-tum",
+      "level": "A2",
+      "minutes": 12,
+      "vocab": [
+        { "en": "gallery", "vi": "hành lang", "pos": "n.", "def": "a long covered passage", "exVi": "Hành lang dài chạy dọc lối vào toà giám mục.", "topic": "architecture" },
+        { "en": "timber structure", "vi": "kết cấu gỗ", "pos": "n. phr.", "def": "the wooden frame of a building", "exVi": "Kết cấu gỗ của toà giám mục rất đặc trưng.", "topic": "architecture" },
+        { "en": "entrance", "vi": "lối vào", "pos": "n.", "def": "the way in", "exVi": "Dọc lối vào là công trình có hành lang dài.", "topic": "architecture" },
+        { "en": "permission", "vi": "sự cho phép", "pos": "n.", "def": "official agreement to enter", "exVi": "Hãy hỏi đơn vị quản lý về khu vực được phép tham quan.", "topic": "visit" }
+      ],
+      "quiz": [
+        { "q": "Du khách nên hỏi đơn vị quản lý điều gì?", "qEn": "What should visitors ask the site office?", "optsVi": ["Khu vực được phép tham quan", "Giá vé máy bay", "Lịch chiếu phim", "Thực đơn nhà hàng"], "optsEn": ["Which areas are open", "Flight prices", "Film schedule", "Restaurant menu"], "correct": "a", "exVi": "Nguồn: hỏi đơn vị quản lý về khu vực được phép tham quan.", "exEn": "Ask which areas are open to visitors." }
+      ]
+    },
+    {
+      "slug": "bao-tang-kon-tum",
+      "level": "A2",
+      "minutes": 15,
+      "vocab": [
+        { "en": "instrument", "vi": "nhạc cụ", "pos": "n.", "def": "a thing used to make music", "exVi": "Bảo tàng Kon Tum lưu giữ nhiều nhạc cụ.", "topic": "music" },
+        { "en": "ritual", "vi": "nghi lễ", "pos": "n.", "def": "a formal ceremony", "exVi": "Nhạc cụ được dùng trong nghi lễ của buôn làng.", "topic": "culture" },
+        { "en": "daily life", "vi": "sinh hoạt", "pos": "n. phr.", "def": "everyday activities", "exVi": "Đồ vật trong sinh hoạt phản ánh đời sống buôn làng.", "topic": "culture" },
+        { "en": "object", "vi": "đồ vật", "pos": "n.", "def": "a thing that is kept or used", "exVi": "Cách cộng đồng địa phương sử dụng đồ vật được giới thiệu.", "topic": "culture" }
+      ],
+      "quiz": [
+        { "q": "Bảo tàng Kon Tum gợi ý tìm hiểu điều gì?", "qEn": "What does Kon Tum Museum suggest exploring?", "optsVi": ["Nhạc cụ và cách dùng đồ vật", "Khí tượng thủy văn", "Lịch sử máy bay", "Đồ ăn đường phố"], "optsEn": ["Instruments and object use", "Weather records", "Aviation history", "Street food"], "correct": "a", "exVi": "Nguồn: tìm hiểu nhạc cụ và cách các cộng đồng sử dụng đồ vật.", "exEn": "Explore instruments and how communities use everyday objects." }
+      ]
+    },
+    {
+      "slug": "bien-ho-pleiku",
+      "level": "A2",
+      "minutes": 12,
+      "vocab": [
+        { "en": "lake", "vi": "hồ nước", "pos": "n.", "def": "a large body of water", "exVi": "Biển Hồ Pleiku là hồ trên cao nguyên.", "topic": "nature" },
+        { "en": "shore", "vi": "bờ hồ", "pos": "n.", "def": "the land along the water", "exVi": "Hình dáng bờ hồ rất dễ quan sát từ trên cao.", "topic": "nature" },
+        { "en": "upland", "vi": "cao nguyên", "pos": "n.", "def": "high flat land", "exVi": "Cao nguyên Tây Nguyên nổi tiếng với hồ và thác.", "topic": "nature" },
+        { "en": "terrain", "vi": "địa hình", "pos": "n.", "def": "the shape of the land", "exVi": "Địa hình xung quanh hồ rất đẹp.", "topic": "nature" }
+      ],
+      "quiz": [
+        { "q": "Biển Hồ Pleiku thuộc loại cảnh quan nào?", "qEn": "What kind of landscape is Lake Pleiku?", "optsVi": ["Hồ ngắm cảnh trên cao nguyên", "Vịnh biển", "Sông băng", "Đầm phá đồng bằng"], "optsEn": ["A plateau lake viewpoint", "A sea bay", "A glacier", "A delta lagoon"], "correct": "a", "exVi": "Nguồn: điểm ngắm cảnh hồ trên cao nguyên.", "exEn": "It is a lake viewpoint on the plateau." }
+      ]
+    },
+    {
+      "slug": "choa-minh-thanh",
+      "level": "A2",
+      "minutes": 12,
+      "vocab": [
+        { "en": "pagoda", "vi": "chùa", "pos": "n.", "def": "a Buddhist temple", "exVi": "Chùa Minh Thành ở giữa Pleiku.", "topic": "religion" },
+        { "en": "main hall", "vi": "chính điện", "pos": "n.", "def": "the main building of a pagoda", "exVi": "Đi từ sân vào chính điện, du khách quan sát mái chồng.", "topic": "religion" },
+        { "en": "layered roof", "vi": "lớp mái chồng", "pos": "n. phr.", "def": "roofs stacked in levels", "exVi": "Lớp mái chồng là điểm nhấn của chùa.", "topic": "architecture" },
+        { "en": "carving", "vi": "chạm khắc", "pos": "n.", "def": "decorative cut patterns", "exVi": "Đường nét chạm khắc trên các cấu kiện rất tinh xảo.", "topic": "architecture" }
+      ],
+      "quiz": [
+        { "q": "Từ sân chùa, du khách quan sát điều gì?", "qEn": "From the courtyard, what do visitors observe?", "optsVi": ["Lớp mái chồng và chi tiết chạm khắc", "Bể bơi", "Sân bay", "Hầm rượu"], "optsEn": ["Layered roofs and carved details", "A swimming pool", "An airport", "A wine cellar"], "correct": "a", "exVi": "Nguồn: quan sát lớp mái chồng và đường nét chạm khắc.", "exEn": "Observe the layered roofs and carved details." }
+      ]
+    },
+    {
+      "slug": "quang-truong-dai-doan-ket",
+      "level": "A2",
+      "minutes": 10,
+      "vocab": [
+        { "en": "square", "vi": "quảng trường", "pos": "n.", "def": "a large open public place", "exVi": "Quảng trường Đại Đoàn Kết nằm giữa Pleiku.", "topic": "city" },
+        { "en": "monument", "vi": "tượng đài", "pos": "n.", "def": "a structure remembering history", "exVi": "Tượng đài và phù điêu kết nối với sân rộng.", "topic": "city" },
+        { "en": "relief", "vi": "phù điêu", "pos": "n.", "def": "sculpture raised from a wall", "exVi": "Phù điêu kể chuyện địa phương.", "topic": "art" },
+        { "en": "open space", "vi": "sân rộng", "pos": "n. phr.", "def": "an area without buildings", "exVi": "Sân rộng là nơi sinh hoạt cộng đồng.", "topic": "city" }
+      ],
+      "quiz": [
+        { "q": "Quảng trường Đại Đoàn Kết ở thành phố nào?", "qEn": "Which city holds Dai Doan Ket Square?", "optsVi": ["Pleiku", "Buôn Ma Thuột", "Đà Lạt", "Kon Tum"], "optsEn": ["Pleiku", "Buon Ma Thuot", "Da Lat", "Kon Tum"], "correct": "a", "exVi": "Nguồn: không gian công cộng giữa Pleiku.", "exEn": "It is a public space in the middle of Pleiku." }
+      ]
+    },
+    {
+      "slug": "bao-tang-dak-lak",
+      "level": "A2",
+      "minutes": 15,
+      "vocab": [
+        { "en": "longhouse", "vi": "nhà dài", "pos": "n.", "def": "a long communal house of the Ê Đê", "exVi": "Bảo tàng Đắk Lắk khám phá nhà dài Ê Đê.", "topic": "architecture" },
+        { "en": "staircase", "vi": "cầu thang", "pos": "n.", "def": "steps between levels", "exVi": "Cầu thang nhà dài dẫn vào sàn chung.", "topic": "architecture" },
+        { "en": "living space", "vi": "không gian sinh hoạt", "pos": "n. phr.", "def": "areas used for daily life", "exVi": "Không gian sinh hoạt của người Ê Đê rất riêng.", "topic": "culture" },
+        { "en": "Ê Đê", "vi": "người Ê Đê", "pos": "n.", "def": "an ethnic group of the Central Highlands", "exVi": "Người Ê Đê gắn với nhà dài và cồng chiêng.", "topic": "culture" }
+      ],
+      "quiz": [
+        { "q": "Bảo tàng Đắk Lắk khám phá không gian sinh hoạt của ai?", "qEn": "Whose living spaces does the Dak Lak Museum explore?", "optsVi": ["Người Ê Đê", "Người Kinh", "Người Chăm", "Người Hoa"], "optsEn": ["The Ê Đê people", "The Kinh people", "The Cham people", "The Hoa people"], "correct": "a", "exVi": "Nguồn: khám phá nhà dài và không gian sinh hoạt của người Ê Đê.", "exEn": "It explores the Ê Đê longhouse and its living spaces." }
+      ]
+    },
+    {
+      "slug": "thac-dray-nur",
+      "level": "A2",
+      "minutes": 10,
+      "vocab": [
+        { "en": "waterfall", "vi": "thác nước", "pos": "n.", "def": "water falling from a high place", "exVi": "Thác Dray Nur là điểm tham quan cảnh quan.", "topic": "nature" },
+        { "en": "landscape", "vi": "cảnh quan", "pos": "n.", "def": "the visible features of an area", "exVi": "Cảnh quan thác nước rất hùng vĩ.", "topic": "nature" },
+        { "en": "entrance", "vi": "lối vào", "pos": "n.", "def": "the way in", "exVi": "Kiểm tra lối vào trước chuyến đi.", "topic": "visit" },
+        { "en": "weather", "vi": "thời tiết", "pos": "n.", "def": "the condition of the air and sky", "exVi": "Thời tiết ảnh hưởng đến lối xuống bờ thác.", "topic": "nature" }
+      ],
+      "quiz": [
+        { "q": "Trước chuyến đi thác Dray Nur, du khách nên kiểm tra gì?", "qEn": "Before visiting Dray Nur falls, what should travellers check?", "optsVi": ["Lối vào và thời tiết", "Giá vé tàu", "Lịch hòa nhạc", "Độ sâu của hồ"], "optsEn": ["Access and weather", "Train fares", "Concert schedule", "Lake depth"], "correct": "a", "exVi": "Nguồn: kiểm tra lối vào và điều kiện thời tiết.", "exEn": "Check access and weather before visiting the falls." }
+      ]
+    },
+    {
+      "slug": "bao-tang-the-gi-ca-phe",
+      "level": "A2",
+      "minutes": 15,
+      "vocab": [
+        { "en": "coffee", "vi": "cà phê", "pos": "n.", "def": "a drink made from roasted beans", "exVi": "Cà phê Buôn Ma Thuột nổi tiếng cả nước.", "topic": "food" },
+        { "en": "curved roof", "vi": "khối mái uốn cong", "pos": "n. phr.", "def": "a roof shaped like a curve", "exVi": "Từ lối vào, quan sát các khối mái uốn cong.", "topic": "architecture" },
+        { "en": "entrance", "vi": "lối vào", "pos": "n.", "def": "the way in", "exVi": "Lối vào bảo tàng hướng về các khối mái.", "topic": "architecture" },
+        { "en": "processing tool", "vi": "dụng cụ chế biến", "pos": "n. phr.", "def": "a tool used to process beans", "exVi": "Câu chuyện cà phê được kể qua dụng cụ chế biến.", "topic": "food" }
+      ],
+      "quiz": [
+        { "q": "Câu chuyện cà phê được tìm hiểu qua điều gì?", "qEn": "How is the coffee story explored?", "optsVi": ["Qua dụng cụ chế biến", "Qua bản đồ sao", "Qua phim hoạt hình", "Qua thời trang"], "optsEn": ["Through processing tools", "Through star maps", "Through cartoons", "Through fashion"], "correct": "a", "exVi": "Nguồn: tìm hiểu câu chuyện cà phê qua dụng cụ chế biến.", "exEn": "Explore the history of coffee through processing tools." }
+      ]
+    },
+    {
+      "slug": "nha-day-buon-ma-thuot",
+      "level": "A2",
+      "minutes": 12,
+      "vocab": [
+        { "en": "historic site", "vi": "di tích lịch sử", "pos": "n. phr.", "def": "a place remembered from history", "exVi": "Nhà đày Buôn Ma Thuột là di tích lịch sử.", "topic": "history" },
+        { "en": "courtyard", "vi": "sân", "pos": "n.", "def": "an open space inside a site", "exVi": "Sân, tường bao và dãy phòng giam tạo nên khu di tích.", "topic": "history" },
+        { "en": "enclosure wall", "vi": "tường bao", "pos": "n. phr.", "def": "a wall around a site", "exVi": "Tường bao bao quanh khu nhà đày.", "topic": "history" },
+        { "en": "cell block", "vi": "dãy phòng giam", "pos": "n. phr.", "def": "a row of prison cells", "exVi": "Các dãy phòng giam gợi ký ức người bị giam giữ.", "topic": "history" }
+      ],
+      "quiz": [
+        { "q": "Muốn hiểu ký ức người bị giam giữ, du khách nên theo dõi điều gì?", "qEn": "What should visitors follow to understand prisoners' memories?", "optsVi": ["Bảng thuyết minh", "Giá vé", "Lịch biểu diễn", "Sơ đồ thành phố"], "optsEn": ["The exhibit panels", "Ticket prices", "Show schedule", "City map"], "correct": "a", "exVi": "Nguồn: theo dõi bảng thuyết minh để hiểu ký ức người bị giam giữ.", "exEn": "Read the exhibits about people imprisoned here." }
+      ]
+    },
+    {
+      "slug": "buon-ako-dhong",
+      "level": "A2",
+      "minutes": 12,
+      "vocab": [
+        { "en": "longhouse", "vi": "nhà dài", "pos": "n.", "def": "a long communal house", "exVi": "Buôn Akô Dhông lưu giữ kiến trúc nhà dài Ê Đê.", "topic": "architecture" },
+        { "en": "village", "vi": "buôn", "pos": "n.", "def": "a village of ethnic minority groups", "exVi": "Không gian buôn rất thoáng đãng.", "topic": "village" },
+        { "en": "resident", "vi": "gia chủ", "pos": "n.", "def": "a person who lives in a house", "exVi": "Xin phép gia chủ trước khi vào nhà.", "topic": "visit" },
+        { "en": "permission", "vi": "sự cho phép", "pos": "n.", "def": "official agreement", "exVi": "Cần xin phép trước khi chụp ảnh.", "topic": "visit" }
+      ],
+      "quiz": [
+        { "q": "Trước khi vào nhà hoặc chụp ảnh ở buôn, du khách cần làm gì?", "qEn": "Before entering a home or taking pictures, what should visitors do?", "optsVi": ["Xin phép gia chủ", "Mua vé trước", "Đổi giày", "Hát một bài"], "optsEn": ["Ask residents for permission", "Buy tickets first", "Change shoes", "Sing a song"], "correct": "a", "exVi": "Nguồn: xin phép gia chủ trước khi vào nhà hay chụp ảnh.", "exEn": "Ask residents before entering a home or taking pictures." }
+      ]
+    },
+    {
+      "slug": "choa-khai-doan",
+      "level": "A2",
+      "minutes": 12,
+      "vocab": [
+        { "en": "roofline", "vi": "đường mái", "pos": "n.", "def": "the outline of a roof", "exVi": "Từ sân chùa, quan sát đường mái.", "topic": "architecture" },
+        { "en": "column", "vi": "hàng cột", "pos": "n.", "def": "a row of pillars", "exVi": "Hàng cột chùa Khải Đoan rất uy nghi.", "topic": "architecture" },
+        { "en": "veranda", "vi": "hiên", "pos": "n.", "def": "a covered path along a building", "exVi": "Hiên nối nội thất gỗ với sân chùa.", "topic": "architecture" },
+        { "en": "timber interior", "vi": "nội thất gỗ", "pos": "n. phr.", "def": "wooden indoor space", "exVi": "Nội thất gỗ bên trong chùa rất ấm.", "topic": "architecture" }
+      ],
+      "quiz": [
+        { "q": "Sự chuyển tiếp nào được quan sát ở chùa Khải Đoan?", "qEn": "Which transition is observed at Khai Doan Pagoda?", "optsVi": ["Giữa hiên và nội thất gỗ", "Giữa sân bay và đường ray", "Giữa hồ và đồng", "Giữa tường và mái tôn"], "optsEn": ["From veranda to timber interior", "From airport to railway", "From lake to field", "From wall to tin roof"], "correct": "a", "exVi": "Nguồn: sự chuyển tiếp giữa hiên và nội thất gỗ.", "exEn": "Look at the transition from veranda to timber interior." }
+      ]
+    },
+    {
+      "slug": "thac-lieng-nung",
+      "level": "A2",
+      "minutes": 10,
+      "vocab": [
+        { "en": "cliff", "vi": "vách đá", "pos": "n.", "def": "a steep rock face", "exVi": "Quan sát vách đá từ khu vực được phép.", "topic": "nature" },
+        { "en": "cascade", "vi": "dòng thác", "pos": "n.", "def": "a small waterfall", "exVi": "Dòng thác Liêng Nung đổ qua vách đá.", "topic": "nature" },
+        { "en": "viewpoint", "vi": "điểm quan sát", "pos": "n.", "def": "a place to look at scenery", "exVi": "Chỉ quan sát từ điểm quan sát được phép.", "topic": "visit" },
+        { "en": "access", "vi": "điều kiện tiếp cận", "pos": "n.", "def": "the way to reach a place", "exVi": "Hỏi trước về điều kiện tiếp cận thác.", "topic": "visit" }
+      ],
+      "quiz": [
+        { "q": "Du khách nên quan sát thác Liêng Nung từ đâu?", "qEn": "From where should visitors observe Lieng Nung falls?", "optsVi": ["Khu vực quan sát được phép", "Trên đỉnh thác", "Dưới chân thác ban đêm", "Từ máy bay"], "optsEn": ["Designated viewpoints", "On top of the falls", "Below the falls at night", "From a plane"], "correct": "a", "exVi": "Nguồn: quan sát từ khu vực tham quan được phép.", "exEn": "Observe from designated viewpoints." }
+      ]
+    },
+    {
+      "slug": "ho-ta-dung",
+      "level": "A2",
+      "minutes": 10,
+      "vocab": [
+        { "en": "lake", "vi": "hồ nước", "pos": "n.", "def": "a large body of water", "exVi": "Hồ Tà Đùng đẹp với các đảo nhỏ.", "topic": "nature" },
+        { "en": "islet", "vi": "đảo nhỏ", "pos": "n.", "def": "a small island", "exVi": "Các đảo nhỏ nổi giữa hồ Tà Đùng.", "topic": "nature" },
+        { "en": "highland terrain", "vi": "địa hình cao nguyên", "pos": "n. phr.", "def": "the shape of plateau land", "exVi": "Hồ nằm giữa địa hình cao nguyên.", "topic": "nature" },
+        { "en": "approximate", "vi": "mang tính tham khảo", "pos": "adj.", "def": "not exact", "exVi": "Toạ độ hồ Tà Đùng mang tính tham khảo.", "topic": "visit" }
+      ],
+      "quiz": [
+        { "q": "Hồ Tà Đùng được gợi ý để làm gì?", "qEn": "What is Ta Dung Lake suggested for?", "optsVi": ["Ngắm cảnh hồ và đảo nhỏ", "Lặn biển", "Trượt tuyết", "Câu cá san hô"], "optsEn": ["Viewing the lake and islets", "Sea diving", "Skiing", "Coral fishing"], "correct": "a", "exVi": "Nguồn: điểm gợi ý ngắm cảnh hồ và các đảo nhỏ.", "exEn": "A suggested viewpoint over the lake and its islands." }
+      ]
+    },
+    {
+      "slug": "nha-tho-gia-nghia",
+      "level": "A2",
+      "minutes": 10,
+      "vocab": [
+        { "en": "facade", "vi": "mặt đứng", "pos": "n.", "def": "the front of a building", "exVi": "Quan sát mặt đứng nhà thờ Gia Nghĩa.", "topic": "architecture" },
+        { "en": "gathering space", "vi": "sân sinh hoạt", "pos": "n. phr.", "def": "an area for community meetings", "exVi": "Sân sinh hoạt là nơi cộng đồng tụ họp.", "topic": "community" },
+        { "en": "entrance", "vi": "lối vào", "pos": "n.", "def": "the way in", "exVi": "Lối vào dẫn ra sân sinh hoạt.", "topic": "architecture" },
+        { "en": "service hour", "vi": "giờ hành lễ", "pos": "n. phr.", "def": "the time of a religious ceremony", "exVi": "Tôn trọng giờ hành lễ của cộng đồng.", "topic": "religion" }
+      ],
+      "quiz": [
+        { "q": "Du khách cần tôn trọng điều gì khi thăm nhà thờ Gia Nghĩa?", "qEn": "What should visitors respect at Gia Nghia church?", "optsVi": ["Giờ hành lễ của cộng đồng", "Màu áo thờ", "Số ghế ngồi", "Nhạc nền buổi lễ"], "optsEn": ["The community service hours", "The robe colour", "The number of chairs", "The background music"], "correct": "a", "exVi": "Nguồn: tôn trọng giờ hành lễ của cộng đồng.", "exEn": "Respect the community service hours." }
+      ]
+    },
+    {
+      "slug": "bao-tang-lam-dong",
+      "level": "A2",
+      "minutes": 12,
+      "vocab": [
+        { "en": "clothing", "vi": "trang phục", "pos": "n.", "def": "things people wear", "exVi": "Trang phục địa phương được trưng bày ở bảo tàng.", "topic": "culture" },
+        { "en": "object", "vi": "vật dụng", "pos": "n.", "def": "a thing that is used", "exVi": "Vật dụng sinh hoạt kể chuyện buôn làng.", "topic": "culture" },
+        { "en": "local life", "vi": "đời sống địa phương", "pos": "n. phr.", "def": "the way people live here", "exVi": "Bảo tàng giới thiệu đời sống văn hóa địa phương.", "topic": "culture" },
+        { "en": "starting point", "vi": "điểm khởi đầu", "pos": "n. phr.", "def": "the place where a journey begins", "exVi": "Bảo tàng Lâm Đồng là điểm khởi đầu tìm hiểu vùng đất.", "topic": "visit" }
+      ],
+      "quiz": [
+        { "q": "Bảo tàng Lâm Đồng là điểm khởi đầu để tìm hiểu điều gì?", "qEn": "The Lam Dong Museum is a starting point to explore what?", "optsVi": ["Trang phục, vật dụng, đời sống địa phương", "Lịch sử tàu hỏa", "Khí quyển", "Thế giới động vật"], "optsEn": ["Clothing, objects and local life", "Railway history", "The atmosphere", "Wild animals"], "correct": "a", "exVi": "Nguồn: điểm khởi đầu tìm hiểu trang phục, vật dụng và đời sống.", "exEn": "Explore clothing, objects and cultural life." }
+      ]
+    },
+    {
+      "slug": "dinh-bao-dai",
+      "level": "A2",
+      "minutes": 12,
+      "vocab": [
+        { "en": "villa (palace)", "vi": "dinh", "pos": "n.", "def": "a grand house", "exVi": "Dinh III Bảo Đại nằm trên sườn đồi Đà Lạt.", "topic": "history" },
+        { "en": "window", "vi": "cửa sổ", "pos": "n.", "def": "an opening in a wall for light", "exVi": "Quan sát cửa sổ và bố trí phòng trong dinh.", "topic": "architecture" },
+        { "en": "room layout", "vi": "bố trí phòng", "pos": "n. phr.", "def": "how rooms are arranged", "exVi": "Bố trí phòng phản ánh lối sống cung đình.", "topic": "architecture" },
+        { "en": "hillside", "vi": "sườn đồi", "pos": "n.", "def": "the side of a hill", "exVi": "Kiến trúc dinh gắn với sườn đồi thông.", "topic": "nature" }
+      ],
+      "quiz": [
+        { "q": "Dọc lối vườn vào dinh Bảo Đại III, du khách quan sát điều gì?", "qEn": "Along the garden path to Bao Dai III palace, what do visitors observe?", "optsVi": ["Cửa sổ, bố trí phòng, mối liên hệ với sườn đồi", "Bể cá voi", "Tháp quan sát", "Vườn nho"], "optsEn": ["Windows, room layout and hillside setting", "A whale tank", "An observation tower", "A vineyard"], "correct": "a", "exVi": "Nguồn: quan sát cửa sổ, bố trí phòng và mối liên hệ với sườn đồi.", "exEn": "Explore the rooms, windows and hillside setting." }
+      ]
+    },
+    {
+      "slug": "thien-vien-truc-lam",
+      "level": "A2",
+      "minutes": 12,
+      "vocab": [
+        { "en": "garden", "vi": "sân vườn", "pos": "n.", "def": "land planted with plants", "exVi": "Sân vườn thiền viện rất yên tĩnh.", "topic": "religion" },
+        { "en": "path", "vi": "lối đi", "pos": "n.", "def": "a track between places", "exVi": "Lối đi dẫn qua các gian nhà.", "topic": "religion" },
+        { "en": "Buddhist architecture", "vi": "kiến trúc Phật giáo", "pos": "n. phr.", "def": "the style of Buddhist buildings", "exVi": "Kiến trúc Phật giáo hòa cùng cảnh quan đồi thông.", "topic": "religion" },
+        { "en": "pine hill", "vi": "đồi thông", "pos": "n. phr.", "def": "a hill covered with pine trees", "exVi": "Đồi thông quanh thiền viện rất đẹp.", "topic": "nature" }
+      ],
+      "quiz": [
+        { "q": "Thiền viện Trúc Lâm gợi ý khám phá mối liên hệ giữa những gì?", "qEn": "What relationship does Truc Lam monastery suggest exploring?", "optsVi": ["Sân vườn, lối đi, kiến trúc, đồi thông", "Sân bay, đường cao tốc", "Hồ cá, nhà máy", "Cổng trời, cáp treo"], "optsEn": ["Gardens, paths, architecture, pine hills", "Airport, highway", "Fish pond, factory", "Cloud gate, cable car"], "correct": "a", "exVi": "Nguồn: mối liên hệ sân vườn, lối đi, kiến trúc Phật giáo và đồi thông.", "exEn": "Explore gardens, paths, Buddhist architecture and pine hills." }
+      ]
+    },
+    {
+      "slug": "khong-gian-cong-chieng-tay-nguyen",
+      "level": "A2",
+      "minutes": 15,
+      "vocab": [
+        { "en": "gong", "vi": "cồng chiêng", "pos": "n.", "def": "a bronze percussion instrument", "exVi": "Tiếng cồng chiêng vang giữa đại ngàn.", "topic": "music" },
+        { "en": "ensemble", "vi": "hội tấu", "pos": "n.", "def": "a group of musicians", "exVi": "Hội tấu cồng chiêng diễn ra trong lễ hội.", "topic": "music" },
+        { "en": "ritual space", "vi": "không gian nghi lễ", "pos": "n. phr.", "def": "an area for ceremonies", "exVi": "Nhà Rông là không gian nghi lễ của buôn.", "topic": "culture" },
+        { "en": "intangible heritage", "vi": "di sản phi vật thể", "pos": "n. phr.", "def": "traditions passed down orally", "exVi": "Không gian văn hóa Cồng chiêng là di sản phi vật thể.", "topic": "culture" }
+      ],
+      "quiz": [
+        { "q": "Không gian văn hóa Cồng chiêng Tây Nguyên thuộc loại di sản nào?", "qEn": "The Central Highlands Gong space belongs to which heritage type?", "optsVi": ["Di sản phi vật thể", "Di sản thiên nhiên thế giới", "Di sản công nghiệp", "Di sản số"], "optsEn": ["Intangible heritage", "Natural world heritage", "Industrial heritage", "Digital heritage"], "correct": "a", "exVi": "Cồng chiêng Tây Nguyên được UNESCO công nhận là di sản phi vật thể.", "exEn": "The Gong space of the Central Highlands is intangible heritage." }
+      ]
+    },
+    {
+      "slug": "nha-dai-truyen-thong-e-de",
+      "level": "A2",
+      "minutes": 15,
+      "vocab": [
+        { "en": "longhouse", "vi": "nhà dài", "pos": "n.", "def": "a long communal house", "exVi": "Nhà dài truyền thống của người Ê Đê rất đồ sộ.", "topic": "architecture" },
+        { "en": "thatch", "vi": "tranh lợp mái", "pos": "n.", "def": "dried plant material for roofing", "exVi": "Mái tranh lợp che cả gian nhà dài.", "topic": "architecture" },
+        { "en": "veranda", "vi": "hiên", "pos": "n.", "def": "a covered path along a building", "exVi": "Hiên nhà dài là nơi tiếp khách.", "topic": "architecture" },
+        { "en": "staircase", "vi": "cầu thang", "pos": "n.", "def": "steps between levels", "exVi": "Cầu thang gỗ dẫn lên sàn nhà.", "topic": "architecture" }
+      ],
+      "quiz": [
+        { "q": "Nhà dài truyền thống gắn với cộng đồng nào?", "qEn": "The traditional longhouse belongs to which community?", "optsVi": ["Người Ê Đê", "Người Dao", "Người Thái", "Người Khmer"], "optsEn": ["The Ê Đê people", "The Dao people", "The Thai people", "The Khmer people"], "correct": "a", "exVi": "Nhà dài là biểu tượng không gian sống của người Ê Đê.", "exEn": "The longhouse is a symbol of Ê Đê living space." }
+      ]
+    },
+    {
+      "slug": "nguc-kon-tum",
+      "level": "B1",
+      "minutes": 15,
+      "vocab": [
+        { "en": "prison", "vi": "ngục", "pos": "n.", "def": "a place where prisoners are kept", "exVi": "Ngục Kon Tum là di tích lịch sử quốc gia.", "topic": "history" },
+        { "en": "enclosure wall", "vi": "tường bao", "pos": "n. phr.", "def": "a wall around a site", "exVi": "Hàng tường bao bao quanh khu ngục.", "topic": "history" },
+        { "en": "corridor", "vi": "hành lang", "pos": "n.", "def": "a passage inside a building", "exVi": "Hành lang chuồng giam còn nguyên dấu vết.", "topic": "history" },
+        { "en": "national monument", "vi": "di tích quốc gia", "pos": "n. phr.", "def": "a site ranked by the state", "exVi": "Ngục Kon Tum được xếp hạng năm 1988.", "topic": "history" }
+      ],
+      "quiz": [
+        { "q": "Ngục Kon Tum được công nhận di tích lịch sử quốc gia vào năm nào?", "qEn": "In which year was Kon Tum Prison ranked as a national relic?", "optsVi": ["1988", "1954", "2001", "1994"], "optsEn": ["1988", "1954", "2001", "1994"], "correct": "a", "exVi": "Nguồn danh mục di tích: Ngục Kon Tum, xếp hạng 1988.", "exEn": "Kon Tum Prison was ranked in 1988." }
+      ]
+    },
+    {
+      "slug": "nha-lao-pleiku",
+      "level": "B1",
+      "minutes": 12,
+      "vocab": [
+        { "en": "prison", "vi": "nhà lao", "pos": "n.", "def": "a place where prisoners are kept", "exVi": "Nhà lao Pleiku gợi ký ức đấu tranh.", "topic": "history" },
+        { "en": "cell", "vi": "chuồng giam", "pos": "n.", "def": "a small room for a prisoner", "exVi": "Chuồng giam dài trong nhà lao Pleiku.", "topic": "history" },
+        { "en": "corridor", "vi": "hành lang", "pos": "n.", "def": "a passage inside a building", "exVi": "Dọc hành lang là các câu chuyện về người bị giam.", "topic": "history" },
+        { "en": "relic", "vi": "di tích", "pos": "n.", "def": "a surviving trace of the past", "exVi": "Nhà lao Pleiku là di tích cách mạng.", "topic": "history" }
+      ],
+      "quiz": [
+        { "q": "Nhà lao Pleiku được xếp hạng di tích vào năm nào?", "qEn": "In which year was Pleiku Prison ranked?", "optsVi": ["1994", "1988", "1975", "2017"], "optsEn": ["1994", "1988", "1975", "2017"], "correct": "a", "exVi": "Nguồn: Nhà lao Pleiku, xếp hạng 1994.", "exEn": "Pleiku Prison was ranked in 1994." }
+      ]
+    },
+    {
+      "slug": "ga-da-lat",
+      "level": "A2",
+      "minutes": 15,
+      "vocab": [
+        { "en": "station", "vi": "nhà ga", "pos": "n.", "def": "a place where trains stop", "exVi": "Ga Đà Lạt là công trình kiến trúc đẹp của thành phố.", "topic": "transport" },
+        { "en": "hall", "vi": "đại sảnh", "pos": "n.", "def": "a large room", "exVi": "Đại sảnh cao 11 m ở giữa nhà ga.", "topic": "architecture" },
+        { "en": "facade", "vi": "mặt tiền", "pos": "n.", "def": "the front of a building", "exVi": "Mặt tiền nhà ga cách điệu ba đỉnh Langbiang.", "topic": "architecture" },
+        { "en": "symmetry", "vi": "đối xứng", "pos": "n.", "def": "balanced arrangement", "exVi": "Mặt bằng nhà ga gần như đối xứng qua trục chính.", "topic": "architecture" }
+      ],
+      "quiz": [
+        { "q": "Ga Đà Lạt được xây trong giai đoạn nào?", "qEn": "When was Da Lat station built?", "optsVi": ["1932–1938", "1954–1960", "1900–1910", "1975–1980"], "optsEn": ["1932–1938", "1954–1960", "1900–1910", "1975–1980"], "correct": "a", "exVi": "Nguồn địa chí: khởi công 1932, hoàn thành 1938.", "exEn": "Construction ran from 1932 to 1938." }
+      ]
+    },
+    {
+      "slug": "thac-dray-yong",
+      "level": "A2",
+      "minutes": 10,
+      "vocab": [
+        { "en": "waterfall", "vi": "thác nước", "pos": "n.", "def": "water falling from a high place", "exVi": "Thác Drai Yông nằm giữa rừng núi.", "topic": "nature" },
+        { "en": "scenic site", "vi": "danh lam thắng cảnh", "pos": "n. phr.", "def": "a place of natural beauty", "exVi": "Thác Drai Yông là danh lam thắng cảnh quốc gia.", "topic": "nature" },
+        { "en": "access", "vi": "lối vào", "pos": "n.", "def": "the way to reach a place", "exVi": "Kiểm tra lối vào trước khi đi thác xa.", "topic": "visit" },
+        { "en": "weather", "vi": "thời tiết", "pos": "n.", "def": "the condition of the air and sky", "exVi": "Mùa mưa thác đẹp nhưng lối đi trơn.", "topic": "nature" }
+      ],
+      "quiz": [
+        { "q": "Thác Drai Yông được xếp hạng danh lam thắng cảnh quốc gia vào năm nào?", "qEn": "In which year was Dray Yong ranked as a national scenic site?", "optsVi": ["2017", "1994", "1988", "2001"], "optsEn": ["2017", "1994", "1988", "2001"], "correct": "a", "exVi": "Nguồn: Quyết định 823/QĐ-BVHTTDL năm 2017.", "exEn": "It was ranked in 2017 (decision 823/QĐ-BVHTTDL)." }
+      ]
+    },
+    {
+      "slug": "le-hoi-cong-chieng-tay-nguyen",
+      "level": "A2",
+      "minutes": 15,
+      "vocab": [
+        { "en": "gong", "vi": "cồng chiêng", "pos": "n.", "def": "a bronze percussion instrument", "exVi": "Tiếng chiêng gọi mùa xuân giữa đại ngàn.", "topic": "music" },
+        { "en": "festival", "vi": "lễ hội", "pos": "n.", "def": "a special day of celebration", "exVi": "Lễ hội cồng chiêng thu hút du khách gần xa.", "topic": "culture" },
+        { "en": "funerary house", "vi": "nhà mồ", "pos": "n.", "def": "a house for funerary rituals", "exVi": "Hoa pơ lang thắp lửa cuối khu nhà mồ làng Pyang.", "topic": "culture" },
+        { "en": "ritual season", "vi": "mùa lễ hội", "pos": "n. phr.", "def": "the season of ceremonies", "exVi": "Mùa lễ hội bắt đầu khi tiếng chiêng vang.", "topic": "culture" }
+      ],
+      "quiz": [
+        { "q": "Lễ hội Tây Nguyên thường mở đầu bằng âm thanh nào?", "qEn": "What sound usually opens a Central Highlands festival?", "optsVi": ["Tiếng chiêng", "Tiếng còi tàu", "Trống hội điện tử", "Tiếng sóng"], "optsEn": ["Gong sounds", "Train whistles", "Electronic drums", "Waves"], "correct": "a", "exVi": "Nguồn: tiếng chiêng ngân, tiếng trống hội gọi mùa xuân.", "exEn": "The ringing of gongs and festival drums calls the spring." }
+      ]
+    },
+    {
+      "slug": "le-hoi-ca-phe-buon-ma-thuot",
+      "level": "A2",
+      "minutes": 12,
+      "vocab": [
+        { "en": "coffee", "vi": "cà phê", "pos": "n.", "def": "a drink made from roasted beans", "exVi": "Cà phê Buôn Ma Thuột là linh hồn lễ hội.", "topic": "food" },
+        { "en": "festival", "vi": "lễ hội", "pos": "n.", "def": "a special day of celebration", "exVi": "Lễ hội Cà phê Buôn Ma Thuột là sự kiện cấp quốc gia.", "topic": "culture" },
+        { "en": "national scale", "vi": "cấp quốc gia", "pos": "n. phr.", "def": "at the level of the whole country", "exVi": "Lễ hội được tổ chức quy mô cấp quốc gia.", "topic": "culture" },
+        { "en": "trade week", "vi": "tuần lễ văn hóa thương mại", "pos": "n. phr.", "def": "a week of culture and trade", "exVi": "Tiền thân là tuần lễ văn hóa thương mại năm 2005.", "topic": "culture" }
+      ],
+      "quiz": [
+        { "q": "Lễ hội Cà phê Buôn Ma Thuột được tổ chức định kỳ như thế nào?", "qEn": "How often is the Buon Ma Thuot Coffee Festival held?", "optsVi": ["Hai năm một lần vào tháng ba", "Hằng tuần", "Hằng tháng", "Mười năm một lần"], "optsEn": ["Every two years in March", "Every week", "Every month", "Every ten years"], "correct": "a", "exVi": "Nguồn: định kỳ hai năm một lần vào tháng ba.", "exEn": "It is held every two years in March." }
+      ]
+    }
+  ]
+}

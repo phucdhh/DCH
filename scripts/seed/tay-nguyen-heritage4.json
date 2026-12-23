@@ -1,0 +1,49 @@
+{
+  "_note": "4 di sản mới nghiên cứu 2026-12-24 (nguồn: Wikipedia + Nominatim/OSM + báo chính thống). Toạ độ: wiki coordinates hoặc Nominatim; ghi chú trong descVi.",
+  "places": [
+    {
+      "slug": "nguc-kon-tum",
+      "nameVi": "Ngục Kon Tum",
+      "nameEn": "Kon Tum Prison",
+      "province": "kon-tum",
+      "category": "kiến trúc truyền thống",
+      "lat": 14.343499,
+      "lng": 107.991024,
+      "descVi": "Ngục đường Kon Tum — di tích lịch sử quốc gia 1988, nơi ghi dấu tội ác thực dân Pháp với những người Việt yêu nước. Quan sát hàng tường bao và hành lang chuồng giam từ lối vào được phép.",
+      "descEn": "A historic prison compound listed as a national monument in 1988. Observe the walls and gallery blocks from the permitted entrance area."
+    },
+    {
+      "slug": "nha-lao-pleiku",
+      "nameVi": "Nhà lao Pleiku",
+      "nameEn": "Pleiku Prison",
+      "province": "gia-lai",
+      "category": "kiến trúc truyền thống",
+      "lat": 13.977319,
+      "lng": 107.999199,
+      "descVi": "Nhà lao Pleiku — di tích lịch sử cách mạng được xếp hạng năm 1994. Dọc hành lang chuồng giam là các câu chuyện về người bị giam giữ; hỏi đơn vị quản lý về khu vực mở cửa tham quan.",
+      "descEn": "A revolutionary-era prison ranked as a national relic in 1994. Ask the site office which galleries are open to visitors."
+    },
+    {
+      "slug": "ga-da-lat",
+      "nameVi": "Ga Đà Lạt",
+      "nameEn": "Da Lat Railway Station",
+      "province": "lam-dong",
+      "category": "kiến trúc truyền thống",
+      "lat": 11.942222,
+      "lng": 108.455556,
+      "descVi": "Nhà ga xe lửa Đà Lạt (1932–1938) — di tích lịch sử cấp quốc gia 2001. Mặt bằng đối xứng, đại sảnh 11 m; hình ảnh ba đỉnh Langbiang cách điệu trên mặt tiền. Toạ độ theo Wikipedia.",
+      "descEn": "Da Lat railway station (1932–1938), a national historic relic since 2001. A symmetrical hall with the three Langbiang peaks abstracted on the facade."
+    },
+    {
+      "slug": "thac-dray-yong",
+      "nameVi": "Thác Drai Yông",
+      "nameEn": "Dray Yong Waterfall",
+      "province": "dak-lak",
+      "category": "danh lam thắng cảnh",
+      "lat": 12.814914,
+      "lng": 107.986578,
+      "descVi": "Thác Drai Yông — danh lam thắng cảnh được xếp hạng quốc gia năm 2017 (xã Ea M'nang, Cư M'gar và Cuôr Knia, Buôn Đôn). Kiểm tra lối vào và điều kiện thời tiết trước chuyến đi; toạ độ theo Nominatim/OSM.",
+      "descEn": "A waterfall ranked as a national scenic site in 2017. Check access and weather before visiting; coordinates follow OpenStreetMap."
+    }
+  ]
+}
