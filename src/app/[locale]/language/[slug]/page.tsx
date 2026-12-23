@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import type { Metadata } from "next";
 import QuizBlock from "@/components/QuizBlock";
+import ListeningBlock from "@/components/ListeningBlock";
 import { getPublishedLesson } from "@/lib/lessons";
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
@@ -156,6 +157,25 @@ export default async function LessonDetailPage({ params }: Props) {
           />
         </section>
       ) : null}
+
+      <ListeningBlock
+        items={lesson.vocab
+          .filter((v) => v.example)
+          .map((v, i) => ({ id: `v${i}`, en: v.example as string, vi: v.exampleVi }))}
+        labels={{
+          title: p.listeningTitle,
+          repeat: p.listeningRepeat,
+          play: p.listeningPlay,
+          slow: p.listeningSlow,
+          showVi: p.listeningShowVi,
+          hideVi: p.listeningHideVi,
+          quizTitle: p.listeningQuizTitle,
+          quizHint: p.listeningQuizHint,
+          correct: p.quizCorrect,
+          wrong: p.quizWrong,
+          unsupported: p.listeningUnsupported,
+        }}
+      />
 
       {lesson.gallery.length > 0 ? (
         <section className="mt-8 space-y-3">

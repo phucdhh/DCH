@@ -11,6 +11,7 @@ export type LessonListItem = {
   level: string | null;
   coverPath: string | null;
   vocabCount: number;
+  kind: string | null;
 };
 
 export type LessonVocabWord = {
@@ -211,6 +212,7 @@ export async function listPublishedLessons(
     level: l.level,
     coverPath: l.coverMedia?.path ?? null,
     vocabCount: l._count.vocab,
+    kind: l.relatedEntityType,
   }));
 }
 
