@@ -7,6 +7,8 @@ import { getPublishedPlace } from "@/lib/places";
 import { getPublishedArtifact } from "@/lib/artifacts";
 import { getPublishedLesson } from "@/lib/lessons";
 import QuizBlock from "@/components/QuizBlock";
+import PlaceMap from "@/components/PlaceMap";
+import AudioPlayer from "@/components/AudioPlayer";
 
 // Một slug dùng chung cho cả địa điểm và hiện vật (slug duy nhất trong từng
 // bảng); nếu trùng, địa điểm được ưu tiên.
@@ -116,18 +118,33 @@ export default async function ExploreDetailPage({
               {p.filmBadge}
             </span>
           ) : null}
+          {place.has360 ? (
+            <span className="inline-block rounded-full bg-forest-900 px-2 py-0.5 text-[10px] font-bold text-cream-50">
+              {p.sphereBadge}
+            </span>
+          ) : null}
         </div>
         <h1 className="mt-3 text-3xl font-semibold text-forest-900">
           {place.name}
         </h1>
         {place.cover ? (
-          // eslint-disable-next-line @next/next/no-img-element
-          <img
-            src={`/api/media/${place.cover.path}`}
-            alt={place.cover.altKey ?? place.name}
-            loading="lazy"
-            className="mt-6 w-full rounded-2xl border border-sage-200 object-cover"
-          />
+          // Ảnh bìa dạng hero: phủ gradient nhẹ để giữ tiêu đề phụ đọc rõ.
+          <div className="relative mt-6 overflow-hidden rounded-3xl border border-sage-200">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={`/api/media/${place.cover.path}`}
+              alt={place.cover.altKey ?? place.name}
+              loading="lazy"
+              className="h-56 w-full object-cover sm:h-72"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-forest-900/70 via-transparent to-transparent" />
+            {place.cover.credit ? (
+              <p className="absolute right-3 bottom-2 rounded-full bg-forest-900/60 px-2 py-0.5 text-[9px] text-cream-50">
+                {place.cover.credit}
+                {place.cover.license ? ` · ${place.cover.license}` : ""}
+              </p>
+            ) : null}
+          </div>
         ) : null}
         {d?.summary ? (
           <p className="mt-4 text-sm leading-6 text-stone-600 sm:text-base">
@@ -167,6 +184,101 @@ export default async function ExploreDetailPage({
                 {k}
               </span>
             ))}
+          </div>
+        ) : null}
+        {place.lat !== null && place.lng !== null ? (
+          <div className="mt-10">
+            <h2 className="text-lg font-semibold text-forest-900">
+              {p.mapTitle}
+            </h2>
+            <div className="mt-3 overflow-hidden rounded-2xl">
+              <PlaceMap
+                places={[
+                  {
+                    slug: place.slug,
+                    name: place.name,
+                    lat: place.lat,
+                    lng: place.lng,
+                    category: place.category,
+                  },
+                ]}
+                locale={locale}
+                detailsLabel={p.back}
+                focus={{ slug: place.slug, lat: place.lat, lng: place.lng }}
+              />
+            </div>
+          </div>
+        ) : null}
+        {place.artifacts.length > 0 ? (
+          <div className="mt-10">
+            <h2 className="text-lg font-semibold text-forest-900">
+              {p.artifactsTitle}
+            </h2>
+            <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3">
+              {place.artifacts.map((a) => (
+                <Link
+                  key={a.slug}
+                  href={`/${locale}/explore/${a.slug}`}
+                  className="group overflow-hidden rounded-2xl border border-sage-200 bg-white"
+                >
+                  {a.coverPath ? (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img
+                      src={`/api/media/${a.coverPath}`}
+                      alt={a.name}
+                      loading="lazy"
+                      className="aspect-[4/3] w-full object-cover"
+                    />
+                  ) : (
+                    <div className="aspect-[4/3] w-full bg-gradient-to-br from-sage-100 to-forest-50" />
+                  )}
+                  <div className="px-3 py-2">
+                    <p className="text-xs font-semibold text-forest-900 group-hover:underline">
+                      {a.name}
+                    </p>
+                    <p className="mt-0.5 text-[10px] text-stone-500">
+                      {[a.era, a.material].filter(Boolean).join(" · ")}
+                    </p>
+                  </div>
+                </Link>
+              ))}
+            </div>
+          </div>
+        ) : null}
+        {place.performances.length > 0 ? (
+          <div className="mt-10">
+            <h2 className="text-lg font-semibold text-forest-900">
+              {dict.pages.experience.performTitle}
+            </h2>
+            <div className="mt-3 grid gap-3 sm:grid-cols-2">
+              {place.performances.map((perf) => (
+                <div
+                  key={perf.slug}
+                  className="rounded-2xl border border-sage-200 bg-white p-4"
+                >
+                  <p className="text-xs font-semibold text-forest-900">
+                    {perf.type ?? perf.slug}
+                  </p>
+                  {perf.tracks.length > 0 ? (
+                    perf.tracks.map((t, i) => (
+                      <div key={t.path} className={i > 0 ? "mt-2" : "mt-2"}>
+                        <AudioPlayer
+                          src={`/api/media/${t.path}`}
+                          duration={t.duration}
+                          playLabel={dict.pages.experience.playLabel}
+                          pauseLabel={dict.pages.experience.pauseLabel}
+                          soonLabel={dict.pages.experience.soonLabel}
+                        />
+                      </div>
+                    ))
+                  ) : (
+                    <p className="mt-2 text-[10px] text-stone-400">
+                      {dict.pages.experience.soonLabel}
+                    </p>
+                  )}
+                </div>
+              ))}
+            </div>
           </div>
         ) : null}
         {place.gallery.length > 0 ? (
@@ -322,6 +434,12 @@ export default async function ExploreDetailPage({
                 />
               </div>
             ) : null}
+            <Link
+              href={`/${locale}/language/${lesson.slug}`}
+              className="mt-4 inline-block rounded-full bg-forest-900 px-4 py-2 text-xs font-semibold text-cream-50 hover:bg-forest-800"
+            >
+              {p.lessonCta}
+            </Link>
           </section>
         ) : null}
         {d && (d.credit || d.sources || d.statusNote) ? (

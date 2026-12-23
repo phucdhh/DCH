@@ -27,12 +27,31 @@ export type PlaceDetail = PlaceListItem & {
   } | null;
   rich: PlaceRichDetail | null;
   gallery: PlaceGalleryItem[];
+  artifacts: PlaceArtifactItem[];
+  performances: PlacePerformanceItem[];
 };
 
 export type PlaceGalleryItem = {
   path: string;
   position: number;
   sphere: boolean;
+};
+
+// Hiện vật gắn với địa điểm (hiển thị kèm trang chi tiết place).
+export type PlaceArtifactItem = {
+  slug: string;
+  name: string;
+  coverPath: string | null;
+  era: string | null;
+  material: string | null;
+};
+
+// Trình diễn/âm thanh gắn với địa điểm (kèm track audio để phát tại chỗ).
+export type PlacePerformanceItem = {
+  slug: string;
+  type: string | null;
+  coverPath: string | null;
+  tracks: Array<{ path: string; duration: number | null }>;
 };
 
 // Khối nội dung chi tiết (bảng PlaceDetail) đã chọn ngôn ngữ + rơi sang ngôn ngữkia.
@@ -153,6 +172,21 @@ export async function getPublishedPlace(
         orderBy: { position: "asc" },
         include: { media: { select: { path: true } } },
       },
+      artifacts: {
+        where: { status: "published" },
+        orderBy: { id: "asc" },
+        include: { coverMedia: { select: { path: true } } },
+      },
+      performances: {
+        orderBy: { id: "asc" },
+        include: {
+          coverMedia: { select: { path: true } },
+          audioTracks: {
+            orderBy: { id: "asc" },
+            include: { media: { select: { path: true } } },
+          },
+        },
+      },
     },
   });
   if (!place) return null;
@@ -175,6 +209,24 @@ export async function getPublishedPlace(
     return fallback?.value ?? null;
   };
   const names = await placeNames([place.id], locale);
+  // Tên hiện vật theo ngôn ngữ (fallback sang ngôn ngữ kia nếu thiếu).
+  const artifactRows =
+    place.artifacts.length > 0
+      ? await prisma.translation.findMany({
+          where: {
+            entityType: "artifact",
+            entityId: { in: place.artifacts.map((a) => a.id) },
+            field: "name",
+            locale: { in: [locale, otherLocale(locale)] },
+          },
+        })
+      : [];
+  const artifactNames = new Map<number, string>();
+  for (const r of artifactRows) {
+    if (r.locale === locale || !artifactNames.has(r.entityId)) {
+      artifactNames.set(r.entityId, r.value);
+    }
+  }
   const pickCol = (vi: string | null, en: string | null): string | null =>
     locale === "vi" ? (vi ?? en ?? null) : (en ?? vi ?? null);
   const d = place.details;
@@ -236,6 +288,22 @@ export async function getPublishedPlace(
           hasFilm: d.hasFilm,
         }
       : null,
+    artifacts: place.artifacts.map((a) => ({
+      slug: a.slug,
+      name: artifactNames.get(a.id) ?? a.slug,
+      coverPath: a.coverMedia?.path ?? null,
+      era: a.era,
+      material: a.material,
+    })),
+    performances: place.performances.map((perf) => ({
+      slug: perf.slug,
+      type: perf.type,
+      coverPath: perf.coverMedia?.path ?? null,
+      tracks: perf.audioTracks.map((t) => ({
+        path: t.media.path,
+        duration: t.durationSeconds,
+      })),
+    })),
     gallery: place.galleries.map((g) => ({
       path: g.media.path,
       position: g.position,

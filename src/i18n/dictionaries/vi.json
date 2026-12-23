@@ -130,7 +130,8 @@
       "sourcesLabel": "Nguồn",
       "statusLabel": "Trạng thái nội dung",
       "filmBadge": "Có phim tài liệu",
-      "lessonIntro": "Học vài từ vựng và làm quiz ngắn theo chủ đề hiện vật này."
+      "lessonIntro": "Học vài từ vựng và làm quiz ngắn theo chủ đề hiện vật này.",
+      "lessonCta": "Mở bài học đầy đủ →"
     },
     "language": {
       "eyebrow": "LANGUAGE HUB",

@@ -130,7 +130,8 @@
       "sourcesLabel": "Sources",
       "statusLabel": "Content status",
       "filmBadge": "Documentary film",
-      "lessonIntro": "Learn a few words and take a short quiz about this artifact."
+      "lessonIntro": "Learn a few words and take a short quiz about this artifact.",
+      "lessonCta": "Open the full lesson →"
     },
     "language": {
       "eyebrow": "LANGUAGE HUB",
