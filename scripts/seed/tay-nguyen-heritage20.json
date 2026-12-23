@@ -1,0 +1,215 @@
+{
+  "_note": "19 di sản CỤ THỂ có toạ độ, lấy từ danh sách built-in destinations() của trang tư liệu đối tác (app.js, mục exhibits + pts) — trích 2026-12-24. Mục 'Nhà thờ Chính toà Đà Lạt' trùng toạ độ với place existing 'nha-tho-da-da-lat' nên gộp, không import. Toạ độ mang tính tham khảo theo ghi chú nguồn.",
+  "provinces": [{ "slug": "dak-nong", "name": "Đắk Nông" }],
+  "places": [
+    {
+      "slug": "nha-rong-kon-klor",
+      "nameVi": "Nhà rông Kon Klor",
+      "nameEn": "Kon Klor Communal House",
+      "province": "kon-tum",
+      "category": "kiến trúc truyền thống",
+      "lat": 14.34824,
+      "lng": 108.03442,
+      "descVi": "Nhà cộng đồng với mái cao nổi bật. Từ sân làng, quan sát hệ cột và cầu thang dẫn lên sàn.",
+      "descEn": "Observe the high roof and stairs of this communal house."
+    },
+    {
+      "slug": "nha-tho-go-kon-tum",
+      "nameVi": "Nhà thờ gỗ Kon Tum",
+      "nameEn": "Kon Tum Wooden Church",
+      "province": "kon-tum",
+      "category": "kiến trúc truyền thống",
+      "lat": 14.34512,
+      "lng": 108.01323,
+      "descVi": "Quan sát hàng cột gỗ và mặt đứng nhà thờ, rồi tìm những chi tiết gợi kiến trúc nhà sàn Tây Nguyên.",
+      "descEn": "Look at the timber columns and the elements inspired by local stilt houses."
+    },
+    {
+      "slug": "toa-giam-muc-kon-tum",
+      "nameVi": "Toà Giám mục Kon Tum",
+      "nameEn": "Kon Tum Catholic Bishop's Palace",
+      "province": "kon-tum",
+      "category": "kiến trúc truyền thống",
+      "lat": 14.35111,
+      "lng": 108.01058,
+      "descVi": "Dọc lối vào là công trình có hành lang dài và kết cấu gỗ. Hãy hỏi đơn vị quản lý về khu vực được phép tham quan.",
+      "descEn": "Follow the timber galleries and ask which areas are open to visitors."
+    },
+    {
+      "slug": "bao-tang-kon-tum",
+      "nameVi": "Bảo tàng Kon Tum",
+      "nameEn": "Kon Tum Museum",
+      "province": "kon-tum",
+      "category": "kiến trúc truyền thống",
+      "lat": 14.34668,
+      "lng": 107.99873,
+      "descVi": "Gợi ý tìm hiểu nhạc cụ và cách các cộng đồng địa phương sử dụng đồ vật trong sinh hoạt, nghi lễ.",
+      "descEn": "Explore instruments and the roles of everyday and ceremonial objects."
+    },
+    {
+      "slug": "bien-ho-pleiku",
+      "nameVi": "Biển Hồ Pleiku",
+      "nameEn": "Lake Pleiku",
+      "province": "gia-lai",
+      "category": "danh lam thắng cảnh",
+      "lat": 14.04686,
+      "lng": 107.99601,
+      "descVi": "Điểm ngắm cảnh hồ trên cao nguyên. Hãy quan sát hình dáng bờ hồ và địa hình xung quanh.",
+      "descEn": "Explore the lake and surrounding uplands."
+    },
+    {
+      "slug": "choa-minh-thanh",
+      "nameVi": "Chùa Minh Thành",
+      "nameEn": "Minh Thanh Pagoda",
+      "province": "gia-lai",
+      "category": "kiến trúc truyền thống",
+      "lat": 13.96509,
+      "lng": 108.00628,
+      "descVi": "Đi từ sân vào chính điện, quan sát lớp mái chồng và đường nét chạm khắc trên các cấu kiện.",
+      "descEn": "Observe the layered roofs and carved details from the courtyard."
+    },
+    {
+      "slug": "quang-truong-dai-doan-ket",
+      "nameVi": "Quảng trường Đại Đoàn Kết",
+      "nameEn": " Dai Doan Ket Square",
+      "province": "gia-lai",
+      "category": "danh lam thắng cảnh",
+      "lat": 13.98261,
+      "lng": 108.00596,
+      "descVi": "Không gian công cộng giữa Pleiku. Hãy xem cách tượng đài, phù điêu và sân rộng kết nối với nhau.",
+      "descEn": "Explore how sculpture, relief panels and open space shape this central square."
+    },
+    {
+      "slug": "bao-tang-dak-lak",
+      "nameVi": "Bảo tàng Đắk Lắk",
+      "nameEn": "Dak Lak Museum",
+      "province": "dak-lak",
+      "category": "kiến trúc truyền thống",
+      "lat": 12.676,
+      "lng": 108.04212,
+      "descVi": "Khám phá nhà dài, cầu thang và không gian sinh hoạt của người Ê Đê.",
+      "descEn": "Explore the Ê Đê longhouse and its living spaces."
+    },
+    {
+      "slug": "thac-dray-nur",
+      "nameVi": "Thác Dray Nur",
+      "nameEn": "Dray Nur Waterfall",
+      "province": "dak-lak",
+      "category": "danh lam thắng cảnh",
+      "lat": 12.54053,
+      "lng": 107.8904,
+      "descVi": "Điểm tham quan cảnh quan thác nước. Kiểm tra lối vào và điều kiện thời tiết trước chuyến đi.",
+      "descEn": "Check access and weather before visiting the falls."
+    },
+    {
+      "slug": "bao-tang-the-gi-ca-phe",
+      "nameVi": "Bảo tàng Thế giới Cà phê",
+      "nameEn": "World Coffee Museum",
+      "province": "dak-lak",
+      "category": "kiến trúc truyền thống",
+      "lat": 12.69155,
+      "lng": 108.04529,
+      "descVi": "Từ lối vào, quan sát các khối mái uốn cong và tìm hiểu câu chuyện cà phê qua dụng cụ chế biến.",
+      "descEn": "Observe the curved roofs and explore the history of coffee through processing tools."
+    },
+    {
+      "slug": "nha-day-buon-ma-thuot",
+      "nameVi": "Nhà đày Buôn Ma Thuột",
+      "nameEn": "Buon Ma Thuot Prison House",
+      "province": "dak-lak",
+      "category": "kiến trúc truyền thống",
+      "lat": 12.67684,
+      "lng": 108.04716,
+      "descVi": "Di tích lịch sử với sân, tường bao và các dãy phòng giam. Theo dõi bảng thuyết minh để hiểu ký ức của người bị giam giữ.",
+      "descEn": "Read the exhibits about people imprisoned here as you walk through the historic site."
+    },
+    {
+      "slug": "buon-ako-dhong",
+      "nameVi": "Buôn Akô Dhông",
+      "nameEn": "Buon Akô Dhong",
+      "province": "dak-lak",
+      "category": "kiến trúc truyền thống",
+      "lat": 12.69647,
+      "lng": 108.04913,
+      "descVi": "Tìm hiểu kiến trúc nhà dài Ê Đê trong không gian buôn. Xin phép gia chủ trước khi vào nhà hay chụp ảnh.",
+      "descEn": "Discover Ê Đê longhouses. Ask residents before entering a home or taking pictures."
+    },
+    {
+      "slug": "choa-khai-doan",
+      "nameVi": "Chùa Khải Đoan",
+      "nameEn": "Khai Doan Pagoda",
+      "province": "dak-lak",
+      "category": "kiến trúc truyền thống",
+      "lat": 12.68196,
+      "lng": 108.03887,
+      "descVi": "Từ sân chùa, quan sát đường mái, hàng cột và sự chuyển tiếp giữa hiên và nội thất gỗ.",
+      "descEn": "Look at the roofline, columns and transition from veranda to timber interior."
+    },
+    {
+      "slug": "thac-lieng-nung",
+      "nameVi": "Thác Liêng Nung",
+      "nameEn": "Lieng Nung Waterfall",
+      "province": "dak-nong",
+      "category": "danh lam thắng cảnh",
+      "lat": 11.95259,
+      "lng": 107.7339,
+      "descVi": "Quan sát vách đá và dòng nước từ khu vực tham quan được phép. Hỏi trước về điều kiện tiếp cận.",
+      "descEn": "Observe the cliff and cascade from designated viewpoints. Check access before visiting."
+    },
+    {
+      "slug": "ho-ta-dung",
+      "nameVi": "Hồ Tà Đùng",
+      "nameEn": "Ta Dung Lake",
+      "province": "dak-nong",
+      "category": "danh lam thắng cảnh",
+      "lat": 11.85764,
+      "lng": 107.92746,
+      "descVi": "Điểm gợi ý ngắm cảnh hồ và các đảo nhỏ giữa địa hình cao nguyên. Tọa độ mang tính tham khảo.",
+      "descEn": "A suggested viewpoint over the lake and its islands. The location is approximate."
+    },
+    {
+      "slug": "nha-tho-gia-nghia",
+      "nameVi": "Nhà thờ Giáo xứ Gia Nghĩa",
+      "nameEn": "Gia Nghia Parish Church",
+      "province": "dak-nong",
+      "category": "kiến trúc truyền thống",
+      "lat": 12.01016,
+      "lng": 107.69509,
+      "descVi": "Quan sát mặt đứng và sân sinh hoạt từ lối vào. Tôn trọng giờ hành lễ của cộng đồng.",
+      "descEn": "Observe the facade and gathering space while respecting services."
+    },
+    {
+      "slug": "bao-tang-lam-dong",
+      "nameVi": "Bảo tàng Lâm Đồng",
+      "nameEn": "Lam Dong Museum",
+      "province": "lam-dong",
+      "category": "kiến trúc truyền thống",
+      "lat": 11.94058,
+      "lng": 108.4599,
+      "descVi": "Điểm khởi đầu tìm hiểu trang phục, vật dụng và đời sống văn hóa địa phương.",
+      "descEn": "Explore clothing, objects and cultural life."
+    },
+    {
+      "slug": "dinh-bao-dai",
+      "nameVi": "Dinh III Bảo Đại",
+      "nameEn": "Bao Dai III Palace",
+      "province": "lam-dong",
+      "category": "kiến trúc truyền thống",
+      "lat": 11.93005,
+      "lng": 108.42967,
+      "descVi": "Theo lối vườn vào dinh, quan sát cửa sổ, bố trí phòng và mối liên hệ giữa kiến trúc với sườn đồi.",
+      "descEn": "Explore the rooms, windows and hillside setting of this historic villa."
+    },
+    {
+      "slug": "thien-vien-truc-lam",
+      "nameVi": "Thiền viện Trúc Lâm",
+      "nameEn": "Truc Lam Zen Monastery",
+      "province": "lam-dong",
+      "category": "kiến trúc truyền thống",
+      "lat": 11.90417,
+      "lng": 108.43485,
+      "descVi": "Khám phá mối liên hệ giữa sân vườn, lối đi, kiến trúc Phật giáo và cảnh quan đồi thông.",
+      "descEn": "Explore the relationship between Buddhist architecture, gardens and pine hills."
+    }
+  ]
+}

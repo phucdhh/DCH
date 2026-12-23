@@ -96,9 +96,8 @@ export async function updateUserRoleAction(formData: FormData) {
   if (!Number.isInteger(id) || id === admin.uid) {
     redirect("/admin/users?error=self");
   }
-  if (!MANAGED_ROLES.includes(roleRaw as Role)) {
-    redirect("/admin/users?error=role");
-  }
+  // Lưu ý: KHÔNG dùng MANAGED_ROLES ở đây — nó chỉ dành cho createUserAction.
+  // Cập nhật vai trò phải chấp nhận "admin" (thăng cấp editor/learner lên admin).
 
   const target = await prisma.user.findUnique({ where: { id } });
   if (!target) redirect("/admin/users?error=not_found");
