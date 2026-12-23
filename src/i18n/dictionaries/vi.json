@@ -111,10 +111,10 @@
       "communityLabel": "Cộng đồng",
       "minutesLabel": "phút tham quan",
       "keywordsLabel": "Từ khóa",
-      "galleryTitle": "Thư viện hình ảnh",
+      "galleryTitle": "Hình ảnh hiện vật",
       "sphereBadge": "360°",
       "storyTitle": "Câu chuyện",
-      "lessonTitle": "Bài học tiếng Anh",
+      "lessonTitle": "Bài học tiếng Anh kèm hiện vật",
       "lessonVocab": "Từ vựng theo chủ đề",
       "speakTitle": "Luyện nói",
       "grammarTitle": "Ngữ pháp",
@@ -129,7 +129,8 @@
       "creditLabel": "Hình ảnh",
       "sourcesLabel": "Nguồn",
       "statusLabel": "Trạng thái nội dung",
-      "filmBadge": "Có phim tài liệu"
+      "filmBadge": "Có phim tài liệu",
+      "lessonIntro": "Học vài từ vựng và làm quiz ngắn theo chủ đề hiện vật này."
     },
     "language": {
       "eyebrow": "LANGUAGE HUB",

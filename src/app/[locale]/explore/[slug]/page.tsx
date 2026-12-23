@@ -360,6 +360,12 @@ export default async function ExploreDetailPage({
   }
 
   const artifact = item.artifact;
+  // Bài học tiếng Anh kèm hiện vật (slug quy ước: hienvat-<slug>), nếu có.
+  const lesson = await getPublishedLesson(
+    locale,
+    `hienvat-${artifact.slug}`,
+  );
+  const lp = dict.pages.language;
   return (
     <section className="mx-auto max-w-3xl px-4 py-12">
       <div className="flex flex-wrap gap-1">
@@ -398,6 +404,92 @@ export default async function ExploreDetailPage({
           </Link>
         </p>
       ) : null}
+
+      {artifact.gallery.length > 0 ? (
+        <section className="mt-8 space-y-3">
+          <h2 className="text-lg font-bold text-forest-900">
+            {p.galleryTitle}
+          </h2>
+          <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
+            {artifact.gallery.map((g, i) => (
+              <figure key={g.path + i}>
+                <img
+                  src={`/api/media/${g.path}`}
+                  alt={locale === "vi" ? (g.captionVi ?? artifact.name) : (g.captionEn ?? artifact.name)}
+                  loading="lazy"
+                  className="h-32 w-full rounded-xl object-cover"
+                />
+                <figcaption className="mt-1 text-[10px] leading-4 text-stone-500">
+                  {locale === "vi" ? g.captionVi : g.captionEn}
+                  {g.credit ? (
+                    <span className="block text-stone-400">
+                      {g.credit}
+                      {g.license ? ` · ${g.license}` : ""}
+                    </span>
+                  ) : null}
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+        </section>
+      ) : null}
+
+      {lesson ? (
+        <section className="mt-8 space-y-3">
+          <h2 className="text-lg font-bold text-forest-900">
+            {p.lessonTitle}
+          </h2>
+          <p className="text-xs text-stone-500">{p.lessonIntro}</p>
+          {lesson.vocab.length > 0 ? (
+            <div className="overflow-x-auto rounded-2xl border border-forest-900/10 bg-white">
+              <table className="w-full text-left text-sm">
+                <thead className="bg-forest-50 text-xs uppercase tracking-wide text-forest-800">
+                  <tr>
+                    <th className="px-4 py-2">Word</th>
+                    <th className="px-4 py-2">
+                      {locale === "vi" ? "Nghĩa" : "Meaning"}
+                    </th>
+                    <th className="px-4 py-2">
+                      {locale === "vi" ? "Ví dụ" : "Example"}
+                    </th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-stone-100 text-stone-700">
+                  {lesson.vocab.map((v) => (
+                    <tr key={v.termEn}>
+                      <td className="px-4 py-2 font-semibold text-forest-900">
+                        {v.termEn}
+                      </td>
+                      <td className="px-4 py-2">
+                        {locale === "vi" ? (v.termVi ?? v.defEn) : (v.defEn ?? v.termVi)}
+                      </td>
+                      <td className="px-4 py-2 text-xs">
+                        {locale === "vi" ? (v.exampleVi ?? v.example) : (v.example ?? v.exampleVi)}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          ) : null}
+          {lesson.quizzes.length > 0 ? (
+            <QuizBlock
+              items={lesson.quizzes}
+              locale={locale}
+              labels={{
+                check: lp.quizCheck,
+                restart: lp.quizRestart,
+                done: lp.quizDone,
+                correct: lp.quizCorrect,
+                wrong: lp.quizWrong,
+                explain: lp.quizExplain,
+                listening: lp.quizListening,
+              }}
+            />
+          ) : null}
+        </section>
+      ) : null}
+
       {backLink}
     </section>
   );

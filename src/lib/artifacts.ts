@@ -13,10 +13,19 @@ export type ArtifactListItem = {
   coverPath: string | null;
 };
 
+export type ArtifactGalleryItem = {
+  path: string;
+  credit?: string;
+  license?: string;
+  captionVi?: string;
+  captionEn?: string;
+};
+
 export type ArtifactDetail = ArtifactListItem & {
   description: string | null;
   placeSlug: string | null;
   placeName: string | null;
+  gallery: ArtifactGalleryItem[];
 };
 
 function otherLocale(locale: Locale): Locale {
@@ -130,6 +139,9 @@ export async function getPublishedArtifact(
         null;
     }
   }
+  const gallery = Array.isArray(artifact.gallery)
+    ? (artifact.gallery as ArtifactGalleryItem[])
+    : [];
   return {
     slug: artifact.slug,
     name: names.get(artifact.id) ?? artifact.slug,
@@ -140,5 +152,6 @@ export async function getPublishedArtifact(
     description: pick("description"),
     placeSlug: artifact.place?.slug ?? null,
     placeName,
+    gallery,
   };
 }

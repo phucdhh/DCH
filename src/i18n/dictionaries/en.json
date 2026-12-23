@@ -111,10 +111,10 @@
       "communityLabel": "Community",
       "minutesLabel": "minute visit",
       "keywordsLabel": "Keywords",
-      "galleryTitle": "Image library",
+      "galleryTitle": "Artifact images",
       "sphereBadge": "360°",
       "storyTitle": "Story",
-      "lessonTitle": "English lesson",
+      "lessonTitle": "English lesson with this artifact",
       "lessonVocab": "Topic vocabulary",
       "speakTitle": "Speaking practice",
       "grammarTitle": "Grammar",
@@ -129,7 +129,8 @@
       "creditLabel": "Images",
       "sourcesLabel": "Sources",
       "statusLabel": "Content status",
-      "filmBadge": "Documentary film"
+      "filmBadge": "Documentary film",
+      "lessonIntro": "Learn a few words and take a short quiz about this artifact."
     },
     "language": {
       "eyebrow": "LANGUAGE HUB",

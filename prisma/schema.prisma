@@ -190,6 +190,7 @@ model Artifact {
   era           String?
   material      String?
   status        ContentStatus @default(draft)
+  gallery       Json?
 
   hotspots TourHotspot[]
 }

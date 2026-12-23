@@ -1,0 +1,350 @@
+{
+  "_note": "Giai đoạn 4: bổ sung nội dung cho 10 hiện vật đã publish — mô tả vi/en, thời kỳ, vật liệu, ảnh minh hoạ Commons (credit/license xác minh lúc seed), và bài học tiếng Anh kèm theo (vocab + quiz). Chạy TRÊN SERVER: cd /opt/dch && set -a && . /etc/dch/db-secrets && set +a && MEDIA_DIR=/var/dch/media node scripts/seed/seed-artifacts.mjs",
+  "artifacts": [
+    {
+      "slug": "bo-cong-chieng-tay-nguyen",
+      "era": "Truyền thống lâu đời; được UNESCO ghi danh 2005, mở rộng 2008",
+      "material": "Đồng chiêng; nhà Rông gỗ, tre",
+      "vi": {
+        "description": "Không gian văn hóa Cồng chiêng Tây Nguyên là tổng hòa của cồng chiêng cùng không gian sinh hoạt văn hóa gắn với nó: nhà Rông, lễ hội, tín ngưỡng và nếp sống của các buôn làng Tây Nguyên. Chiêng được treo trong nhà Rông — không gian công cộng của buôn — và được tấu trong lễ hội, mừng mùa, cưới hỏi, ma chay.\n\nNăm 2005 UNESCO vinh danh Không gian văn hóa Cồng chiêng Tây Nguyên là Kiệt tác truyền khẩu và di sản văn hóa phi vật thể đại diện của nhân loại; năm 2008 mở rộng sang một số tỉnh Tây Nguyên khác. Số lượng chiêng và kiểu hoa văn trên mỗi bộ phản chiếu địa vị của gia đình, buôn làng."
+      },
+      "en": {
+        "name": "Central Highlands gong space",
+        "description": "The gong space of the Central Highlands is the whole living complex of gongs together with the cultural space around them: the communal house (nhà Rông), festivals, beliefs and the daily life of Highland villages. Gongs hang in the communal house — the village's public space — and are played at festivals, harvest rites, weddings and funerals.\n\nIn 2005 UNESCO inscribed the Central Highlands gong space on the Representative List of the Intangible Cultural Heritage of Humanity, extended in 2008 to more Highland provinces. A set of gongs also marks the status of a family or village: the number of gongs and their patterns reflect standing in the community."
+      },
+      "gallery": [
+        { "title": "File:Tay Nguyen gongs.JPG", "captionVi": "Bộ cồng chiêng Tây Nguyên treo trong nhà Rông", "captionEn": "A set of Central Highlands gongs hung in the communal house" },
+        { "title": "File:Bộ cồng chiêng.jpg", "captionVi": "Các chiếc chiêng khác cỡ trong một bộ cồng chiêng", "captionEn": "Gongs of different sizes in one ensemble" },
+        { "title": "File:Congchieng01.JPG", "captionVi": "Chiêng đồng — nhạc cụ linh thiêng của buôn làng", "captionEn": "Bronze gong — the sacred instrument of the village" }
+      ],
+      "lesson": {
+        "level": "A2",
+        "minutes": 10,
+        "vocab": [
+          { "termEn": "gong", "termVi": "cồng / chiêng", "defEn": "a round metal percussion instrument", "exampleVi": "Bộ cồng chiêng có nhiều chiếc chiêng khác cỡ nhau." },
+          { "termEn": "communal house", "termVi": "nhà Rông", "defEn": "the public house of a village where gongs are kept", "exampleVi": "Chiêng được treo trong nhà Rông của buôn." },
+          { "termEn": "ensemble", "termVi": "dàn tấu / bộ chiêng", "defEn": "a group of instruments playing together", "exampleVi": "Dàn tấu chiêng vang lên trong lễ hội." },
+          { "termEn": "intangible heritage", "termVi": "di sản phi vật thể", "defEn": "traditions and skills passed down in community life", "exampleVi": "Cồng chiêng là di sản phi vật thể được UNESCO vinh danh." },
+          { "termEn": "harvest ritual", "termVi": "lễ mừng mùa", "defEn": "a ceremony thanking for a good harvest", "exampleVi": "Lễ mừng mùa có tấu chiêng và rượu cần." },
+          { "termEn": "bronze", "termVi": "đồng", "defEn": "a yellow metal made by mixing copper and tin", "exampleVi": "Chiêng được đúc bằng đồng." }
+        ],
+        "quiz": [
+          { "q": "Không gian văn hóa Cồng chiêng Tây Nguyên được UNESCO vinh danh năm nào?", "qEn": "In which year was the Central Highlands gong space honoured by UNESCO?", "opts": ["1995", "2005", "2010", "2015"], "optsEn": ["1995", "2005", "2010", "2015"], "correct": "B", "explain": "UNESCO ghi danh năm 2005 và mở rộng năm 2008." },
+          { "q": "Chiêng thường được treo ở đâu trong buôn làng?", "qEn": "Where in a village are gongs usually hung?", "opts": ["Nhà Rông — nhà công cộng", "Chuồng bò", "Chợ phiên", "Sông"], "optsEn": ["The communal house", "The cattle pen", "The market", "The river"], "correct": "A", "explain": "Nhà Rông là không gian công cộng nơi bảo quản và tấu chiêng." },
+          { "q": "Từ \"intangible heritage\" nghĩa là gì?", "qEn": "What does \"intangible heritage\" mean?", "opts": ["Di sản vật thể", "Di sản phi vật thể", "Di sản thiên nhiên", "Di sản hỗn hợp"], "optsEn": ["Tangible heritage", "Intangible heritage", "Natural heritage", "Hybrid heritage"], "correct": "B", "explain": "Intangible = phi vật thể: nghi lễ, tri thức, kỹ năng truyền trong cộng đồng." },
+          { "q": "Chiêng được làm từ vật liệu nào?", "qEn": "What material are gongs made of?", "opts": ["Gỗ", "Đồng", "Đá", "Tre"], "optsEn": ["Wood", "Bronze", "Stone", "Bamboo"], "correct": "B", "explain": "Chiêng đúc bằng đồng — kim loại màu vàng." },
+          { "q": "Trong lễ hội mừng mùa, người Tây Nguyên thường kết hợp chiêng với gì?", "qEn": "At harvest festivals, gongs are often combined with what?", "opts": ["Rượu cần", "Cà phê", "Tranh thủy mạc", "Xe đạp"], "optsEn": ["Rice wine (rượu cần)", "Coffee", "Watercolour painting", "Bicycles"], "correct": "A", "explain": "Uống rượu cần và tấu chiêng là hai hoạt động không thể thiếu trong lễ hội." }
+        ]
+      }
+    },
+    {
+      "slug": "cong-chieng-bao-tang-lam-dong",
+      "era": "Hiện đại (bảo tàng); chiêng có niên đại truyền thống",
+      "material": "Đồng",
+      "vi": {
+        "description": "Các bộ chiêng của các dân tộc Tây Nguyên được Bảo tàng tỉnh Lâm Đồng (TP Đà Lạt) lưu giữ và trưng bày như một phần tư liệu về không gian văn hóa Cồng chiêng. Mỗi bộ chiêng với số lượng, kiểu hoa văn và cách treo khác nhau kể câu chuyện của một buôn làng.\n\nViệc lưu trữ bảo tàng giúp bảo vệ hiện vật trước thời gian và mở ra kênh nghiên cứu, giáo dục: học sinh, sinh viên và du khách có thể quan sát cận cảnh hoa văn, kỹ thuật đúc đồng của người thợ bản địa."
+      },
+      "en": {
+        "name": "Gongs at the Lam Dong museum",
+        "description": "Sets of gongs from Highland ethnic groups are preserved and displayed at the Lam Dong Provincial Museum in Da Lat as part of the documentary record of the gong space. Each set — its number of gongs, patterns and hanging style — tells the story of a village.\n\nMuseum storage protects the objects from time and opens a channel for research and education: students and visitors can observe the patterns and the local bronze-casting technique up close."
+      },
+      "gallery": [
+        { "title": "File:Lam Dong Museum 09.JPG", "captionVi": "Hiện vật chiêng tại bảo tàng tỉnh Lâm Đồng", "captionEn": "A gong exhibit at the Lam Dong provincial museum" }
+      ],
+      "lesson": {
+        "level": "A1",
+        "minutes": 8,
+        "vocab": [
+          { "termEn": "museum", "termVi": "bảo tàng", "defEn": "a building that keeps and shows objects of value", "exampleVi": "Bảo tàng lưu giữ các bộ chiêng của Tây Nguyên." },
+          { "termEn": "exhibit", "termVi": "vật trưng bày", "defEn": "an object shown to the public", "exampleVi": "Mỗi hiện vật đều có bảng chú thích." },
+          { "termEn": "collection", "termVi": "bộ sưu tập", "defEn": "a group of related objects kept together", "exampleVi": "Bộ sưu tập chiêng của bảo tàng rất phong phú." },
+          { "termEn": "preserve", "termVi": "lưu giữ / bảo quản", "defEn": "to protect something so it lasts", "exampleVi": "Bảo tàng giúp bảo quản hiện vật theo thời gian." },
+          { "termEn": "pattern", "termVi": "hoa văn", "defEn": "a decorative repeated design", "exampleVi": "Hoa văn trên mặt chiêng rất đẹp." },
+          { "termEn": "bronze casting", "termVi": "kỹ thuật đúc đồng", "defEn": "pouring melted metal into a mould", "exampleVi": "Kỹ thuật đúc đồng của người bản địa rất tinh xảo." }
+        ],
+        "quiz": [
+          { "q": "Bảo tàng có bộ chiêng Tây Nguyên nằm ở tỉnh nào?", "qEn": "Which province's museum keeps the Highland gong sets?", "opts": ["Lâm Đồng", "Lào Cai", "Bình Định", "Cà Mau"], "optsEn": ["Lam Dong", "Lao Cai", "Binh Dinh", "Ca Mau"], "correct": "A", "explain": "Bảo tàng tỉnh Lâm Đồng (TP Đà Lạt) lưu giữ và trưng bày chiêng Tây Nguyên." },
+          { "q": "\"Museum\" nghĩa là gì?", "qEn": "What does \"museum\" mean?", "opts": ["Chợ", "Bảo tàng", "Trường học", "Nhà thờ"], "optsEn": ["Market", "Museum", "School", "Church"], "correct": "B", "explain": "Museum = nơi lưu giữ và trưng bày hiện vật giá trị." },
+          { "q": "Vì sao hiện vật được đưa vào bảo tàng?", "qEn": "Why are objects kept in a museum?", "opts": ["Để bán", "Để bảo quản và nghiên cứu", "Để trưng trí", "Để đốt"], "optsEn": ["To sell", "To preserve and study", "To hide", "To burn"], "correct": "B", "explain": "Bảo quản + nghiên cứu + giáo dục là ba chức năng chính của bảo tàng." },
+          { "q": "Hoa văn trên chiêng nói lên điều gì?", "qEn": "What do gong patterns express?", "opts": ["Thời tiết", "Bản sắc buôn làng", "Giá thị trường", "Không nói lên gì"], "optsEn": ["The weather", "The identity of the village", "The market price", "Nothing"], "correct": "B", "explain": "Hoa văn và số lượng chiêng phản chiếu bản sắc, địa vị của buôn làng." },
+          { "q": "Từ \"collection\" trong câu \"a gong collection\" nghĩa là gì?", "qEn": "What does \"collection\" mean in \"a gong collection\"?", "opts": ["Một chiếc chiêng", "Bộ sưu tập chiêng", "Một lễ hội", "Một chiếc túi"], "optsEn": ["One gong", "A set of gongs kept together", "A festival", "A bag"], "correct": "B", "explain": "Collection = tập hợp nhiều hiện vật liên quan được lưu giữ cùng nhau." }
+        ]
+      }
+    },
+    {
+      "slug": "cong-chieng-tay-nguyen-trung-bay",
+      "era": "Truyền thống; không gian trưng bày hiện đại",
+      "material": "Đồng; nhà gỗ, tre",
+      "vi": {
+        "description": "Nhà trưng bày cồng chiêng Tây Nguyên là công trình dành riêng cho việc giới thiệu các bộ chiêng, nhạc cụ và hiện vật sinh hoạt của các dân tộc Tây Nguyên. Trong nhà trưng bày, chiêng được treo đúng cách như trong nhà Rông để người xem hình dung không gian âm thanh nguyên bản.\n\nĐây là điểm học tập ngoại khóa cho học sinh và điểm dừng chân của du khách: trước khi tới lễ hội hay buôn làng, người xem được \"đọc\" trước ngôn ngữ chiêng — số lượng, kiểu dáng, cách tấu."
+      },
+      "en": {
+        "name": "Central Highlands gong display house",
+        "description": "The gong display house of the Central Highlands is a building dedicated to introducing gong sets, instruments and daily-use objects of the Highland ethnic groups. Inside, gongs are hung the way they hang in a communal house, so visitors can imagine the original sound space.\n\nIt serves as an outdoor classroom for students and a stop for travellers: before joining a festival or visiting a village, visitors learn to \"read\" the gong language — number, shape and playing style."
+      },
+      "gallery": [
+        { "title": "File:Congchieng01.JPG", "captionVi": "Chiêng được treo trưng bày như trong nhà Rông", "captionEn": "Gongs displayed hung as in a communal house" }
+      ],
+      "lesson": {
+        "level": "A1",
+        "minutes": 8,
+        "vocab": [
+          { "termEn": "display house", "termVi": "nhà trưng bày", "defEn": "a building built to show objects", "exampleVi": "Nhà trưng bày cồng chiêng nằm cạnh bảo tàng." },
+          { "termEn": "traditional house", "termVi": "nhà truyền thống", "defEn": "a house built in the old local style", "exampleVi": "Nhà truyền thống của Tây Nguyên thường là nhà gỗ." },
+          { "termEn": "instrument", "termVi": "nhạc cụ", "defEn": "an object used to make music", "exampleVi": "Chiêng là nhạc cụ linh thiêng của buôn làng." },
+          { "termEn": "visitor", "termVi": "du khách / người xem", "defEn": "a person who visits a place", "exampleVi": "Du khách được xem chiêng cận cảnh." },
+          { "termEn": "field trip", "termVi": "chuyến học ngoại khóa", "defEn": "a school visit to a place of learning", "exampleVi": "Trường tổ chức chuyến học ngoại khóa tới nhà trưng bày." },
+          { "termEn": "hang", "termVi": "treo", "defEn": "to fix something above the ground", "exampleVi": "Chiêng được treo trên giá gỗ." }
+        ],
+        "quiz": [
+          { "q": "Nhà trưng bày cồng chiêng dùng mục đích gì?", "qEn": "What is the gong display house used for?", "opts": ["Chế tác chiêng", "Giới thiệu và trưng bày chiêng", "Bán chiêng", "Ở lại của nghệ nhân"], "optsEn": ["Casting gongs", "Introducing and displaying gongs", "Selling gongs", "Living of artists"], "correct": "B", "explain": "Nhà trưng bày dành cho việc giới thiệu, trưng bày hiện vật." },
+          { "q": "Trong nhà trưng bày, chiêng được treo như thế nào?", "qEn": "How are gongs hung in the display house?", "opts": ["Ngang sàn", "Như trong nhà Rông", "Trong tủ kính", "Ngoài sân"], "optsEn": ["Flat on the floor", "As in a communal house", "In a glass case", "In the yard"], "correct": "B", "explain": "Treo đúng cách như nhà Rông để giữ không gian âm thanh nguyên bản." },
+          { "q": "\"Field trip\" nghĩa là gì?", "qEn": "What does \"field trip\" mean?", "opts": ["Chuyến đi học ngoại khóa", "Chuyến đi làm đồng", "Kỳ nghỉ", "Cuộc thi"], "optsEn": ["A school visit to a place of learning", "A farming trip", "A holiday", "A contest"], "correct": "A", "explain": "Field trip = chuyến học ngoại khóa của học sinh." },
+          { "q": "Nhạc cụ \"instrument\" trong tiếng Việt là gì?", "qEn": "What is \"instrument\" in Vietnamese?", "opts": ["Nhạc cụ", "Công cụ lao động", "Both A and B depending on context", "Không phải"], "optsEn": ["A musical instrument", "A tool", "Either, depending on context", "None"], "correct": "C", "explain": "Instrument vừa nghĩa nhạc cụ vừa nghĩa công cụ; trong ngữ cảnh chiêng là nhạc cụ." },
+          { "q": "Trước khi tới lễ hội, du khách nên làm gì ở nhà trưng bày?", "qEn": "Before a festival, what should visitors do at the display house?", "opts": ["Ngủ nghỉ", "Học \"đọc\" ngôn ngữ chiêng", "Mua vé", "Vẽ tranh"], "optsEn": ["Sleep", "Learn to \"read\" the gong language", "Buy tickets", "Paint"], "correct": "B", "explain": "Người xem học số lượng, kiểu dáng, cách tấu chiêng trước khi tới lễ hội." }
+        ]
+      }
+    },
+    {
+      "slug": "chieng-dong",
+      "era": "Truyền thống lâu đời (truyền thống đúc đồng)",
+      "material": "Đồng",
+      "vi": {
+        "description": "Chiêng đồng là nhạc cụ đúc bằng đồng hình tròn, mặt phẳng hoặc hơi vòm, được xem là vật linh thiêng của người Tây Nguyên. Tiếng chiêng được tin là cầu được mùa, mưa thuận gió hòa và kết nối buôn làng với thế giới thần linh.\n\nCách tấu chiêng rất riêng: người tấu cầm dùi gỗ hoặc paddle đánh vào mặt chiêng theo cặp, luân phiên nhau tạo nhịp điệu; số lượng chiêng trong bộ (5, 7, 10 chiếc...) tùy theo vùng miền và điều kiện buôn làng."
+      },
+      "en": {
+        "name": "Bronze gong",
+        "description": "The bronze gong is a round cast-metal instrument with a flat or slightly domed face, regarded as sacred by Highland people. Its sound is believed to bring rain and good harvests and to link the village with the spirit world.\n\nGong playing has its own grammar: players hold wooden beaters and strike the face in pairs, alternating to create rhythm; the number of gongs in a set (5, 7, 10...) varies by region and village means."
+      },
+      "gallery": [
+        { "title": "File:Khánh đồng Mông Phụ.jpg", "captionVi": "Khánh đồng — nhạc cụ đồng gắn với nghi lễ", "captionEn": "A bronze gong-chime linked to ritual life" }
+      ],
+      "lesson": {
+        "level": "A1",
+        "minutes": 8,
+        "vocab": [
+          { "termEn": "bronze gong", "termVi": "chiêng đồng", "defEn": "a round instrument cast from bronze", "exampleVi": "Chiêng đồng vang tiếng trong lễ hội." },
+          { "termEn": "sacred", "termVi": "linh thiêng", "defEn": "connected to gods or spirits", "exampleVi": "Chiêng là vật linh thiêng của buôn làng." },
+          { "termEn": "beater", "termVi": "dùi / paddle đánh chiêng", "defEn": "a stick used to strike a drum or gong", "exampleVi": "Người tấu cầm dùi gỗ đánh vào mặt chiêng." },
+          { "termEn": "rhythm", "termVi": "nhịp điệu", "defEn": "the pattern of sounds in time", "exampleVi": "Nhịp điệu chiêng thay đổi theo lễ." },
+          { "termEn": "harvest", "termVi": "mùa vụ / mùa màng", "defEn": "the time when crops are gathered", "exampleVi": "Tiếng chiêng cầu mùa màng bội thu." },
+          { "termEn": "cast", "termVi": "đúc", "defEn": "to shape metal by pouring it into a mould", "exampleVi": "Chiêng được đúc bằng đồng." }
+        ],
+        "quiz": [
+          { "q": "Chiêng đồng được làm bằng vật liệu nào?", "qEn": "What is a bronze gong made of?", "opts": ["Đồng", "Gỗ", "Đá", "Nhựa"], "optsEn": ["Bronze", "Wood", "Stone", "Plastic"], "correct": "A", "explain": "Chiêng đúc bằng đồng — kim loại đúc màu vàng." },
+          { "q": "Người ta dùng gì để đánh chiêng?", "qEn": "What is used to strike a gong?", "opts": ["Dùi gỗ / paddle", "Đũa", "Cây sáo", "Tay không"], "optsEn": ["Wooden beaters", "Chopsticks", "A flute", "Bare hands"], "correct": "A", "explain": "Người tấu cầm dùi gỗ hoặc paddle đánh vào mặt chiêng." },
+          { "q": "\"Sacred\" trong tiếng Việt nghĩa là gì?", "qEn": "What does \"sacred\" mean in Vietnamese?", "opts": ["Linh thiêng", "Thông thường", "Cũ kỹ", "Đắt tiền"], "optsEn": ["Sacred", "Common", "Old", "Expensive"], "correct": "A", "explain": "Sacred = thuộc về thần linh, linh thiêng." },
+          { "q": "Tiếng chiêng theo niềm tin của người Tây Nguyên mang điều gì?", "qEn": "According to Highland belief, what does the gong sound bring?", "opts": ["Mùa vụ và mưa thuận gió hòa", "Giá cà phê", "Thời tiết Hà Nội", "Không mang gì"], "optsEn": ["Harvests and favourable weather", "Coffee prices", "Hanoi weather", "Nothing"], "correct": "A", "explain": "Tiếng chiêng cầu mùa, cầu mưa thuận gió hòa." },
+          { "q": "Số lượng chiêng trong một bộ thường là bao nhiêu?", "qEn": "How many gongs are often in a set?", "opts": ["5, 7, 10 chiếc tùy vùng", "Luôn 1 chiếc", "Luôn 100 chiếc", "Tùy chiều cao"], "optsEn": ["5, 7 or 10 depending on region", "Always 1", "Always 100", "Depending on height"], "correct": "A", "explain": "Số lượng chiêng tùy vùng miền và điều kiện buôn làng." }
+        ]
+      }
+    },
+    {
+      "slug": "drum-go-da-voi-gia-rai",
+      "era": "Truyền thống",
+      "material": "Đá",
+      "vi": {
+        "description": "Trống đá là nhạc cụ cổ của đồng bào Gia Rai và một số dân tộc Tây Nguyên: một tảng đá được đẽo thành hình thanh hoặc mặt phẳng, gõ bằng dùi gỗ tạo âm thanh vang. Tiếng trống đá từng được dùng để báo hiệu trong buôn, tập hợp cộng đồng trong lễ hội và chiến tranh.\n\nNgày nay trống đá ngày càng hiếm hơn chiêng đồng nhưng vẫn được lưu giữ như hiện vật bản sắc; một số buôn còn duy trì tập tấu trong các dịp lễ lớn."
+      },
+      "en": {
+        "name": "Stone drum of the Gia Rai people",
+        "description": "The stone drum is an ancient instrument of the Gia Rai and some other Highland peoples: a stone carved into a bar or flat face, struck with wooden beaters to produce a resonant sound. Its voice once signalled village news, gathered the community for festivals and wars.\n\nToday the stone drum is rarer than the bronze gong but remains a marker of identity; some villages still play it at major ceremonies."
+      },
+      "gallery": [],
+      "lesson": {
+        "level": "A2",
+        "minutes": 8,
+        "vocab": [
+          { "termEn": "stone drum", "termVi": "trống đá", "defEn": "a drum carved from stone", "exampleVi": "Trống đá của người Gia Rai vang tiếng lễ hội." },
+          { "termEn": "carve", "termVi": "đẽo / chạm khắc", "defEn": "to shape something by cutting away material", "exampleVi": "Tảng đá được đẽo thành mặt trống." },
+          { "termEn": "signal", "termVi": "báo hiệu", "defEn": "a message sent by sound or sign", "exampleVi": "Tiếng trống đá dùng báo hiệu trong buôn." },
+          { "termEn": "community", "termVi": "cộng đồng / buôn làng", "defEn": "a group of people living together", "exampleVi": "Trống đá tập hợp cộng đồng trong lễ hội." },
+          { "termEn": "identity", "termVi": "bản sắc", "defEn": "the qualities that make a group distinct", "exampleVi": "Trống đá là hiện vật bản sắc của Gia Rai." },
+          { "termEn": "ceremony", "termVi": "lễ / nghi lễ", "defEn": "a formal event for religious or social reasons", "exampleVi": "Trống đá được tấu trong các dịp lễ lớn." }
+        ],
+        "quiz": [
+          { "q": "Trống đá của đồng bào Gia Rai được làm từ gì?", "qEn": "What is the Gia Rai stone drum made of?", "opts": ["Đá", "Đồng", "Tre", "Da"], "optsEn": ["Stone", "Bronze", "Bamboo", "Skin"], "correct": "A", "explain": "Trống đá: tảng đá đẽo thành hình thanh hoặc mặt phẳng." },
+          { "q": "Trống đá từng dùng để làm gì?", "qEn": "What was the stone drum used for?", "opts": ["Báo hiệu và tập hợp cộng đồng", "Xay lúa", "Đong nước", "Ngủ"], "optsEn": ["Signalling and gathering the community", "Grinding rice", "Fetching water", "Sleeping"], "correct": "A", "explain": "Tiếng trống đá báo hiệu trong buôn, tập hợp cộng đồng." },
+          { "q": "\"Carve\" nghĩa là gì?", "qEn": "What does \"carve\" mean?", "opts": ["Đẽo / chạm khắc", "Xây dựng", "Đúc", "Dệt"], "optsEn": ["To shape by cutting", "To build", "To cast", "To weave"], "correct": "A", "explain": "Carve = đẽo, chạm khắc bằng cách gọt bỏ vật liệu." },
+          { "q": "Nhạc cụ nào rarơ hơn so với chiêng đồng ở Tây Nguyên?", "qEn": "Which instrument is rarer than the bronze gong in the Highlands?", "opts": ["Trống đá", "Đàn tranh", "Sáo", "Trống cái"], "optsEn": ["The stone drum", "A zither (đàn tranh)", "The flute", "A large drum"], "correct": "A", "explain": "Trống đá ngày nay rarơ hơn chiêng đồng." },
+          { "q": "Từ \"identity\" trong tiếng Việt là gì?", "qEn": "What is \"identity\" in Vietnamese?", "opts": ["Bản sắc", "Nhân dạng", "Cả A và B", "Không phải"], "optsEn": ["Identity / heritage", "Person", "Either A or B", "None"], "correct": "C", "explain": "Identity vừa nghĩa bản sắc vừa nghĩa nhân dạng; ở đây là bản sắc dân tộc." }
+        ]
+      }
+    },
+    {
+      "slug": "ca-phe-buon-ma-thuot",
+      "era": "Hiện đại — du nhập cuối thế kỷ 19; bung rộng thế kỷ 20",
+      "material": "Hạt cà phê (robusta)",
+      "vi": {
+        "description": "Cà phê Buôn Ma Thuột là biểu tượng nông nghiệp của Tây Nguyên: đất đỏ bazan, khí hậu cao nguyên và cần cù của buôn làng biến Đắk Lắk thành vựa cà phê lớn nhất Việt Nam, chủ yếu là robusta.\n\nKhông chỉ là nông sản, cà phê còn là văn hóa tiếp khách: tách cà phê Buôn Ma Thuột đậm đặc, pha phin, thường uống với sữa đặc hoặc cacao. Người Buon Ma Thuột tin rằng hương vị cà phê gắn với nắng gió cao nguyên đỏ."
+      },
+      "en": {
+        "name": "Buon Ma Thuot coffee",
+        "description": "Buon Ma Thuot coffee is the agricultural symbol of the Central Highlands: red basalt soil, highland climate and the diligence of village families have made Dak Lak the largest coffee region in Vietnam, mostly robusta.\n\nMore than a crop, coffee is a culture of hospitality: a strong cup brewed with a phin filter, often with condensed milk or cacao. Highland people believe the flavour carries the sunshine and wind of the red-soil plateau."
+      },
+      "gallery": [
+        { "title": "File:Flower coffee robusta in the highlands.jpg", "captionVi": "Hoa cà phê robusta trên cao nguyên", "captionEn": "Robusta coffee flowers on the plateau" },
+        { "title": "File:Cây cà phê ở Việt Nam.jpg", "captionVi": "Cây cà phê ở Việt Nam", "captionEn": "A coffee tree in Vietnam" },
+        { "title": "File:Vietnam coffee beans VOA.jpg", "captionVi": "Hạt cà phê Việt Nam", "captionEn": "Vietnamese coffee beans" }
+      ],
+      "lesson": {
+        "level": "A1",
+        "minutes": 8,
+        "vocab": [
+          { "termEn": "coffee bean", "termVi": "hạt cà phê", "defEn": "the seed used to make coffee", "exampleVi": "Hạt cà phê Buôn Ma Thuột nổi tiếng đậm đà." },
+          { "termEn": "robusta", "termVi": "cà phê vối / robusta", "defEn": "a coffee species with strong taste and high caffeine", "exampleVi": "Đắk Lắk chủ yếu trồng robusta." },
+          { "termEn": "plantation", "termVi": "đồn điền / vườn cà phê", "defEn": "a farm where crops are grown in large amounts", "exampleVi": "Vườn cà phê trải dài trên đất đỏ bazan." },
+          { "termEn": "harvest", "termVi": "vụ thu hoạch", "defEn": "the season of picking crops", "exampleVi": "Mùa thu hoạch cà phê kéo dài từ tháng 12." },
+          { "termEn": "brew", "termVi": "pha (cà phê)", "defEn": "to make a hot drink from ground beans", "exampleVi": "Cà phê được pha bằng phin." },
+          { "termEn": "hospitality", "termVi": "tình tiếp khách", "defEn": "friendly reception of guests", "exampleVi": "Tách cà phê thể hiện tình tiếp khách của buôn làng." }
+        ],
+        "quiz": [
+          { "q": "Vùng cà phê lớn nhất Việt Nam ở đâu?", "qEn": "Which is the largest coffee region in Vietnam?", "opts": ["Đắk Lắk (Buôn Ma Thuột)", "Sơn La", "Bình Phước", "Lâm Đồng"], "optsEn": ["Dak Lak (Buon Ma Thuot)", "Son La", "Binh Phuoc", "Lam Dong"], "correct": "A", "explain": "Đắk Lắk là vựa cà phê lớn nhất cả nước, chủ yếu robusta." },
+          { "q": "Loại cà phê chủ yếu của Tây Nguyên là gì?", "qEn": "Which coffee species dominates the Highlands?", "opts": ["Robusta", "Arabica", "Both equal", " neither"], "optsEn": ["Robusta", "Arabica", "Both equal", "Neither"], "correct": "A", "explain": "Tây Nguyên chủ yếu trồng robusta — vị đậm, caffeine cao." },
+          { "q": "\"Phin\" trong \"cà phê pha phin\" là gì?", "qEn": "What is the \"phin\" in Vietnamese coffee?", "opts": ["Một loại phin filter kim loại", "Một loại ly", "Một loại hạt", "Một loại ấm"], "optsEn": ["A metal drip filter", "A cup", "A bean", "A kettle"], "correct": "A", "explain": "Phin là filter nhỏ bằng kim loại nhỏ gọn đặt trên ly." },
+          { "q": "Đất đỏ bazan ở Tây Nguyên thích hợp với cây gì nhất?", "qEn": "Which crop suits the red basalt soil of the Highlands?", "opts": ["Cà phê", "Lúa nước", "Bông", "Dừa"], "optsEn": ["Coffee", "Wet rice", "Cotton", "Coconut"], "correct": "A", "explain": "Đất đỏ bazan + khí hậu cao nguyên là điều kiện lý tưởng cho cà phê." },
+          { "q": "Người Tây Nguyên thường uống cà phê với gì?", "qEn": "What is Highland coffee often drunk with?", "opts": ["Sữa đặc hoặc cacao", "Muối", "Đường phèn?", "Không uống kèm"], "optsEn": ["Condensed milk or cacao", "Salt", "Rock sugar?", "Nothing"], "correct": "A", "explain": "Cà phê sữa đá / cà phê cacao là cách uống phổ biến." }
+        ]
+      }
+    },
+    {
+      "slug": "com-lam-tay-nguyen",
+      "era": "Truyền thống",
+      "material": "Ống tre; gạo nếp",
+      "vi": {
+        "description": "Cơm lam là món ăn truyền thống của các dân tộc Tây Nguyên: gạo nếp được vo vào ống tre non, đậy nút lá, rồi nướng trên than hồng cho tới khi vỏ ống cháy nhẹ. Hạt cơm dẻo, thơm vị tre non và mùi khói nhẹ.\n\nCơm lam thường xuất hiện trong lễ hội, ngày mùa và dịp đón khách: cùng gà luộc, muối vừng và rượu cần. Cách chế biến đơn giản nhưng thể hiện sự gắn bó của buôn làng với rừng tre và nương lúa."
+      },
+      "en": {
+        "name": "Highland bamboo sticky rice",
+        "description": "Bamboo sticky rice (cơm lam) is a traditional dish of Highland ethnic groups: glutinous rice is packed into young bamboo tubes, sealed with a leaf plug and roasted over embers until the tube chars lightly. The grains stay chewy, perfumed with young bamboo and a hint of smoke.\n\nIt appears at festivals, harvest days and when guests arrive: eaten with boiled chicken, sesame salt and rice wine. Simple to make, but it shows the village's bond with the bamboo forest and the rice fields."
+      },
+      "gallery": [
+        { "title": "File:Cơm lam Tây Nguyên.jpg", "captionVi": "Cơm lam Tây Nguyên nướng trong ống tre", "captionEn": "Highland cơm lam roasted in bamboo tubes" },
+        { "title": "File:Cơm lam 5.jpg", "captionVi": "Ống cơm lam vừa nướng xong", "captionEn": "Bamboo tubes of cơm lam fresh off the fire" }
+      ],
+      "lesson": {
+        "level": "A1",
+        "minutes": 8,
+        "vocab": [
+          { "termEn": "sticky rice", "termVi": "gạo nếp", "defEn": "a soft, gluey type of rice", "exampleVi": "Cơm lam làm từ gạo nếp." },
+          { "termEn": "bamboo tube", "termVi": "ống tre", "defEn": "a section of bamboo used as a container", "exampleVi": "Gạo nếp được vo vào ống tre non." },
+          { "termEn": "roast", "termVi": "nướng", "defEn": "to cook with heat from fire", "exampleVi": "Ống tre được nướng trên than hồng." },
+          { "termEn": "embers", "termVi": "than hồng", "defEn": "fire that glows but has no flame", "exampleVi": "Cơm lam nướng trên than hồng tới khi thơm." },
+          { "termEn": "aroma", "termVi": "hương vị / thơm", "defEn": "a pleasant smell", "exampleVi": "Hạt cơm mang aroma tre non." },
+          { "termEn": "dish", "termVi": "món ăn", "defEn": "a type of food prepared in a way", "exampleVi": "Cơm lam là món ăn không thể thiếu trong lễ hội." }
+        ],
+        "quiz": [
+          { "q": "Cơm lam được chế biến cách nào?", "qEn": "How is cơm lam cooked?", "opts": ["Nướng trong ống tre", "Hấp trong niềng", "Lên pan", "Xào"], "optsEn": ["Roasted in bamboo tubes", "Steamed in a basket", "Pan-fried", "Stir-fried"], "correct": "A", "explain": "Gạo nếp vo vào ống tre, đậy nút lá, nướng trên than hồng." },
+          { "q": "Loại gạo nào được dùng làm cơm lam?", "qEn": "Which rice is used for cơm lam?", "opts": ["Gạo nếp", "Gạo thường", "Gạo sticky?", "Gạo đỏ"], "optsEn": ["Glutinous rice", "Regular rice", "Sticky rice?", "Red rice"], "correct": "A", "explain": "Cơm lam dùng gạo nếp — hạt dẻo." },
+          { "q": "\"Roast\" trong tiếng Việt là gì?", "qEn": "What does \"roast\" mean in Vietnamese?", "opts": ["Nướng / rang", "Hấp", "Luộc", "Trộn"], "optsEn": ["Roast", "Steam", "Boil", "Mix"], "correct": "A", "explain": "Roast = nấu bằng nhiệt từ lửa: nướng, rang." },
+          { "q": "Cơm lam thường ăn kèm với gì?", "qEn": "What is cơm lam often eaten with?", "opts": ["Gà luộc, muối vừng, rượu cần", "Sushi", "Phô mai", "Bánh mì"], "optsEn": ["Boiled chicken, sesame salt, rice wine", "Sushi", "Cheese", "Bread"], "correct": "A", "explain": "Cơm lam ăn kèm gà luộc, muối vừng và rượu cần." },
+          { "q": "Vì sao cơm lam thơm?", "qEn": "Why does cơm lam smell good?", "opts": ["Nhờ hương tre non và mùi khói nhẹ", "Nhờ gia vị", "Nhờ đường", "Nhờ sữa"], "optsEn": ["Young bamboo scent and light smoke", "Spices", "Sugar", "Milk"], "correct": "A", "explain": "Hạt cơm thấm hương tre non và mùi khói than." }
+        ]
+      }
+    },
+    {
+      "slug": "ruou-can",
+      "era": "Truyền thống",
+      "material": "Gạo nếp; hũ; ống tre (can)",
+      "vi": {
+        "description": "Rượu cần là thức uống truyền thống của người Tây Nguyên: gạo nếp nấu men được ủ trong hũ cùng nguồn nước, để lên men tạo vị ngọt dịu và hơi men. Khi uống, người ta cắm ống tre (can) vào hũ và hút — vì vậy có tên \"rượu cần\".\n\nUống rượu cần là nghi thức tiếp khách và gắn kết cộng đồng: khách đến buôn được mời hũ rượu cùng chủ nhà, cùng nâng can. Rượu cần thường xuất hiện trong lễ hội, mừng mùa và cưới hỏi."
+      },
+      "en": {
+        "name": "Rice wine drunk with bamboo straws",
+        "description": "Rượu cần is the traditional drink of the Highlanders: cooked glutinous rice mixed with yeast is fermented in a jar with water, giving a mildly sweet, slightly fizzy wine. To drink, bamboo straws (can) are planted in the jar and the wine is sipped — hence the name \"rice wine with straws\".\n\nDrinking together is a ritual of hospitality and bonding: guests are invited to share the jar with the host, raising their cans together. It appears at festivals, harvest rites and weddings."
+      },
+      "gallery": [
+        { "title": "File:Ruou can jars in E De long house.png", "captionVi": "Hũ rượu cần trong nhà dài của người Ê Đê", "captionEn": "Jars of rice wine inside an Ê Đê long house" },
+        { "title": "File:Ruou can for sale.jpg", "captionVi": "Rượu cần bán ở chợ vùng Tây Nguyên", "captionEn": "Rượu cần sold at a Highland market" }
+      ],
+      "lesson": {
+        "level": "A2",
+        "minutes": 10,
+        "vocab": [
+          { "termEn": "rice wine", "termVi": "rượu cần", "defEn": "alcoholic drink made from fermented rice", "exampleVi": "Rượu cần là thức uống tiếp khách của buôn làng." },
+          { "termEn": "bamboo straw", "termVi": "ống tre (can)", "defEn": "a thin bamboo tube used for drinking", "exampleVi": "Khách cắm can vào hũ và cùng uống." },
+          { "termEn": "jar", "termVi": "hũ / ché", "defEn": "a large container for liquid", "exampleVi": "Rượu được ủ trong hũ giữa nhà Rông." },
+          { "termEn": "ferment", "termVi": "lên men", "defEn": "to change sugar into alcohol naturally", "exampleVi": "Gạo nếp lên men tạo vị ngọt dịu." },
+          { "termEn": "toast", "termVi": "nâng ly / nâng can", "defEn": "to wish someone good luck by drinking together", "exampleVi": "Buôn làng nâng can chúc mừng mùa." },
+          { "termEn": "host", "termVi": "chủ nhà", "defEn": "the person who receives guests", "exampleVi": "Chủ nhà mời khách hũ rượu cần." }
+        ],
+        "quiz": [
+          { "q": "Rượu cần được uống bằng cách nào?", "qEn": "How is rượu cần drunk?", "opts": ["Cắm ống tre (can) vào hũ và hút", "Đổ ly thủy tinh", "Uống trực tiếp từ hũ", "Hấp bay hơi"], "optsEn": ["Sip through bamboo straws planted in the jar", "Pour into a glass", "Drink straight from the jar", "Drink the steam"], "correct": "A", "explain": "Tên gọi \"rượu cần\" từ ống tre (can) cắm vào hũ." },
+          { "q": "Nguyên liệu chính làm rượu cần là gì?", "qEn": "What is the main ingredient of rice wine?", "opts": ["Gạo nếp lên men", "Nho", "Lúa mì", "Mía"], "optsEn": ["Fermented glutinous rice", "Grapes", "Wheat", "Sugarcane"], "correct": "A", "explain": "Gạo nếp nấu men ủ trong hũ tạo vị ngọt dịu." },
+          { "q": "\"Ferment\" nghĩa là gì?", "qEn": "What does \"ferment\" mean?", "opts": ["Lên men", "Đun sôi", "Làm đông", "Pha loãng"], "optsEn": ["To ferment", "To boil", "To freeze", "To dilute"], "correct": "A", "explain": "Ferment = lên men: đường tự nhiên chuyển thành cồn." },
+          { "q": "Uống rượu cần trong văn hóa Tây Nguyên thể hiện điều gì?", "qEn": "What does shared drinking express in Highland culture?", "opts": ["Tình tiếp khách và gắn kết cộng đồng", "Sự xa cách", "Hình phạt", "Không nghĩa gì"], "optsEn": ["Hospitality and community bonding", "Distance", "Punishment", "Nothing"], "correct": "A", "explain": "Mời khách hũ rượu cùng chủ nhà là nghi thức tiếp khách." },
+          { "q": "Rượu cần thường xuất hiện trong dịp nào?", "qEn": "When does rice wine usually appear?", "opts": ["Lễ hội, mừng mùa, cưới hỏi", "Chỉ đám tang", "Chỉ ngày hè", "Không dịp nào"], "optsEn": ["Festivals, harvest rites, weddings", "Only funerals", "Only summer", "Never"], "correct": "A", "explain": "Rượu cần gắn với lễ hội, mừng mùa và cưới hỏi." }
+        ]
+      }
+    },
+    {
+      "slug": "le-hoi-ca-phe-buon-ma-thuot",
+      "era": "Hiện đại — từ 2006",
+      "material": "—",
+      "vi": {
+        "description": "Lễ hội cà phê Buôn Ma Thuột thường niên là ngày hội văn hóa – kinh tế của tỉnh Đắk Lắk: trình diễn văn hóa cồng chiêng, không gian ẩm thực Tây Nguyên, giới thiệu giống cà phê mới, phiên giao dịch mua bán cà phê và các chương trình nghệ thuật đường phố.\n\nLễ hội giúp Buôn Ma Thuột — \"thủ đô cà phê\" — khẳng định vị trí trên bản đồ cà phê thế giới, đồng thời thu hút du khách bốn phương tìm hiểu văn hóa buôn làng giữa những vườn cà phê hoa."
+      },
+      "en": {
+        "name": "Buon Ma Thuot Coffee Festival",
+        "description": "The annual Buon Ma Thuot Coffee Festival is the cultural–economic festival of Dak Lak province: gong performances, Highland food spaces, introductions of new coffee varieties, coffee trading sessions and street arts.\n\nThe festival helps Buon Ma Thuot — the \"coffee capital\" — confirm its place on the world coffee map, and draws travellers who want to learn village culture among flowering coffee gardens."
+      },
+      "gallery": [
+        { "title": "File:Quãng trường buôn ma thuột ngày lễ hội cà phê.jpg", "captionVi": "Quảng trường Buôn Ma Thuột ngày lễ hội cà phê", "captionEn": "Buon Ma Thuot square on coffee festival day" }
+      ],
+      "lesson": {
+        "level": "A2",
+        "minutes": 10,
+        "vocab": [
+          { "termEn": "festival", "termVi": "lễ hội", "defEn": "a special day of public celebration", "exampleVi": "Lễ hội cà phê Buôn Ma Thuột diễn ra thường niên." },
+          { "termEn": "annual", "termVi": "thường niên / hằng năm", "defEn": "happening once a year", "exampleVi": "Lễ hội cà phê là sự kiện thường niên." },
+          { "termEn": "trade session", "termVi": "phiên giao dịch", "defEn": "a meeting where buying and selling happen", "exampleVi": "Phiên giao dịch cà phê thu hút doanh nghiệp." },
+          { "termEn": "variety", "termVi": "giống (cây)", "defEn": "a type of plant", "exampleVi": "Giống cà phê mới được giới thiệu tại lễ hội." },
+          { "termEn": "street art", "termVi": "nghệ thuật đường phố", "defEn": "performance or art in public space", "exampleVi": "Đường phố Buôn Ma Thuột rực rỡ nghệ thuật đường phố." },
+          { "termEn": "capital", "termVi": "thủ phủ / thủ đô", "defEn": "the main city of a region", "exampleVi": "Buôn Ma Thuột được gọi là thủ đô cà phê." }
+        ],
+        "quiz": [
+          { "q": "Lễ hội cà phê Buôn Ma Thuột diễn ra ở tỉnh nào?", "qEn": "Where is the coffee festival held?", "opts": ["Đắk Lắk", "Lâm Đồng", "Gia Lai", "Đắk Nông"], "optsEn": ["Dak Lak", "Lam Dong", "Gia Lai", "Dak Nong"], "correct": "A", "explain": "Buôn Ma Thuột thuộc Đắk Lắk — thủ phủ cà phê Tây Nguyên." },
+          { "q": "\"Annual\" nghĩa là gì?", "qEn": "What does \"annual\" mean?", "opts": ["Hằng năm", "Hai năm một lần", "Bốn năm", "Ngẫu nhiên"], "optsEn": ["Once a year", "Every two years", "Every four years", "Random"], "correct": "A", "explain": "Annual = thường niên, xảy ra mỗi năm một lần." },
+          { "q": "Tại lễ hội cà phê, doanh nghiệp tham gia hoạt động gì?", "qEn": "What do businesses do at the coffee festival?", "opts": ["Giao dịch mua bán cà phê", "Trồng cà phê", "Pha chế cà phê đường phố", "Bán vé"], "optsEn": ["Coffee trading sessions", "Planting coffee", "Street brewing", "Selling tickets"], "correct": "A", "explain": "Phiên giao dịch mua bán cà phê là một nội dung chính." },
+          { "q": "Buôn Ma Thuột được gọi là gì trong giới cà phê?", "qEn": "What is Buon Ma Thuot called in coffee circles?", "opts": ["Thủ đô cà phê", "Thành phố hoa", "Vựa gạo", "Đảo cà phê"], "optsEn": ["The coffee capital", "City of flowers", "Rice granary", "Coffee island"], "correct": "A", "explain": "Buôn Ma Thuột — \"thủ đô cà phê\" của Việt Nam." },
+          { "q": "Lễ hội cà phê Buôn Ma Thuột bắt đầu từ năm nào?", "qEn": "Since which year has the coffee festival been held?", "opts": ["2006", "1995", "2015", "2020"], "optsEn": ["2006", "1995", "2015", "2020"], "correct": "A", "explain": "Lễ hội thường niên từ năm 2006." }
+        ]
+      }
+    },
+    {
+      "slug": "le-hoi-thuong-nien-m-nong-buon-don",
+      "era": "Truyền thống; tổ chức hiện đại",
+      "material": "—",
+      "vi": {
+        "description": "Lễ hội thường niên của người M'nong tại Buôn Đôn (tỉnh Đắk Lắk) là dịp cộng đồng tỏ lòng biết ơn cội nguồn, tưởng nhớ cội nguồn văn hóa và cầu mùa thuận. Trong hai ngày lễ, buôn làng tấu cồng chiêng, múa hát, trình diễn dệt thổ cẩm, bắn cung và các trò chơi truyền thống.\n\nBuôn Đôn còn gần vườn quốc gia Yok Don — khu bảo tồn rừng cây và thú quý; lễ hội vì vậy gắn với bảo tồn thiên nhiên và bản sắc M'nong."
+      },
+      "en": {
+        "name": "M'nong annual festival of Buon Don",
+        "description": "The annual festival of the M'nong people at Buon Don (Dak Lak province) is a time when the community gives thanks to its roots, remembers its cultural values and prays for a good season. For two days the village plays gongs, sings and dances, shows weaving, archery and traditional games.\n\nBuon Don lies near Yok Don National Park — a protected forest and wildlife area — so the festival is also tied to nature conservation and M'nong identity."
+      },
+      "gallery": [
+        { "title": "File:Buôn Đôn 1.jpg", "captionVi": "Vùng Buôn Đôn, Đắk Lắk", "captionEn": "The Buon Don area, Dak Lak" },
+        { "title": "File:Yokdon01.JPG", "captionVi": "Vườn quốc gia Yok Don gần Buôn Đôn", "captionEn": "Yok Don National Park near Buon Don" }
+      ],
+      "lesson": {
+        "level": "A2",
+        "minutes": 10,
+        "vocab": [
+          { "termEn": "annual festival", "termVi": "lễ hội thường niên", "defEn": "a celebration held every year", "exampleVi": "Lễ hội thường niên của người M'nong thu hút du khách." },
+          { "termEn": "gratitude", "termVi": "lòng biết ơn", "defEn": "the feeling of being thankful", "exampleVi": "Lễ hội là dịp tỏ lòng biết ơn cội nguồn." },
+          { "termEn": "ancestors", "termVi": "ông bà / tổ tiên", "defEn": "people in your family long ago", "exampleVi": "Người M'nong tưởng nhớ ông bà tổ tiên." },
+          { "termEn": "weaving", "termVi": "dệt thổ cẩm", "defEn": "making cloth by interlacing threads", "exampleVi": "Trình diễn dệt thổ cẩm trong lễ hội." },
+          { "termEn": "archery", "termVi": "bắn cung", "defEn": "shooting arrows with a bow", "exampleVi": "Trò bắn cung truyền thống của người M'nong." },
+          { "termEn": "conservation", "termVi": "bảo tồn", "defEn": "protection of nature or tradition", "exampleVi": "Lễ hội gắn với bảo tồn rừng Yok Don." }
+        ],
+        "quiz": [
+          { "q": "Lễ hội thường niên của người M'nong tổ chức ở đâu?", "qEn": "Where is the M'nong annual festival held?", "opts": ["Buôn Đôn (Đắk Lắk)", "Da Lat (Lâm Đồng)", "Pleiku (Gia Lai)", "Buon Ma Thuột thành phố"], "optsEn": ["Buon Don (Dak Lak)", "Da Lat (Lam Dong)", "Pleiku (Gia Lai)", "Buon Ma Thuot city"], "correct": "A", "explain": "Buôn Đôn thuộc Đắk Lắk, gần vườn quốc gia Yok Don." },
+          { "q": "Mục đích chính của lễ hội là gì?", "qEn": "What is the main purpose of the festival?", "opts": ["Tỏ lòng biết ơn cội nguồn và cầu mùa thuận", "Bán cà phê", "Thi đấu thể thao", "Triển lãm ảnh"], "optsEn": ["Thanking roots and praying for a good season", "Selling coffee", "Sports competition", "Photo exhibition"], "correct": "A", "explain": "Lễ hội là dịp cộng đồng tỏ lòng biết ơn và cầu mùa." },
+          { "q": "Hoạt động nào sau đây diễn ra trong lễ hội?", "qEn": "Which activity takes place at the festival?", "opts": ["Tấu cồng chiêng, dệt thổ cẩm, bắn cung", "Chọi trâu", "Đua gấu", "Cầu giấy"], "optsEn": ["Gong playing, weaving, archery", "Buffalo fighting", "Bear betting", "Paper crossing"], "correct": "A", "explain": "Buôn làng tấu chiêng, múa hát, dệt thổ cẩm, bắn cung." },
+          { "q": "Vườn quốc gia gần Buôn Đôn là gì?", "qEn": "Which national park is near Buon Don?", "opts": ["Yok Don", "Cát Tiên", "Tràm Chim", "Bác Ái"], "optsEn": ["Yok Don", "Cat Tien", "Tram Chim", "Bac Ai"], "correct": "A", "explain": "Yok Don — khu bảo tồn rừng và thú quý gần Buôn Đôn." },
+          { "q": "\"Conservation\" nghĩa là gì?", "qEn": "What does \"conservation\" mean?", "opts": ["Bảo tồn", "Khai thác", "Du lịch", "Đô thị hóa"], "optsEn": ["Protection / conservation", "Exploitation", "Tourism", "Urbanisation"], "correct": "A", "explain": "Conservation = bảo tồn thiên nhiên và bản sắc." }
+        ]
+      }
+    }
+  ]
+}
