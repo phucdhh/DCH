@@ -238,11 +238,25 @@
       "circleSoon": "Sắp có",
       "boardTitle": "Bảng xếp hạng tích cực",
       "boardDesc": "Tính điểm từ bài đăng, check-in và sản phẩm được duyệt."
+    },
+    "articles": {
+      "eyebrow": "Stories & festivals",
+      "title": "Bài viết & lễ hội",
+      "desc": "Tin bài, câu chuyện và ghi chép nghiên cứu về các lễ hội, đời sống văn hóa Tây Nguyên.",
+      "readMore": "Đọc tiếp",
+      "empty": "Chưa có bài viết nào.",
+      "source": "Nguồn tham khảo",
+      "kinds": {
+        "festival": "Lễ hội",
+        "story": "Câu chuyện",
+        "news": "Tin tức"
+      }
     }
   },
   "footer": {
     "about": "Nền tảng số khám phá và kết nối di sản văn hóa Tây Nguyên: câu chuyện song ngữ, bản đồ, tham quan 360° và không gian học tiếng Anh qua di sản.",
     "exploreTitle": "Khám phá",
+    "articles": "Bài viết & lễ hội",
     "projectTitle": "Về dự án",
     "project": "Sản phẩm mẫu của Khoa Lịch sử – Trường Đại học Sư phạm, Đại học Huế (2026).",
     "license": "Nội dung do dự án tạo ra được công bố theo CC BY-NC-SA 4.0, trừ khi có ghi chú khác.",

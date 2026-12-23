@@ -44,7 +44,7 @@
     {
       "slug": "nha-rong-ba-na",
       "name": "Nhà rông người Ba Na",
-      "category": "kiến trúc truyền thống",
+      "category": "Kiến trúc truyền thống",
       "province": "kon-tum",
       "desc": "Nhà rông của người Ba Na là ngôi nhà cộng đồng giữa buôn, dựng trên cột gỗ lớn với mái nhọn lợp cỏ tranh hình lưỡi rìu vươn lên cao; nơi bàn việc làng, tiếp khách và bảo lưu phong tục truyền thống.",
       "image": {
@@ -55,7 +55,7 @@
     {
       "slug": "nha-rong-go-giua-buon",
       "name": "Nhà rông gỗ giữa buôn làng",
-      "category": "kiến trúc truyền thống",
+      "category": "Kiến trúc truyền thống",
       "province": null,
       "desc": "Nhà rông được dựng bằng tre, gỗ và cỏ tranh ngay tại khu vực trung tâm buôn; chiều cao có thể tới 18 m với dáng mái đặc trưng của không gian văn hóa Tây Nguyên.",
       "image": {
@@ -66,7 +66,7 @@
     {
       "slug": "nha-rong-co-dang-mai-loi-rua",
       "name": "Nhà rông cổ dáng mái lưỡi rìu",
-      "category": "kiến trúc truyền thống",
+      "category": "Kiến trúc truyền thống",
       "province": null,
       "desc": "Mái nhà rông nhọn xuôi dốc hình lưỡi rìu là nét kiến trúc đặc trưng của các buôn làng thiểu số Tây Nguyên; thân nhà to hơn nhiều lần nhà ở thường và rất cao.",
       "image": {
@@ -77,7 +77,7 @@
     {
       "slug": "nha-cong-dong-gia-rai",
       "name": "Nhà cộng đồng người Jarai",
-      "category": "kiến trúc truyền thống",
+      "category": "Kiến trúc truyền thống",
       "province": "gia-lai",
       "desc": "Nhà cộng đồng (nhà rông) của người Jarai là không gian sinh hoạt chung của buôn làng vùng Gia Lai; nơi tổ chức lễ hội, cồng chiêng và tiếp khách theo phong tục truyền thống.",
       "image": {
@@ -88,7 +88,7 @@
     {
       "slug": "nha-dai-m-nong",
       "name": "Nhà dài người M'nong",
-      "category": "kiến trúc truyền thống",
+      "category": "Kiến trúc truyền thống",
       "province": null,
       "desc": "Nhà dài (nhà chung) của người M'nong là kiểu nhà sàn mái liên hoàn của các buôn làng vùng Đắk Lắk; phản ánh tổ chức xã hội mẫu hệ và phong tục ăn ở tập thể truyền thống.",
       "image": {
@@ -99,7 +99,7 @@
     {
       "slug": "thac-pongour",
       "name": "Thác Pongour",
-      "category": "danh lam thắng cảnh",
+      "category": "Danh lam thắng cảnh",
       "province": "lam-dong",
       "desc": "Thác trên sông Đa Nim thuộc xã Đức Trọng, Lâm Đồng, cách Đà Lạt chừng 50 km về hướng Nam; còn gọi là thác Bảy Tầng vì đổ từ độ cao gần 40 m, trải rộng hơn 100 m qua hệ thống đá bậc thang 7 tầng, bao quanh bởi rừng nguyên sinh khoảng 2,5 ha.",
       "image": {
@@ -113,7 +113,7 @@
     {
       "slug": "vu-quoc-gia-yok-don",
       "name": "Vườn quốc gia Yok Đôn",
-      "category": "danh lam thắng cảnh",
+      "category": "Danh lam thắng cảnh",
       "province": "dak-lak",
       "lat": 12.9583,
       "lng": 107.65,
@@ -126,7 +126,7 @@
     {
       "slug": "da-lat",
       "name": "Đà Lạt",
-      "category": "danh lam thắng cảnh",
+      "category": "Danh lam thắng cảnh",
       "province": "lam-dong",
       "desc": "Thành phố cao nguyên của Lâm Đồng giữa cao nguyên Lang Biang; khí hậu mát mẻ quanh năm, là điểm đến nổi tiếng của toàn vùng Tây Nguyên.",
       "image": {
@@ -140,7 +140,7 @@
     {
       "slug": "buon-ma-thuot",
       "name": "Buôn Ma Thuột",
-      "category": "danh lam thắng cảnh",
+      "category": "Danh lam thắng cảnh",
       "province": "dak-lak",
       "desc": "Trung tâm hành chính, văn hóa của tỉnh Đắk Lắk và là trái tim của không gian văn hóa cồng chiêng Tây Nguyên; quảng trường thành phố là nơi diễn ra lễ hội cà phê thường niên.",
       "image": {
@@ -154,7 +154,7 @@
     {
       "slug": "nha-tho-da-da-lat",
       "name": "Nhà thờ đá Đà Lạt",
-      "category": "danh lam thắng cảnh",
+      "category": "Danh lam thắng cảnh",
       "province": "lam-dong",
       "desc": "Nhà thờ đá (Cathedral of Da Lat) do người Pháp xây dựng đầu thế kỷ 20; công trình kiến trúc Gothic tiêu biểu giữa lòng thành phố Đà Lạt.",
       "image": {

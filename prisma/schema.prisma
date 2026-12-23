@@ -38,6 +38,12 @@ enum MediaKind {
   document
 }
 
+enum ArticleKind {
+  festival
+  story
+  news
+}
+
 model User {
   id           Int       @id @default(autoincrement())
   email        String    @unique
@@ -233,6 +239,23 @@ model AudioTrack {
   durationSeconds Int?
 }
 
+// Bài viết / tin lễ hội song ngữ (Translation: title / summary / body).
+model Article {
+  id           Int           @id @default(autoincrement())
+  slug         String        @unique
+  kind         ArticleKind   @default(story)
+  coverMediaId Int?
+  coverMedia   Media?        @relation("ArticleCover", fields: [coverMediaId], references: [id])
+  status       ContentStatus @default(draft)
+  publishedAt  DateTime?
+  sourceUrl    String?
+  createdAt    DateTime      @default(now())
+  updatedAt    DateTime      @updatedAt
+
+  @@index([status])
+  @@index([kind])
+}
+
 model Media {
   id          Int       @id @default(autoincrement())
   kind        MediaKind
@@ -253,6 +276,7 @@ model Media {
   coverLessons  Lesson[]  @relation("LessonCover")
   coverInstruments Instrument[] @relation("InstrumentCover")
   coverPerformances Performance[] @relation("PerformanceCover")
+  coverArticles    Article[]     @relation("ArticleCover")
   scenes      TourScene[]
   audioTrack  AudioTrack?
   galleryLinks PlaceGallery[] @relation("PlaceGalleryMedia")

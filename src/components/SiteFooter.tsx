@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Dictionary } from "@/i18n";
 import type { NavItem } from "@/i18n/nav";
 
-export default function SiteFooter({ dict, nav }: { dict: Dictionary; nav: NavItem[] }) {
+export default function SiteFooter({ dict, nav, locale }: { dict: Dictionary; nav: NavItem[]; locale: string }) {
   return (
     <footer className="bg-forest-900 text-sage-100">
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-12 md:grid-cols-3">
@@ -36,6 +36,14 @@ export default function SiteFooter({ dict, nav }: { dict: Dictionary; nav: NavIt
                 </Link>
               </li>
             ))}
+            <li>
+              <Link
+                href={`/${locale}/articles`}
+                className="text-sage-100/85 hover:text-white"
+              >
+                {dict.footer.articles}
+              </Link>
+            </li>
           </ul>
         </nav>
 

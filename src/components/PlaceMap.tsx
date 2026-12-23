@@ -97,12 +97,14 @@ export default function PlaceMap({
   }, [places, locale, detailsLabel]);
 
   // Di chuyển bản đồ tới di sản được chọn trong danh sách + mở popup.
+  // Phóng to sẵn mức đường phố (z15) để thấy rõ vị trí; muốn tổng quan người
+  // dùng tự bấm nút − trên bản đồ.
   useEffect(() => {
     const map = mapRef.current;
     if (!map || !focus) return;
     map.flyTo({
       center: [focus.lng, focus.lat],
-      zoom: Math.max(map.getZoom(), 9.5),
+      zoom: 15,
       duration: 900,
     });
     if (openSlugRef.current === focus.slug) return;

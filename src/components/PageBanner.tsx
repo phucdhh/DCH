@@ -5,7 +5,7 @@ export default function PageBanner({
 }: {
   eyebrow: string;
   title: string;
-  desc: string;
+  desc?: string;
 }) {
   return (
     <section className="border-b border-sage-200/60 bg-sage-100">
@@ -16,9 +16,11 @@ export default function PageBanner({
         <h1 className="mt-2 text-3xl font-bold tracking-tight text-forest-900 sm:text-4xl">
           {title}
         </h1>
-        <p className="mt-3 max-w-2xl text-sm leading-relaxed text-stone-600 sm:text-base">
-          {desc}
-        </p>
+        {desc ? (
+          <p className="mt-3 max-w-2xl text-sm leading-relaxed text-stone-600 sm:text-base">
+            {desc}
+          </p>
+        ) : null}
       </div>
     </section>
   );

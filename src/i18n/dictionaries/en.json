@@ -238,11 +238,25 @@
       "circleSoon": "Soon",
       "boardTitle": "Positive leaderboard",
       "boardDesc": "Points from posts, check-ins and approved artefacts."
+    },
+    "articles": {
+      "eyebrow": "Stories & festivals",
+      "title": "Articles & festivals",
+      "desc": "News, stories and research notes on the festivals and living culture of the Central Highlands.",
+      "readMore": "Read more",
+      "empty": "No articles yet.",
+      "source": "Sources",
+      "kinds": {
+        "festival": "Festival",
+        "story": "Story",
+        "news": "News"
+      }
     }
   },
   "footer": {
     "about": "A digital platform exploring and connecting the cultural heritage of the Central Highlands: bilingual stories, maps, 360° tours and an English-learning space built on the heritage.",
     "exploreTitle": "Explore",
+    "articles": "Articles & festivals",
     "projectTitle": "About the project",
     "project": "A sample product of the Faculty of History – University of Sciences, Hue University (2026).",
     "license": "Project-created content is published under CC BY-NC-SA 4.0 unless noted otherwise.",

@@ -39,7 +39,7 @@ export default async function LocaleLayout({
     <>
       <SiteHeader locale={locale} nav={nav} />
       <main className="flex-1">{children}</main>
-      <SiteFooter dict={dict} nav={nav} />
+      <SiteFooter dict={dict} nav={nav} locale={locale} />
     </>
   );
 }

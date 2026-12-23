@@ -1,0 +1,23 @@
+{
+  "_note": "Ảnh bìa place từ Wikimedia Commons/Wikipedia (probe 2026-12-24, /tmp/probe-covers*.mjs). 10 place còn lại (quang-truong-dai-doan-ket, thac-lieng-nung, ho-ta-dung, nha-tho-gia-nghia, bao-tang-lam-dong, nguc-kon-tum, nha-lao-pleiku, thac-dray-yong, bao-tang-kon-tum, bao-tang-the-gi-ca-phe) KHÔNG có ảnh tự do trên Commons/wiki → giữ placeholder gradient. Idempotent: chỉ gán cover khi place chưa có coverMediaId.",
+  "covers": [
+    { "slug": "nha-rong-kon-klor", "file": "File:BahnarRong.jpg" },
+    { "slug": "nha-tho-go-kon-tum", "file": "File:Nhà thờ gỗ Kon Tum" },
+    { "slug": "toa-giam-muc-kon-tum", "file": "File:Kontum wooden catholic church.jpg" },
+    { "slug": "ga-da-lat", "file": "File:Da Lat train station 37.jpg" },
+    { "slug": "bao-tang-dak-lak", "file": "File:Baotang05.JPG" },
+    { "slug": "bien-ho-pleiku", "file": "File:Biển Hồ, TP Pleiku, Gia Lai.jpg" },
+    { "slug": "buon-ako-dhong", "file": "File:Buon akõ nhà san yang sn.JPG" },
+    { "slug": "thien-vien-truc-lam", "file": "File:Truc Lam Thien Vien 01.jpg" },
+    { "slug": "choa-minh-thanh", "file": "File:Chùa Minh Thành Gia Lai.jpg" },
+    { "slug": "thac-dray-nur", "file": "File:Draynur falls.jpg" },
+    { "slug": "choa-khai-doan", "file": "File:Khaidoan.jpg" },
+    { "slug": "dinh-bao-dai", "file": "File:Bao Dai's Summer Palace 00.jpg" },
+    {
+      "slug": "nha-day-buon-ma-thuot",
+      "directUrl": "https://upload.wikimedia.org/wikipedia/vi/3/3c/To%C3%A0n_c%E1%BA%A3nh_nh%C3%A0_%C4%90%C3%A0y.jpg",
+      "credit": "Wikipedia tiếng Việt – bài “Nhà đày Buôn Ma Thuột”",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

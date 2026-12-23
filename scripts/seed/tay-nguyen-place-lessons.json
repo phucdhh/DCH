@@ -344,7 +344,7 @@
       "minutes": 10,
       "vocab": [
         { "en": "waterfall", "vi": "thác nước", "pos": "n.", "def": "water falling from a high place", "exVi": "Thác Drai Yông nằm giữa rừng núi.", "topic": "nature" },
-        { "en": "scenic site", "vi": "danh lam thắng cảnh", "pos": "n. phr.", "def": "a place of natural beauty", "exVi": "Thác Drai Yông là danh lam thắng cảnh quốc gia.", "topic": "nature" },
+        { "en": "scenic site", "vi": "Danh lam thắng cảnh", "pos": "n. phr.", "def": "a place of natural beauty", "exVi": "Thác Drai Yông là danh lam thắng cảnh quốc gia.", "topic": "nature" },
         { "en": "access", "vi": "lối vào", "pos": "n.", "def": "the way to reach a place", "exVi": "Kiểm tra lối vào trước khi đi thác xa.", "topic": "visit" },
         { "en": "weather", "vi": "thời tiết", "pos": "n.", "def": "the condition of the air and sky", "exVi": "Mùa mưa thác đẹp nhưng lối đi trơn.", "topic": "nature" }
       ],
