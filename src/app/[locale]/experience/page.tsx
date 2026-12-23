@@ -2,7 +2,7 @@ import { getDictionary } from "@/i18n";
 import { isLocale } from "@/i18n/config";
 import { notFound } from "next/navigation";
 import PageBanner from "@/components/PageBanner";
-import ExploreMap from "@/components/ExploreMap";
+import HeritageMapPicker from "@/components/HeritageMapPicker";
 import AudioPlayer from "@/components/AudioPlayer";
 import HeritageGame from "@/components/HeritageGame";
 import { listPublishedPlaces } from "@/lib/places";
@@ -26,28 +26,35 @@ export default async function ExperiencePage({
     listPerformances(locale),
     listGameQuestions(locale, 10),
   ]);
-  const mapPlaces = places
-    .filter((pl) => pl.lat != null && pl.lng != null)
-    .map((pl) => ({
-      slug: pl.slug,
-      name: pl.name,
-      lat: pl.lat as number,
-      lng: pl.lng as number,
-      category: pl.category,
-    }));
+  const pickerPlaces = places.map((pl) => ({
+    slug: pl.slug,
+    name: pl.name,
+    category: pl.category,
+    lat: pl.lat,
+    lng: pl.lng,
+    has360: pl.has360,
+  }));
 
   return (
     <>
       <PageBanner eyebrow={p.eyebrow} title={p.title} desc={p.desc} />
 
-      {mapPlaces.length > 0 ? (
+      {pickerPlaces.length > 0 ? (
         <section className="mx-auto max-w-6xl px-4 py-10">
           <h2 className="text-lg font-bold text-forest-900">{p.mapTitle}</h2>
           <div className="mt-4">
-            <ExploreMap
-              places={mapPlaces}
+            <HeritageMapPicker
+              places={pickerPlaces}
               locale={locale}
-              detailsLabel={dict.common.details}
+              labels={{
+                listTitle: dict.pages.explore.mapListTitle,
+                search: dict.pages.explore.mapSearch,
+                noResults: dict.pages.explore.mapNoResults,
+                noCoords: dict.pages.explore.mapNoCoords,
+                note360: dict.pages.explore.map360Note,
+                view360: dict.pages.explore.map360Link,
+                detailsLabel: dict.common.details,
+              }}
             />
           </div>
         </section>

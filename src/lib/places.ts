@@ -12,6 +12,7 @@ export type PlaceListItem = {
   coverPath: string | null;
   lat: number | null;
   lng: number | null;
+  has360: boolean;
 };
 
 export type PlaceDetail = PlaceListItem & {
@@ -105,6 +106,8 @@ export async function listPublishedPlaces(
     include: {
       province: { select: { name: true } },
       coverMedia: { select: { path: true } },
+      _count: { select: { tours360: true } },
+      galleries: { where: { sphere: true }, select: { id: true } },
     },
   });
   const names = await placeNames(
@@ -119,6 +122,7 @@ export async function listPublishedPlaces(
     coverPath: p.coverMedia?.path ?? null,
     lat: p.lat,
     lng: p.lng,
+    has360: p._count.tours360 > 0 || p.galleries.length > 0,
   }));
 }
 
@@ -144,6 +148,7 @@ export async function getPublishedPlace(
         select: { path: true, altKey: true, credit: true, license: true },
       },
       details: true,
+      _count: { select: { tours360: true } },
       galleries: {
         orderBy: { position: "asc" },
         include: { media: { select: { path: true } } },
@@ -185,6 +190,7 @@ export async function getPublishedPlace(
     coverPath: place.coverMedia?.path ?? null,
     lat: place.lat,
     lng: place.lng,
+    has360: place._count.tours360 > 0 || place.galleries.some((g) => g.sphere),
     description: pick("description"),
     cover: place.coverMedia
       ? {

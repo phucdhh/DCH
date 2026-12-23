@@ -171,7 +171,10 @@ export default async function ExploreDetailPage({
         ) : null}
         {place.gallery.length > 0 ? (
           <div>
-            <h2 className="mt-10 text-lg font-semibold text-forest-900">
+            <h2
+              id="gallery"
+              className="mt-10 text-lg font-semibold text-forest-900"
+            >
               {p.galleryTitle}
             </h2>
             <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3">

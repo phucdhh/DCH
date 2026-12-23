@@ -8,7 +8,7 @@ import {
   listPublishedPlaces,
 } from "@/lib/places";
 import { listPublishedArtifacts } from "@/lib/artifacts";
-import ExploreMap from "@/components/ExploreMap";
+import HeritageMapPicker from "@/components/HeritageMapPicker";
 
 const gradients = [
   "from-forest-700 to-forest-900",
@@ -33,15 +33,14 @@ export default async function ExplorePage({
     listPublishedArtifacts(locale),
   ]);
   const p = dict.pages.explore;
-  const mapPlaces = places
-    .filter((pl) => pl.lat !== null && pl.lng !== null)
-    .map((pl) => ({
-      slug: pl.slug,
-      name: pl.name,
-      lat: pl.lat as number,
-      lng: pl.lng as number,
-      category: pl.category,
-    }));
+  const pickerPlaces = places.map((pl) => ({
+    slug: pl.slug,
+    name: pl.name,
+    category: pl.category,
+    lat: pl.lat,
+    lng: pl.lng,
+    has360: pl.has360,
+  }));
 
   return (
     <>
@@ -72,15 +71,23 @@ export default async function ExplorePage({
             </Link>
           ))}
         </div>
-        {mapPlaces.length > 0 ? (
+        {pickerPlaces.length > 0 ? (
           <div className="mt-6">
             <h2 className="mb-3 text-lg font-semibold text-forest-900">
               {p.mapTitle}
             </h2>
-            <ExploreMap
-              places={mapPlaces}
+            <HeritageMapPicker
+              places={pickerPlaces}
               locale={locale}
-              detailsLabel={dict.common.details}
+              labels={{
+                listTitle: p.mapListTitle,
+                search: p.mapSearch,
+                noResults: p.mapNoResults,
+                noCoords: p.mapNoCoords,
+                note360: p.map360Note,
+                view360: p.map360Link,
+                detailsLabel: dict.common.details,
+              }}
             />
           </div>
         ) : null}

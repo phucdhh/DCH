@@ -9,9 +9,13 @@ import { hashPassword } from "@/lib/password";
 
 const MIN_PASSWORD = 12; // Khớp chính sách scripts/seed-admin.mjs
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-// Chỉ tạo/hạ về editor (viết bài) hoặc learner (học tiếng Anh).
-// Tài khoản admin là seeded một lần, không tạo qua UI — giữ "admin duy nhất".
+// Chỉ tạo tài khoản mới ở vai trò editor (viết bài) hoặc learner (học tiếng Anh);
+// admin được phép THĂNG CẤP editor/learner lên admin qua updateUserRoleAction,
+// nhưng không bao giờ HẠ CẤP một admin khác (xem rule dưới).
 const MANAGED_ROLES: Role[] = ["editor", "learner"];
+// Vai trò gán được khi cập nhật: thêm "admin" để thăng cấp; mọi thao tác
+// với tài khoản admin khác đều bị chặn (admin không hạ cấp của nhau).
+const ASSIGNABLE_ROLES: Role[] = ["editor", "learner", "admin"];
 
 // Trang/ngành hành động người dùng chỉ dành cho admin (editor bị từ chối).
 async function requireAdminRole() {
@@ -98,10 +102,13 @@ export async function updateUserRoleAction(formData: FormData) {
 
   const target = await prisma.user.findUnique({ where: { id } });
   if (!target) redirect("/admin/users?error=not_found");
-  // Không hạ admin cuối cùng xuống (hệ thống phải luôn có ít nhất một admin).
-  if (target.role === "admin") {
-    const admins = await prisma.user.count({ where: { role: "admin" } });
-    if (admins <= 1) redirect("/admin/users?error=last_admin");
+  // Rule: các admin không được phép hạ cấp của nhau — tài khoản admin
+  // không thể đổi sang vai trò khác từ giao diện (chỉ thăng cấp lên admin).
+  if (target.role === "admin" && roleRaw !== "admin") {
+    redirect("/admin/users?error=admin_demote");
+  }
+  if (!ASSIGNABLE_ROLES.includes(roleRaw as Role)) {
+    redirect("/admin/users?error=role");
   }
 
   await prisma.user.update({ where: { id }, data: { role: roleRaw as Role } });

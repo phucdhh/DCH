@@ -26,13 +26,17 @@ export default function PlaceMap({
   places,
   locale,
   detailsLabel,
+  focus,
 }: {
   places: MapPlace[];
   locale: string;
   detailsLabel: string;
+  focus?: { slug: string; lat: number; lng: number } | null;
 }) {
   const containerRef = useRef<HTMLDivElement | null>(null);
   const mapRef = useRef<MapLibreMapType | null>(null);
+  const markersRef = useRef<Map<string, InstanceType<typeof Marker>>>(new Map());
+  const openSlugRef = useRef<string | null>(null);
 
   useEffect(() => {
     if (!containerRef.current || mapRef.current) return;
@@ -79,10 +83,11 @@ export default function PlaceMap({
           ? `<span style="display:block;margin-top:2px;font-size:11px;font-weight:400;color:#78716c">${esc(p.category)}</span>`
           : ""
       }</a>`;
-      new Marker({ color: "#166534" })
+      const marker = new Marker({ color: "#166534" })
         .setLngLat([p.lng, p.lat])
         .setPopup(new Popup({ offset: 18, closeButton: false }).setHTML(html))
         .addTo(map);
+      markersRef.current.set(p.slug, marker);
     }
 
     return () => {
@@ -90,6 +95,24 @@ export default function PlaceMap({
       mapRef.current = null;
     };
   }, [places, locale, detailsLabel]);
+
+  // Di chuyển bản đồ tới di sản được chọn trong danh sách + mở popup.
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !focus) return;
+    map.flyTo({
+      center: [focus.lng, focus.lat],
+      zoom: Math.max(map.getZoom(), 9.5),
+      duration: 900,
+    });
+    if (openSlugRef.current === focus.slug) return;
+    const prev = openSlugRef.current
+      ? markersRef.current.get(openSlugRef.current)
+      : null;
+    prev?.getPopup()?.remove();
+    markersRef.current.get(focus.slug)?.togglePopup();
+    openSlugRef.current = focus.slug;
+  }, [focus]);
 
   return (
     <div

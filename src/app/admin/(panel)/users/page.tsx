@@ -17,6 +17,8 @@ const ERRORS: Record<string, string> = {
   self: "Không thao tác trên chính tài khoản đang đăng nhập.",
   not_found: "Tài khoản không tồn tại.",
   last_admin: "Không thể hạ vai trò/xoá admin duy nhất.",
+  admin_demote:
+    "Các admin không được phép hạ cấp của nhau — không thể đổi vai trò của một admin.",
 };
 
 const OK_MESSAGES: Record<string, string> = {
@@ -71,7 +73,8 @@ export default async function UsersPage({
       </h1>
       <p className="mt-1 text-sm text-stone-600">
         Biên tập: viết bài trong khu quản trị. Người học: học tiếng Anh. Admin
-        duy nhất là tài khoản seeded — không tạo admin qua giao diện này.
+        có thể thăng cấp editor/learner lên admin; các admin không được phép hạ
+        cấp của nhau nên tài khoản admin không có ô đổi vai trò.
       </p>
       {error ? (
         <p className="mt-3 rounded-lg bg-red-50 px-3 py-2 text-xs text-red-700">
@@ -155,14 +158,27 @@ export default async function UsersPage({
                               defaultValue={u.role}
                               className="rounded-lg border border-sage-200 px-2 py-1 text-xs"
                             >
-                              <option value="editor">Biên tập</option>
-                              <option value="learner">Người học</option>
+                              <option value={u.role}>
+                                {ROLE_LABEL[u.role] ?? u.role}
+                              </option>
+                              {u.role !== "learner" ? (
+                                <option value="learner">Người học</option>
+                              ) : (
+                                <option value="editor">Biên tập</option>
+                              )}
+                              <option value="admin">
+                                Quản trị (thăng cấp)
+                              </option>
                             </select>
                             <button type="submit" className={cellButtonClass}>
                               Lưu
                             </button>
                           </form>
-                        ) : null}
+                        ) : (
+                          <span className="text-[11px] text-stone-400">
+                            Admin không thể bị hạ cấp từ giao diện.
+                          </span>
+                        )}
                         <UserDelete id={u.id} email={u.email} />
                       </div>
                     )}
