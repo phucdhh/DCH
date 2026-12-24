@@ -24,6 +24,7 @@ export type PlaceDetail = PlaceListItem & {
     altKey: string | null;
     credit: string;
     license: string;
+    source: string | null;
   } | null;
   rich: PlaceRichDetail | null;
   gallery: PlaceGalleryItem[];
@@ -164,7 +165,7 @@ export async function getPublishedPlace(
     include: {
       province: { select: { name: true } },
       coverMedia: {
-        select: { path: true, altKey: true, credit: true, license: true },
+        select: { path: true, altKey: true, credit: true, license: true, source: true },
       },
       details: true,
       _count: { select: { tours360: true } },
@@ -250,6 +251,7 @@ export async function getPublishedPlace(
           altKey: place.coverMedia.altKey,
           credit: place.coverMedia.credit,
           license: place.coverMedia.license,
+          source: place.coverMedia.source,
         }
       : null,
     rich: d

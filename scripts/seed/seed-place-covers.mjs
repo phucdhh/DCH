@@ -124,7 +124,7 @@ for (const item of manifest.covers) {
         item.directUrl,
         item.credit,
         item.license,
-        item.directUrl,
+        item.source || item.directUrl,
       );
     } else {
       throw new Error("entry thiếu file/directUrl");

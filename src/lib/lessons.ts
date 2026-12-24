@@ -41,6 +41,60 @@ export type LessonQuizItem = {
 
 export type LessonGalleryItem = { url: string; thumb?: string; sphere?: boolean };
 
+type LessonCover = { path: string; credit: string; license: string };
+
+function relatedEntityKey(
+  lesson: { relatedEntityType: string | null; relatedEntityId: number | null },
+): string | null {
+  if (!lesson.relatedEntityType || lesson.relatedEntityId === null) return null;
+  return `${lesson.relatedEntityType}:${lesson.relatedEntityId}`;
+}
+
+async function relatedLessonCovers(
+  lessons: Array<{ relatedEntityType: string | null; relatedEntityId: number | null }>,
+): Promise<Map<string, LessonCover>> {
+  const placeIds = [
+    ...new Set(
+      lessons.flatMap((lesson) =>
+        lesson.relatedEntityType === "place" && lesson.relatedEntityId !== null
+          ? [lesson.relatedEntityId]
+          : [],
+      ),
+    ),
+  ];
+  const artifactIds = [
+    ...new Set(
+      lessons.flatMap((lesson) =>
+        lesson.relatedEntityType === "artifact" && lesson.relatedEntityId !== null
+          ? [lesson.relatedEntityId]
+          : [],
+      ),
+    ),
+  ];
+  const [places, artifacts] = await Promise.all([
+    placeIds.length
+      ? prisma.place.findMany({
+          where: { id: { in: placeIds } },
+          select: { id: true, coverMedia: { select: { path: true, credit: true, license: true } } },
+        })
+      : [],
+    artifactIds.length
+      ? prisma.artifact.findMany({
+          where: { id: { in: artifactIds } },
+          select: { id: true, coverMedia: { select: { path: true, credit: true, license: true } } },
+        })
+      : [],
+  ]);
+  const covers = new Map<string, LessonCover>();
+  for (const place of places) {
+    if (place.coverMedia) covers.set(`place:${place.id}`, place.coverMedia);
+  }
+  for (const artifact of artifacts) {
+    if (artifact.coverMedia) covers.set(`artifact:${artifact.id}`, artifact.coverMedia);
+  }
+  return covers;
+}
+
 // Ngân hàng câu hỏi cho trò chơi trên trang Trải nghiệm: gộp quiz của các
 // bài học đã xuất bản; nếu chưa đủ, sinh thêm MCQ từ VocabItem đã xuất bản
 // ( đáp án đúng + 3 đáp án nhiễu lấy từ các từ khác — chấm điểm client-side).
@@ -172,7 +226,7 @@ async function lessonTexts(
   });
   for (const row of rows) {
     const inner = result.get(row.entityId) ?? new Map<string, string>();
-    inner.set(`${row.field}`, row.value);
+    inner.set(`${row.field}:${row.locale}`, row.value);
     result.set(row.entityId, inner);
   }
   return result;
@@ -186,7 +240,7 @@ function pickText(
   locale: Locale,
 ): string | null {
   const inner = table.get(id);
-  return inner?.get(field) ?? inner?.get(`${field}:${otherLocale(locale)}`) ?? null;
+  return inner?.get(`${field}:${locale}`) ?? inner?.get(`${field}:${otherLocale(locale)}`) ?? null;
 }
 
 export async function listPublishedLessons(
@@ -200,6 +254,9 @@ export async function listPublishedLessons(
       _count: { select: { vocab: true } },
     },
   });
+  const relatedCovers = await relatedLessonCovers(
+    lessons.filter((lesson) => !lesson.coverMedia),
+  );
   const texts = await lessonTexts(
     lessons.map((l) => l.id),
     ["name"],
@@ -210,7 +267,10 @@ export async function listPublishedLessons(
     name: pickText(texts, l.id, "name", locale) ?? l.slug,
     minutes: l.minutes,
     level: l.level,
-    coverPath: l.coverMedia?.path ?? null,
+    coverPath:
+      l.coverMedia?.path ??
+      relatedCovers.get(relatedEntityKey(l) ?? "")?.path ??
+      null,
     vocabCount: l._count.vocab,
     kind: l.relatedEntityType,
   }));
@@ -232,6 +292,13 @@ export async function getPublishedLesson(
     },
   });
   if (!lesson) return null;
+  const relatedCovers = lesson.coverMedia
+    ? new Map<string, LessonCover>()
+    : await relatedLessonCovers([lesson]);
+  const cover =
+    lesson.coverMedia ??
+    relatedCovers.get(relatedEntityKey(lesson) ?? "") ??
+    null;
   const texts = await lessonTexts(
     [lesson.id],
     ["name", "short", "info", "story"],
@@ -258,11 +325,11 @@ export async function getPublishedLesson(
     credit: lesson.credit,
     sources: lesson.sources,
     sourceUrl: lesson.sourceUrl,
-    cover: lesson.coverMedia
+    cover: cover
       ? {
-          path: lesson.coverMedia.path,
-          credit: lesson.coverMedia.credit,
-          license: lesson.coverMedia.license,
+          path: cover.path,
+          credit: cover.credit,
+          license: cover.license,
         }
       : null,
     vocab: lesson.vocab.map((v) => ({

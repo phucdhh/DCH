@@ -1,0 +1,19 @@
+{
+  "_note": "Ảnh đã kiểm tra chủ thể và giấy phép. Chỉ gán khi địa điểm chưa có ảnh bìa.",
+  "covers": [
+    {
+      "slug": "nha-tho-go-kon-tum",
+      "directUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Nh%C3%A0_th%E1%BB%9D_g%E1%BB%97_Kon_Tum.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Nh%C3%A0_th%E1%BB%9D_g%E1%BB%97_Kon_Tum.jpg",
+      "credit": "Bùi Thụy Đào Nguyên / Wikimedia Commons; ảnh được thu nhỏ và chuyển sang WebP",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "slug": "ho-ta-dung",
+      "directUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Sailing_over_Ta_Dung_Lake.webm/500px-Sailing_over_Ta_Dung_Lake.webm.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sailing_over_Ta_Dung_Lake.webm",
+      "credit": "Alphama / Wikimedia Commons; khung hình trích từ video, chuyển sang WebP",
+      "license": "CC BY 4.0"
+    }
+  ]
+}

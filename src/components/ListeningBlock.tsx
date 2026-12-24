@@ -2,10 +2,12 @@
 
 import { useEffect, useRef, useState } from "react";
 
-// Luyện nghe bằng Web Speech API (speechSynthesis) — không cần file audio:
-//  1. Nghe & nhắc lại: đọc câu tiếng Anh, tốc độ thường / chậm, bật nghĩa tiếng Việt.
-//  2. Nghe & chọn: máy đọc một câu, người học chọn đúng câu mình nghe được.
-export type ListeningItem = { id: string; en: string; vi: string | null };
+export type ListeningItem = {
+  id: string;
+  en: string;
+  vi: string | null;
+  audioPath: string | null;
+};
 
 type Labels = {
   title: string;
@@ -19,6 +21,7 @@ type Labels = {
   correct: string;
   wrong: string;
   unsupported: string;
+  audioError: string;
 };
 
 function pickVoice(): SpeechSynthesisVoice | null {
@@ -41,12 +44,16 @@ export default function ListeningBlock({
   const [playingId, setPlayingId] = useState<string | null>(null);
   const [showVi, setShowVi] = useState<Record<string, boolean>>({});
   const [answers, setAnswers] = useState<Record<string, string>>({});
+  const [audioError, setAudioError] = useState(false);
   const voiceRef = useRef<SpeechSynthesisVoice | null>(null);
+  const audioRef = useRef<HTMLAudioElement | null>(null);
 
   useEffect(() => {
-    if (typeof window === "undefined" || !("speechSynthesis" in window)) {
+    if (!("speechSynthesis" in window)) {
       setSupported(false);
-      return;
+      return () => {
+        audioRef.current?.pause();
+      };
     }
     const load = () => {
       voiceRef.current = pickVoice();
@@ -56,13 +63,37 @@ export default function ListeningBlock({
     return () => {
       window.speechSynthesis.removeEventListener("voiceschanged", load);
       window.speechSynthesis.cancel();
+      audioRef.current?.pause();
     };
   }, []);
 
-  const speak = (id: string, text: string, rate: number) => {
+  const speak = (id: string, item: ListeningItem, rate: number) => {
+    setAudioError(false);
+    audioRef.current?.pause();
+    audioRef.current = null;
+    if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+
+    if (item.audioPath) {
+      const audio = new Audio(`/api/media/${item.audioPath}`);
+      audioRef.current = audio;
+      audio.playbackRate = rate;
+      audio.onended = () => setPlayingId((cur) => (cur === id ? null : cur));
+      audio.onerror = () => {
+        if (audioRef.current !== audio) return;
+        setPlayingId(null);
+        setAudioError(true);
+      };
+      setPlayingId(id);
+      void audio.play().catch(() => {
+        if (audioRef.current !== audio) return;
+        setPlayingId(null);
+        setAudioError(true);
+      });
+      return;
+    }
+
     if (!supported) return;
-    window.speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(text);
+    const u = new SpeechSynthesisUtterance(item.en);
     u.lang = "en-US";
     u.rate = rate;
     if (voiceRef.current) u.voice = voiceRef.current;
@@ -87,7 +118,7 @@ export default function ListeningBlock({
     return pool;
   };
 
-  if (!supported || items.length === 0) {
+  if ((!supported && items.every((item) => !item.audioPath)) || items.length === 0) {
     if (items.length === 0) return null;
     return (
       <p className="mt-3 rounded-xl border border-sage-200 bg-sage-50 px-4 py-3 text-xs text-stone-500">
@@ -102,6 +133,9 @@ export default function ListeningBlock({
     <section className="mt-8 rounded-2xl border border-sage-200 bg-white p-5 sm:p-6">
       <h2 className="text-lg font-bold text-forest-900">{labels.title}</h2>
       <p className="mt-1 text-xs text-stone-500">{labels.repeat}</p>
+      {audioError ? (
+        <p role="alert" className="mt-2 text-xs text-red-700">{labels.audioError}</p>
+      ) : null}
       <ul className="mt-3 space-y-2">
         {items.map((item) => (
           <li
@@ -111,28 +145,32 @@ export default function ListeningBlock({
             <div className="flex flex-wrap items-center gap-2">
               <button
                 type="button"
-                onClick={() => speak(item.id, item.en, 1)}
+                onClick={() => speak(item.id, item, 1)}
+                disabled={!item.audioPath && !supported}
                 className="rounded-full bg-forest-800 px-3 py-1 text-[11px] font-semibold text-cream-50 hover:bg-forest-700"
               >
-                {playingId === item.id ? "⏸ " : "🔊 "}
+                {playingId === item.id ? "🔊 " : "▶ "}
                 {labels.play}
               </button>
               <button
                 type="button"
-                onClick={() => speak(`${item.id}-slow`, item.en, 0.6)}
+                onClick={() => speak(`${item.id}-slow`, item, 0.6)}
+                disabled={!item.audioPath && !supported}
                 className="rounded-full border border-sage-200 px-3 py-1 text-[11px] text-stone-600 hover:bg-sage-50"
               >
                 🐢 {labels.slow}
               </button>
-              <button
-                type="button"
-                onClick={() =>
-                  setShowVi((s) => ({ ...s, [item.id]: !s[item.id] }))
-                }
-                className="rounded-full border border-sage-200 px-3 py-1 text-[11px] text-stone-600 hover:bg-sage-50"
-              >
-                {showVi[item.id] ? labels.hideVi : labels.showVi}
-              </button>
+              {item.vi ? (
+                <button
+                  type="button"
+                  onClick={() =>
+                    setShowVi((s) => ({ ...s, [item.id]: !s[item.id] }))
+                  }
+                  className="rounded-full border border-sage-200 px-3 py-1 text-[11px] text-stone-600 hover:bg-sage-50"
+                >
+                  {showVi[item.id] ? labels.hideVi : labels.showVi}
+                </button>
+              ) : null}
             </div>
             <p className="mt-2 text-sm leading-6 text-stone-700">{item.en}</p>
             {showVi[item.id] && item.vi ? (
@@ -156,7 +194,8 @@ export default function ListeningBlock({
             >
               <button
                 type="button"
-                onClick={() => speak(`${item.id}-quiz`, item.en, 1)}
+                onClick={() => speak(`${item.id}-quiz`, item, 1)}
+                disabled={!item.audioPath && !supported}
                 className="rounded-full bg-gold-500 px-3 py-1 text-[11px] font-bold text-forest-900 hover:bg-gold-400"
               >
                 🔊 {labels.play}

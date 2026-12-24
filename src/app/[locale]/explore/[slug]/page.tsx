@@ -146,6 +146,21 @@ export default async function ExploreDetailPage({
             ) : null}
           </div>
         ) : null}
+        {place.cover?.source && /^https?:\/\//i.test(place.cover.source) ? (
+          <p className="mt-2 text-xs text-stone-500">
+            <a href={place.cover.source} target="_blank" rel="noopener noreferrer" className="underline">
+              {locale === "vi" ? "Nguồn ảnh" : "Image source"}
+            </a>
+            {place.cover.license === "CC BY-SA 4.0" || place.cover.license === "CC BY 4.0" ? (
+              <>
+                {" · "}
+                <a href={place.cover.license === "CC BY 4.0" ? "https://creativecommons.org/licenses/by/4.0/" : "https://creativecommons.org/licenses/by-sa/4.0/"} target="_blank" rel="noopener noreferrer" className="underline">
+                  {place.cover.license}
+                </a>
+              </>
+            ) : null}
+          </p>
+        ) : null}
         {d?.summary ? (
           <p className="mt-4 text-sm leading-6 text-stone-600 sm:text-base">
             {d.summary}
@@ -605,6 +620,12 @@ export default async function ExploreDetailPage({
               }}
             />
           ) : null}
+          <Link
+            href={`/${locale}/language/${lesson.slug}`}
+            className="inline-block rounded-full bg-forest-900 px-4 py-2 text-xs font-semibold text-cream-50 hover:bg-forest-800"
+          >
+            {p.lessonCta}
+          </Link>
         </section>
       ) : null}
 

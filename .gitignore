@@ -21,6 +21,9 @@
 # kế hoạch nội bộ (không push)
 /PLAN.md
 
+# nhật ký thay đổi nội bộ (không push)
+/CHANGELOG.md
+
 # script triển khai nội bộ (không push)
 /deploy.sh
 

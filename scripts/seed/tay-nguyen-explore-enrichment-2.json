@@ -1,0 +1,927 @@
+{
+  "places": [
+    {
+      "slug": "bao-tang-dak-lak",
+      "source": "Bảo tàng Đắk Lắk: https://daklakmuseum.vn/trung-bay/bai-viet/trung-bay-thuong-xuyen-tai-bao-tang-dak-lak",
+      "storyVi": "Một chuyến thăm Bảo tàng Đắk Lắk có thể bắt đầu bằng ba câu hỏi: vùng đất này có những môi trường sống nào, các cộng đồng sinh hoạt ra sao và lịch sử đã để lại dấu vết gì? Bảo tàng tổ chức trưng bày thường xuyên theo ba chủ đề tương ứng: đa dạng sinh học, văn hóa dân tộc và lịch sử.\n\nỞ phần văn hóa, hãy chọn một hiện vật và đọc chú thích về người làm, cách dùng và hoàn cảnh sử dụng. So sánh nó với một hiện vật khác giúp thấy sự đa dạng, thay vì coi một đồ vật là đại diện cho tất cả cộng đồng. Bảo tàng cũng sử dụng hình ảnh và phim để bổ sung bối cảnh cho những câu chuyện ấy.",
+      "storyEn": "A visit to Dak Lak Museum can begin with three questions: what habitats exist in the region, how do communities live, and what traces has history left? The museum organises its permanent displays around biodiversity, ethnic cultures and history.\n\nIn the cultural displays, choose an object and read its label for information about its maker, use and context. Comparing it with another object reveals diversity rather than treating one item as representative of every community. Images and films provide further context.",
+      "quiz": [
+        {
+          "q": "Ba chủ đề trưng bày thường xuyên của bảo tàng là gì?",
+          "qEn": "What are the museum's three permanent exhibition themes?",
+          "opts": [
+            "Đa dạng sinh học, văn hóa dân tộc và lịch sử",
+            "Hàng không, thiên văn và hàng hải",
+            "Chỉ có hội họa",
+            "Chỉ có đường sắt"
+          ],
+          "optsEn": [
+            "Biodiversity, ethnic cultures and history",
+            "Aviation, astronomy and shipping",
+            "Only painting",
+            "Only railways"
+          ],
+          "correct": "A",
+          "explain": "Bảo tàng giới thiệu ba không gian: đa dạng sinh học, văn hóa dân tộc và lịch sử.",
+          "explainEn": "The permanent displays cover biodiversity, ethnic cultures and history."
+        },
+        {
+          "q": "Đọc chú thích hiện vật giúp người xem tìm hiểu điều gì?",
+          "qEn": "What can an object label help a visitor understand?",
+          "opts": [
+            "Giờ chạy tàu",
+            "Bối cảnh và cách sử dụng hiện vật",
+            "Chỉ giá vé",
+            "Thời tiết ngày mai"
+          ],
+          "optsEn": [
+            "Train times",
+            "The object's context and use",
+            "Only the ticket price",
+            "Tomorrow's weather"
+          ],
+          "correct": "B",
+          "explain": "Chú thích có thể cung cấp thông tin về nguồn gốc và cách sử dụng hiện vật.",
+          "explainEn": "A label can provide information about an object's origin and use."
+        }
+      ]
+    },
+    {
+      "slug": "bao-tang-kon-tum",
+      "source": "Thông tin du lịch Kon Tum: https://kontumtourism.com.vn/bao-tang-kon-tum/",
+      "storyVi": "Bảo tàng Kon Tum giới thiệu nhiều lớp lịch sử và văn hóa qua các bộ sưu tập, từ tư liệu khảo cổ Lung Leng đến nhạc cụ, đồ dùng và hình ảnh về các cộng đồng địa phương. Kiến trúc bảo tàng gợi hình nhà rông, nhưng các nội dung bên trong kể nhiều câu chuyện khác nhau, không chỉ về một kiểu nhà.\n\nHãy chọn một nhạc cụ hoặc vật dụng rồi tìm thông tin về cộng đồng gắn với nó và hoàn cảnh sử dụng. Một hiện vật đặt trong tủ kính đã tách khỏi môi trường sống ban đầu; chú thích và lời kể của cộng đồng giúp người xem hiểu thêm bối cảnh ấy.",
+      "storyEn": "Kon Tum Museum presents layers of history and culture through collections ranging from Lung Leng archaeological material to instruments, everyday objects and images of local communities. Its building recalls a communal house, while the displays tell many different stories.\n\nChoose an instrument or object and look for the community associated with it and the circumstances in which it was used. An object in a display case is separated from its original setting; labels and community voices help visitors understand that context.",
+      "quiz": [
+        {
+          "q": "Di chỉ khảo cổ nào được giới thiệu trong bộ sưu tập của bảo tàng?",
+          "qEn": "Which archaeological site is represented in the museum's collections?",
+          "opts": [
+            "Mỹ Sơn",
+            "Óc Eo",
+            "Lung Leng",
+            "Hoàng thành Thăng Long"
+          ],
+          "optsEn": [
+            "My Son",
+            "Oc Eo",
+            "Lung Leng",
+            "Thang Long Imperial Citadel"
+          ],
+          "correct": "C",
+          "explain": "Tư liệu khảo cổ Lung Leng là một phần trong các bộ sưu tập được giới thiệu.",
+          "explainEn": "Lung Leng archaeological material is among the collections presented."
+        },
+        {
+          "q": "Từ “instrument” trong bối cảnh bảo tàng có thể chỉ gì?",
+          "qEn": "What can “instrument” mean in the museum context?",
+          "opts": [
+            "Bản đồ",
+            "Mái nhà",
+            "Cầu thang",
+            "Nhạc cụ"
+          ],
+          "optsEn": [
+            "A map",
+            "A roof",
+            "A staircase",
+            "A musical instrument"
+          ],
+          "correct": "D",
+          "explain": "Musical instrument là nhạc cụ.",
+          "explainEn": "A musical instrument is an object used to make music."
+        }
+      ]
+    },
+    {
+      "slug": "bao-tang-the-gi-ca-phe",
+      "source": "artLIVE: https://artlive.vn/bao-tang-the-gioi-ca-phe-ban-giao-huong-kien-truc-va-di-san-giua-dai-ngan-buon-ma-thuot/",
+      "storyVi": "Bảo tàng Thế giới Cà phê mở cửa năm 2018 tại Buôn Ma Thuột. Nhìn từ bên ngoài, những khối nhà cong nối tiếp gợi nhắc nhà dài Ê Đê và nhà rông Tây Nguyên trong một thiết kế đương đại. Đây là cách diễn giải kiến trúc, không phải bản sao của một ngôi nhà truyền thống.\n\nBên trong, các dụng cụ rang, xay và pha giúp kể chuyện cà phê ở nhiều nơi. Hãy thử chọn hai dụng cụ, tìm hiểu chúng làm việc ở công đoạn nào và so sánh với cách pha quen thuộc của bạn. Từ một chiếc cối xay, câu chuyện có thể mở rộng tới người trồng, người chế biến và người thưởng thức.",
+      "storyEn": "The World Coffee Museum opened in Buon Ma Thuot in 2018. Its connected curved buildings evoke the Ede longhouse and the Central Highlands communal house in a contemporary design; they are an architectural interpretation, not replicas of traditional homes.\n\nInside, roasting, grinding and brewing tools introduce coffee stories from different places. Pick two tools, work out which stages they belong to and compare them with a familiar brewing method. A grinder can lead to wider questions about growers, processors and drinkers.",
+      "quiz": [
+        {
+          "q": "Các khối nhà của bảo tàng lấy cảm hứng từ kiến trúc nào?",
+          "qEn": "Which architecture inspired the museum's building forms?",
+          "opts": [
+            "Nhà dài Ê Đê và nhà rông",
+            "Hải đăng và cảng biển",
+            "Lều tuyết",
+            "Lâu đài dưới nước"
+          ],
+          "optsEn": [
+            "Ede longhouses and communal houses",
+            "Lighthouses and ports",
+            "Snow huts",
+            "Underwater castles"
+          ],
+          "correct": "A",
+          "explain": "Thiết kế đương đại gợi nhà dài Ê Đê và nhà rông Tây Nguyên.",
+          "explainEn": "The contemporary design evokes Ede longhouses and Central Highlands communal houses."
+        },
+        {
+          "q": "Dụng cụ nào thường dùng để xay cà phê?",
+          "qEn": "Which tool is commonly used to grind coffee?",
+          "opts": [
+            "Chuông",
+            "Cối xay",
+            "Cầu thang",
+            "Mái tranh"
+          ],
+          "optsEn": [
+            "A bell",
+            "A grinder",
+            "A staircase",
+            "A thatched roof"
+          ],
+          "correct": "B",
+          "explain": "Cối xay dùng để nghiền hạt cà phê.",
+          "explainEn": "A grinder breaks coffee beans into smaller pieces."
+        }
+      ]
+    },
+    {
+      "slug": "bien-ho-pleiku",
+      "source": "Cục Du lịch Quốc gia Việt Nam: https://vietnamtourism.vn/index.php/tourism/items/1445/1",
+      "storyVi": "Biển Hồ, còn gọi là hồ Tơ Nưng, là hồ nước ngọt gắn với dấu tích núi lửa cổ ở vùng Pleiku. Từ lối nhìn ra hồ, đường bờ và các sườn cao xung quanh giúp người xem hình dung mối liên hệ giữa địa hình cao nguyên và nơi tích nước.\n\nHồ không chỉ là cảnh quan: nguồn nước còn có ý nghĩa đối với đời sống địa phương. Khi tìm hiểu địa chất, hãy phân biệt điều được giải thích bằng nghiên cứu với những câu chuyện dân gian mà cộng đồng kể về hồ. Du khách nên theo lối được phép và tránh làm ô nhiễm nguồn nước.",
+      "storyEn": "Bien Ho, also called T'Nung Lake, is a freshwater lake associated with an ancient volcanic feature near Pleiku. Its shoreline and surrounding slopes offer a way to think about highland terrain and where water collects.\n\nThe lake is more than scenery: its water also matters to local life. When exploring its geology, distinguish scientific explanations from stories told by communities about the lake. Visitors should use permitted paths and avoid polluting the water.",
+      "quiz": [
+        {
+          "q": "Biển Hồ còn được biết đến với tên nào?",
+          "qEn": "What is another name for Bien Ho?",
+          "opts": [
+            "Hồ Tây",
+            "Hồ Ba Bể",
+            "Hồ Tơ Nưng",
+            "Hồ Xuân Hương"
+          ],
+          "optsEn": [
+            "West Lake",
+            "Ba Be Lake",
+            "T'Nung Lake",
+            "Xuan Huong Lake"
+          ],
+          "correct": "C",
+          "explain": "Biển Hồ Pleiku còn được gọi là hồ Tơ Nưng.",
+          "explainEn": "Bien Ho is also known as T'Nung Lake."
+        },
+        {
+          "q": "“Freshwater” có nghĩa là gì?",
+          "qEn": "What does “freshwater” mean?",
+          "opts": [
+            "Nước biển",
+            "Mưa đá",
+            "Nước sôi",
+            "Nước ngọt"
+          ],
+          "optsEn": [
+            "Seawater",
+            "Hail",
+            "Boiling water",
+            "Water that is not salty"
+          ],
+          "correct": "D",
+          "explain": "Freshwater là nước ngọt, không phải nước biển.",
+          "explainEn": "Freshwater is water that is not salty like seawater."
+        }
+      ]
+    },
+    {
+      "slug": "buon-ako-dhong",
+      "source": "Báo Đắk Lắk: https://en.baodaklak.vn/culture-society/202601/dak-lak-links-ede-longhouse-preservation-with-sustainable-livelihoods-6623e62/",
+      "storyVi": "Ở Akô Dhông, những ngôi nhà dài Ê Đê không chỉ là hình ảnh kiến trúc để ngắm từ bên ngoài. Theo Báo Đắk Lắk, nhiều ngôi nhà vẫn được các gia đình sử dụng; một số gia đình kết hợp gìn giữ nhà với dịch vụ du lịch cộng đồng.\n\nNhà dài gắn với đời sống gia đình và cách tổ chức xã hội mẫu hệ của người Ê Đê. Tuy vậy, mỗi ngôi nhà có câu chuyện riêng, và việc sửa chữa cũng thay đổi theo điều kiện vật liệu, nhu cầu của gia chủ. Hãy xin phép trước khi vào nhà hoặc chụp ảnh và lắng nghe lời giới thiệu của người dân thay vì tự coi đây là một bảo tàng bất biến.",
+      "storyEn": "In Ako Dhong, Ede longhouses are more than buildings to admire from outside. Dak Lak newspaper reports that families continue to live in many of them, while some combine preservation with community-based tourism.\n\nLonghouses are connected with family life and Ede matrilineal social organisation. Each home has its own story, and repairs change with available materials and residents' needs. Ask before entering or taking photographs, and listen to residents rather than treating the village as an unchanging museum.",
+      "quiz": [
+        {
+          "q": "Nhà dài Ê Đê gắn với cách tổ chức xã hội nào?",
+          "qEn": "Ede longhouses are connected with which form of social organisation?",
+          "opts": [
+            "Mẫu hệ",
+            "Một mô hình duy nhất cho mọi cộng đồng",
+            "Đời sống trên tàu biển",
+            "Một hội chợ thương mại"
+          ],
+          "optsEn": [
+            "Matrilineal organisation",
+            "One identical model for every community",
+            "Life aboard ships",
+            "A trade fair"
+          ],
+          "correct": "A",
+          "explain": "Nhà dài gắn với gia đình và tổ chức xã hội mẫu hệ của người Ê Đê.",
+          "explainEn": "Longhouses are connected with Ede family life and matrilineal organisation."
+        },
+        {
+          "q": "Theo bài viết, một số gia đình kết hợp bảo tồn nhà với hoạt động nào?",
+          "qEn": "According to the story, what do some families combine with preserving their homes?",
+          "opts": [
+            "Trượt tuyết",
+            "Du lịch cộng đồng",
+            "Khai thác đá",
+            "Đóng tàu biển"
+          ],
+          "optsEn": [
+            "Skiing",
+            "Community-based tourism",
+            "Quarrying",
+            "Shipbuilding"
+          ],
+          "correct": "B",
+          "explain": "Một số gia đình tham gia du lịch cộng đồng trong khi gìn giữ nhà dài.",
+          "explainEn": "Some families take part in community-based tourism while preserving longhouses."
+        }
+      ]
+    },
+    {
+      "slug": "choa-khai-doan",
+      "source": "Kho dữ liệu Văn hóa số Quốc gia: https://dt.gov.vn/data/chua-khai-doan",
+      "storyVi": "Chùa Sắc tứ Khải Đoan ở Buôn Ma Thuột được khởi dựng năm 1951. Theo hồ sơ trong Kho dữ liệu Văn hóa số Quốc gia, kiến trúc chùa gợi cả nhà rường Huế và nhà dài Tây Nguyên; chánh điện đã trải qua đợt trùng tu trong giai đoạn 2012–2016.\n\nQuan sát từ sân, hãy so sánh đường mái, hàng cột và khoảng hiên trước khi nhìn vào những chi tiết bên trong. Công trình vừa là nơi tìm hiểu kiến trúc vừa là không gian sinh hoạt Phật giáo đang được sử dụng. Giữ yên lặng, ăn mặc phù hợp và tuân theo hướng dẫn tại chùa là cách tham quan tôn trọng cộng đồng.",
+      "storyEn": "Sac Tu Khai Doan Pagoda in Buon Ma Thuot was begun in 1951. The National Digital Culture repository describes architectural influences from Hue's timber houses and Central Highlands longhouses; the main hall was renovated between 2012 and 2016.\n\nFrom the courtyard, compare the roofline, columns and veranda before looking at details inside. The building is both an architectural resource and an active Buddhist space. Quiet behaviour, appropriate dress and following local guidance make a respectful visit.",
+      "quiz": [
+        {
+          "q": "Chùa Khải Đoan bắt đầu được xây dựng vào năm nào?",
+          "qEn": "When did construction of Khai Doan Pagoda begin?",
+          "opts": [
+            "1918",
+            "2008",
+            "1951",
+            "1851"
+          ],
+          "optsEn": [
+            "1918",
+            "2008",
+            "1951",
+            "1851"
+          ],
+          "correct": "C",
+          "explain": "Hồ sơ di sản ghi năm khởi dựng là 1951.",
+          "explainEn": "The heritage record gives 1951 as the starting year."
+        },
+        {
+          "q": "Từ “column” trong kiến trúc có nghĩa là gì?",
+          "qEn": "What does “column” mean in architecture?",
+          "opts": [
+            "Mái",
+            "Cửa sổ",
+            "Sân",
+            "Cột"
+          ],
+          "optsEn": [
+            "A roof",
+            "A window",
+            "A courtyard",
+            "A pillar"
+          ],
+          "correct": "D",
+          "explain": "Column là cột hay trụ.",
+          "explainEn": "A column is a pillar."
+        }
+      ]
+    },
+    {
+      "slug": "choa-minh-thanh",
+      "source": "NSSC Gia Lai: https://gialai.nssc.gov.vn/chua-minh-thanh-pleiku/",
+      "storyVi": "Chùa Minh Thành ở Pleiku là một không gian Phật giáo với nhiều lớp mái, tượng và chi tiết chạm khắc. Tư liệu giới thiệu chùa được khởi lập năm 1964 và diện mạo về sau gắn với quá trình xây dựng, tôn tạo; vì thế không nên xem mọi chi tiết hiện nay là nguyên trạng từ cùng một thời điểm.\n\nTừ sân vào chánh điện, hãy quan sát cách lối đi, cây xanh và các công trình tạo nên những khoảng không gian khác nhau. Du khách cần tôn trọng thời gian hành lễ và hướng dẫn tại chùa, không tự ý vào những khu vực dành riêng cho sinh hoạt tôn giáo.",
+      "storyEn": "Minh Thanh Pagoda in Pleiku is a Buddhist space with layered roofs, statues and carved details. Sources trace its establishment to 1964 and describe later construction and renovation, so its present features should not all be assumed to date from the same moment.\n\nFrom the courtyard to the main hall, observe how paths, greenery and buildings create different spaces. Visitors should respect worship and local guidance and avoid entering areas reserved for religious activities.",
+      "quiz": [
+        {
+          "q": "Khi tham quan chùa đang có nghi lễ, điều nào phù hợp?",
+          "qEn": "What is appropriate when visiting a pagoda during worship?",
+          "opts": [
+            "Giữ yên lặng và theo hướng dẫn",
+            "Gây ồn trong chánh điện",
+            "Tự ý vào khu vực hạn chế",
+            "Di chuyển đồ thờ"
+          ],
+          "optsEn": [
+            "Keep quiet and follow guidance",
+            "Make noise in the hall",
+            "Enter restricted areas",
+            "Move worship objects"
+          ],
+          "correct": "A",
+          "explain": "Chùa là không gian thực hành tôn giáo đang được sử dụng.",
+          "explainEn": "The pagoda is an active place of religious practice."
+        },
+        {
+          "q": "“Courtyard” nghĩa là gì?",
+          "qEn": "What does “courtyard” mean?",
+          "opts": [
+            "Cửa sổ",
+            "Sân",
+            "Tháp chuông",
+            "Cột"
+          ],
+          "optsEn": [
+            "A window",
+            "An open yard",
+            "A bell tower",
+            "A column"
+          ],
+          "correct": "B",
+          "explain": "Courtyard là khoảng sân.",
+          "explainEn": "A courtyard is an open yard."
+        }
+      ]
+    },
+    {
+      "slug": "dinh-bao-dai",
+      "source": "Bảo tàng tỉnh Lâm Đồng: https://baotanglamdong.com.vn/research/kien-truc-phap-tai-da-lat-di-san-xu-ngan-thong",
+      "storyVi": "Dinh III ở Đà Lạt là một trong những dinh thự gắn với lịch sử đô thị và kiến trúc thời Pháp tại thành phố cao nguyên. Theo Bảo tàng tỉnh Lâm Đồng, nhóm Dinh I, II và III phản ánh một phần quá trình phát triển đô thị qua những công trình dinh thự đầu thế kỷ XX.\n\nThay vì chỉ nhìn mặt tiền, hãy quan sát cửa sổ, lối đi và mối quan hệ giữa các phòng với khu vườn. Những chi tiết ấy gợi câu hỏi về cách công trình được sử dụng và thích ứng với cảnh quan đồi. Nội thất trưng bày cần được tìm hiểu cùng chú thích, không nên tự suy đoán niên đại của từng đồ vật.",
+      "storyEn": "Palace III in Da Lat is among the residences linked to the highland city's urban history and French-era architecture. Lam Dong Provincial Museum places Palaces I, II and III within a wider story of early twentieth-century residences and urban development.\n\nLook beyond the facade to the windows, paths and relationship between rooms and gardens. These details invite questions about how the building was used and how it relates to its hillside setting. Read display labels rather than guessing the age of individual objects.",
+      "quiz": [
+        {
+          "q": "Dinh III nằm ở thành phố nào?",
+          "qEn": "In which city is Palace III?",
+          "opts": [
+            "Kon Tum",
+            "Buôn Ma Thuột",
+            "Đà Lạt",
+            "Pleiku"
+          ],
+          "optsEn": [
+            "Kon Tum",
+            "Buon Ma Thuot",
+            "Da Lat",
+            "Pleiku"
+          ],
+          "correct": "C",
+          "explain": "Dinh III là một công trình tại Đà Lạt.",
+          "explainEn": "Palace III is in Da Lat."
+        },
+        {
+          "q": "Từ “window” có nghĩa là gì?",
+          "qEn": "What does “window” mean?",
+          "opts": [
+            "Cầu thang",
+            "Mái",
+            "Tường bao",
+            "Cửa sổ"
+          ],
+          "optsEn": [
+            "A staircase",
+            "A roof",
+            "A boundary wall",
+            "A window"
+          ],
+          "correct": "D",
+          "explain": "Window là cửa sổ.",
+          "explainEn": "A window is an opening that lets light into a building."
+        }
+      ]
+    },
+    {
+      "slug": "nguc-kon-tum",
+      "source": "VTV: https://vtv.vn/nha-nguc-kon-tum-di-san-luu-giu-khi-phach-nguoi-cong-san-100261215104519844.htm",
+      "storyVi": "Nhà ngục Kon Tum lưu dấu lịch sử giam giữ và lao dịch dưới thời thực dân Pháp. Sau phong trào đấu tranh năm 1930–1931, nhiều tù chính trị từ miền Trung bị đưa lên đây; họ phải chịu điều kiện giam cầm khắc nghiệt và lao động cưỡng bức.\n\nTháng 12 năm 1931, tù nhân phản đối việc bị đưa đi làm đường, tiếp đó là cuộc tuyệt thực. Tư liệu, khu tưởng niệm và các dấu tích tại di tích giúp người xem tìm hiểu sự kiện qua số phận con người. Tham quan nơi tưởng niệm cần sự nghiêm túc, tôn trọng và đối chiếu thông tin với thuyết minh tại chỗ.",
+      "storyEn": "Kon Tum Prison preserves evidence of imprisonment and forced labour under French colonial rule. After the 1930–1931 protest movement, many political prisoners were brought from central Vietnam and held in harsh conditions.\n\nIn December 1931 prisoners protested against being sent to build roads, followed by a hunger strike. Documents, memorials and surviving traces help visitors understand the events through human experiences. A visit calls for respect and attention to the site's own interpretation.",
+      "quiz": [
+        {
+          "q": "Tù nhân ở nhà ngục Kon Tum phản đối việc gì vào tháng 12/1931?",
+          "qEn": "What did prisoners at Kon Tum protest against in December 1931?",
+          "opts": [
+            "Bị đưa đi lao dịch làm đường",
+            "Việc mở bảo tàng",
+            "Việc xây nhà ga Đà Lạt",
+            "Thời tiết mùa mưa"
+          ],
+          "optsEn": [
+            "Being sent to forced road labour",
+            "The opening of a museum",
+            "Building Da Lat station",
+            "Rainy weather"
+          ],
+          "correct": "A",
+          "explain": "Cuộc đấu tranh phản đối việc bắt tù nhân đi làm đường trong điều kiện khắc nghiệt.",
+          "explainEn": "The protest opposed sending prisoners to forced road labour."
+        },
+        {
+          "q": "Khi tham quan khu tưởng niệm, thái độ nào phù hợp?",
+          "qEn": "What is appropriate when visiting a memorial?",
+          "opts": [
+            "Bỏ qua hướng dẫn",
+            "Giữ sự tôn trọng và đọc thuyết minh",
+            "Đùa nghịch trên khu tưởng niệm",
+            "Tự ý lấy hiện vật"
+          ],
+          "optsEn": [
+            "Ignore guidance",
+            "Be respectful and read the interpretation",
+            "Play on the memorial",
+            "Take objects"
+          ],
+          "correct": "B",
+          "explain": "Sự tôn trọng và tư liệu giúp người xem hiểu ý nghĩa nơi tưởng niệm.",
+          "explainEn": "Respect and interpretation help visitors understand the memorial."
+        }
+      ]
+    },
+    {
+      "slug": "nha-cong-dong-gia-rai",
+      "source": "Cục Du lịch Quốc gia Việt Nam: https://dantoc.vietnamtourism.gov.vn/nha-rong-ve-dep-kien-truc-doc-dao-cua-dong-bao-dan-toc-tai-tay-nguyen/",
+      "storyVi": "Trong một số làng Jarai, nhà rông là không gian chung gắn với việc gặp gỡ và sinh hoạt cộng đồng. Bài giới thiệu của Cục Du lịch Quốc gia Việt Nam mô tả một số nhà rông Jarai có dáng mái cao, mảnh; cách dựng và trang trí có thể khác nhau giữa các cộng đồng và từng ngôi nhà.\n\nHãy quan sát mái, cột, sàn và cầu thang, rồi tìm hiểu ai sử dụng không gian này và vào dịp nào. Đây là mục giới thiệu một loại hình kiến trúc, không xác định một địa điểm hay một công trình cụ thể. Những câu chuyện của người trong làng là nguồn quan trọng để hiểu ngôi nhà đang sống cùng cộng đồng.",
+      "storyEn": "In some Jarai villages, the communal house is a shared setting for meetings and community activities. Vietnam's tourism authority describes some Jarai communal houses as having tall, slender roofs; construction and decoration vary between communities and buildings.\n\nObserve the roof, posts, floor and stairs, then ask who uses the space and on what occasions. This entry introduces a building type rather than identifying one particular structure or location. Village voices are important to understanding a house as part of living community life.",
+      "quiz": []
+    },
+    {
+      "slug": "nha-dai-m-nong",
+      "source": "Báo Đắk Lắk: https://baodaklak.vn/van-hoa-xa-hoi/202611/nguoi-mnong-giu-nep-nha-xua-f2b760d/",
+      "storyVi": "Nhà dài là một hình thức nhà ở hiện diện trong đời sống của một số cộng đồng M’nông. Báo Đắk Lắk ghi nhận tại buôn Drung, vùng hồ Lắk, có những ngôi nhà với khung gỗ, vách nứa và mái từng lợp tranh; một số gia đình đã thay vật liệu khi sửa chữa.\n\nKhông gian nhà gắn với ký ức gia đình, bếp và những đồ vật được giữ qua nhiều thế hệ. Nhà ở người M’nông không hoàn toàn giống nhau giữa các vùng: bài viết về buôn Drung cho biết có sự chuyển đổi từ nhà trệt dài sang nhà sàn tại khu vực này. Đây là giới thiệu loại hình, không khẳng định ảnh minh họa là nhà của gia đình được nhắc đến.",
+      "storyEn": "Longhouses are one form of dwelling found in some M'nong communities. Reporting from Drung village near Lak Lake describes houses with timber frames, bamboo walls and roofs formerly thatched with grass; some families have replaced materials during repairs.\n\nA house holds family memories, a hearth and objects kept across generations. M'nong homes are not identical across regions: the Drung account describes a local transition from long ground-level houses to raised floors. This entry introduces a housing type and does not identify the illustration as the home discussed in the report.",
+      "quiz": []
+    },
+    {
+      "slug": "nha-day-buon-ma-thuot",
+      "source": "NSSC Đắk Lắk: https://daklak.nssc.gov.vn/di-tich-nha-day-buon-ma-thuot/",
+      "storyVi": "Nhà đày Buôn Ma Thuột được thiết lập trong giai đoạn 1930–1931 dưới thời Pháp để giam giữ, đày biệt xứ nhiều người yêu nước và tù chính trị. Những dãy nhà giam và tường bao còn gợi nhớ một lịch sử của sự giam cầm, nhưng cũng cần được đọc cùng tư liệu về những con người từng sống tại đây.\n\nDi tích được xếp hạng quốc gia năm 1980 và quốc gia đặc biệt năm 2018. Khi tham quan, hãy dành thời gian đọc hồ sơ, nghe thuyết minh và tôn trọng không gian tưởng niệm. Một bức tường không tự kể hết câu chuyện; tên tuổi, ký ức và chứng cứ giúp người xem hiểu ý nghĩa của nó.",
+      "storyEn": "Buon Ma Thuot Prison House was established during 1930–1931 under French rule to detain and exile political prisoners and other patriots. Its cell blocks and walls recall a history of confinement, but they must also be read alongside evidence about the people held there.\n\nThe site was listed as a national monument in 1980 and a special national monument in 2018. Read the records, listen to interpretation and respect the memorial setting. Walls alone cannot tell the whole story; names, memories and evidence give them context.",
+      "quiz": [
+        {
+          "q": "Nhà đày Buôn Ma Thuột được thiết lập trong giai đoạn nào?",
+          "qEn": "During which period was Buon Ma Thuot Prison House established?",
+          "opts": [
+            "2000–2001",
+            "2018–2019",
+            "1930–1931",
+            "1830–1831"
+          ],
+          "optsEn": [
+            "2000–2001",
+            "2018–2019",
+            "1930–1931",
+            "1830–1831"
+          ],
+          "correct": "C",
+          "explain": "Nhà đày được thiết lập vào giai đoạn 1930–1931.",
+          "explainEn": "The prison was established during 1930–1931."
+        },
+        {
+          "q": "Từ “prisoner” nghĩa là gì?",
+          "qEn": "What does “prisoner” mean?",
+          "opts": [
+            "Người lái tàu",
+            "Người dệt vải",
+            "Người bán vé",
+            "Người bị giam giữ"
+          ],
+          "optsEn": [
+            "A train driver",
+            "A weaver",
+            "A ticket seller",
+            "A person held in prison"
+          ],
+          "correct": "D",
+          "explain": "Prisoner chỉ người bị giam giữ.",
+          "explainEn": "A prisoner is a person held in prison."
+        }
+      ]
+    },
+    {
+      "slug": "nha-lao-pleiku",
+      "source": "Cổng thông tin điện tử tỉnh Gia Lai: https://gialai.gov.vn/du-khach/di-tich-lich-su-van-hoa/nha-lao-pleiku.html",
+      "storyVi": "Theo tư liệu của tỉnh Gia Lai, nhà lao Pleiku được xây dựng năm 1925 và về sau được dùng để giam giữ cả những người hoạt động chính trị. Lịch sử nơi đây trải qua nhiều giai đoạn; một cuộc nổi dậy của tù chính trị diễn ra ngày 15/3/1975.\n\nNăm 1994, nhà lao được công nhận là di tích lịch sử. Đọc bảng thuyết minh và các tư liệu về người từng bị giam giúp người tham quan hiểu không gian này như một chứng tích lịch sử, thay vì chỉ quan sát các phòng giam như công trình kiến trúc. Hãy hỏi đơn vị quản lý về những khu vực đang mở cửa.",
+      "storyEn": "According to Gia Lai's provincial information portal, Pleiku Prison was built in 1925 and later also used to detain political activists. Its history spans several periods; political prisoners staged an uprising on 15 March 1975.\n\nThe prison was recognised as a historical monument in 1994. Reading interpretation and records about the people held there helps visitors understand the site as historical evidence, not merely a group of rooms. Ask the site managers which areas are open.",
+      "quiz": [
+        {
+          "q": "Nhà lao Pleiku được xây dựng vào năm nào?",
+          "qEn": "When was Pleiku Prison built?",
+          "opts": [
+            "1925",
+            "1825",
+            "1975",
+            "2025"
+          ],
+          "optsEn": [
+            "1925",
+            "1825",
+            "1975",
+            "2025"
+          ],
+          "correct": "A",
+          "explain": "Cổng thông tin tỉnh Gia Lai ghi nhà lao được xây năm 1925.",
+          "explainEn": "Gia Lai's portal records that the prison was built in 1925."
+        },
+        {
+          "q": "Từ “historical site” nghĩa là gì?",
+          "qEn": "What does “historical site” mean?",
+          "opts": [
+            "Bãi biển",
+            "Di tích lịch sử",
+            "Khu trượt tuyết",
+            "Trạm xe buýt"
+          ],
+          "optsEn": [
+            "A beach",
+            "A place of historical significance",
+            "A ski resort",
+            "A bus stop"
+          ],
+          "correct": "B",
+          "explain": "Historical site là địa điểm hoặc di tích có ý nghĩa lịch sử.",
+          "explainEn": "A historical site is a place associated with history."
+        }
+      ]
+    },
+    {
+      "slug": "nha-rong-ba-na",
+      "source": "Cục Du lịch Quốc gia Việt Nam: https://dantoc.vietnamtourism.gov.vn/nha-rong-ve-dep-kien-truc-doc-dao-cua-dong-bao-dan-toc-tai-tay-nguyen/",
+      "storyVi": "Nhà rông Ba Na là một loại hình nhà sinh hoạt cộng đồng ở Bắc Tây Nguyên. Theo Cục Du lịch Quốc gia Việt Nam, nhà rông có không gian sàn dành cho sinh hoạt chung và có thể gắn với những cuộc họp, nghi thức và việc gìn giữ truyền thống của làng.\n\nMái, cầu thang và hoa văn là những chi tiết dễ quan sát, nhưng hình thức và tập quán sử dụng không hoàn toàn giống nhau ở mọi làng. Mục này giới thiệu loại hình nhà rông Ba Na; để hiểu một ngôi nhà cụ thể, cần nghe lời giải thích của cộng đồng gắn bó với ngôi nhà ấy.",
+      "storyEn": "The Ba Na communal house is a type of shared village building in the northern Central Highlands. Vietnam's tourism authority describes the communal floor as a setting for gatherings, ceremonies and the preservation of village traditions.\n\nThe roof, staircase and patterns invite close observation, but their forms and uses are not identical in every village. This entry introduces a building type; understanding a particular house requires listening to the community connected with it.",
+      "quiz": []
+    },
+    {
+      "slug": "nha-rong-co-dang-mai-loi-rua",
+      "source": "Cục Du lịch Quốc gia Việt Nam: https://dantoc.vietnamtourism.gov.vn/nha-rong-ve-dep-kien-truc-doc-dao-cua-dong-bao-dan-toc-tai-tay-nguyen/",
+      "storyVi": "Dáng mái cao, có nơi được ví như lưỡi rìu, khiến nhiều nhà rông nổi bật trong cảnh quan làng. Dưới mái là kết cấu cột, sàn và không gian gặp gỡ; khi tìm hiểu, hãy nhìn cả cách công trình được cộng đồng sử dụng, không chỉ chiều cao của mái.\n\nNhà rông của các cộng đồng Ba Na, Jarai, Xơ Đăng và những cộng đồng khác có sự khác biệt về tạo dáng và trang trí. Mục này mô tả một dáng nhà chung, không xác nhận niên đại hay vị trí chính xác của ngôi nhà trong ảnh. Cần hỏi cộng đồng hoặc đọc chú thích tư liệu trước khi gán danh tính cụ thể.",
+      "storyEn": "A tall roof, sometimes compared to an axe blade, makes many communal houses prominent in village landscapes. Beneath it are posts, a floor and a shared meeting space. Understanding the building means considering its use as well as its roof height.\n\nCommunal houses differ among Ba Na, Jarai, Xo Dang and other communities in form and decoration. This entry describes a general roof form; it does not establish the age or precise location of the building pictured. Consult the community or image documentation before assigning a specific identity.",
+      "quiz": []
+    },
+    {
+      "slug": "nha-rong-go-giua-buon",
+      "source": "Cục Du lịch Quốc gia Việt Nam: https://dantoc.vietnamtourism.gov.vn/nha-rong-ve-dep-kien-truc-doc-dao-cua-dong-bao-dan-toc-tai-tay-nguyen/",
+      "storyVi": "Ở nhiều làng Bắc Tây Nguyên, nhà rông là nơi cộng đồng gặp nhau và tổ chức những sinh hoạt chung. Gỗ, tre, nứa, lá hoặc cỏ tranh có thể tham gia vào kết cấu và mái, tùy điều kiện vật liệu cùng cách dựng của từng địa phương.\n\nThử đi từ chi tiết nhỏ đến câu hỏi lớn: cầu thang dẫn tới đâu, sàn được nâng bằng gì, và ai có trách nhiệm chăm sóc ngôi nhà? Mục này giới thiệu nhà rông nói chung, không xác định một buôn hay niên đại cụ thể. Xin phép trước khi vào không gian đang được cộng đồng sử dụng.",
+      "storyEn": "In many northern Central Highlands villages, the communal house provides a place for people to gather. Timber, bamboo, leaves or thatch may form parts of its structure and roof, depending on local materials and building practices.\n\nMove from small observations to larger questions: where do the stairs lead, what supports the floor, and who cares for the house? This entry discusses communal houses generally and does not identify a particular village or date. Ask permission before entering a space currently used by a community.",
+      "quiz": []
+    },
+    {
+      "slug": "nha-rong-kon-klor",
+      "source": "Cục Du lịch Quốc gia Việt Nam: https://vietnamtourism.gov.vn/post/60564",
+      "storyVi": "Nhà rông Kon Klor là không gian sinh hoạt chung của cộng đồng làng Kon Klor ở Kon Tum. Mái cao, sàn nâng và hệ cột tạo nên hình dáng dễ nhận biết; bài giới thiệu du lịch của Cục Du lịch Quốc gia Việt Nam nhắc đến gỗ, tranh, tre, nứa và lá trong kết cấu truyền thống.\n\nNhà rông còn gắn với các sự kiện cộng đồng và lễ hội. Quan sát hoa văn chỉ là điểm khởi đầu: hãy tìm hiểu ý nghĩa từ người Ba Na tại địa phương và tôn trọng việc sử dụng thực tế của ngôi nhà. Cầu treo Kon Klor gần đó gợi thêm cách làng kết nối với cảnh quan sông Đăk Bla.",
+      "storyEn": "Kon Klor communal house is a shared community space in Kon Klor village, Kon Tum. Its high roof, raised floor and posts give it a distinctive form. Vietnam's tourism authority describes timber, thatch, bamboo and leaves among traditional construction materials.\n\nThe house is also associated with community events and festivals. Observing patterns is only a starting point: learn their meanings from local Ba Na people and respect the building's actual use. The nearby Kon Klor suspension bridge suggests another connection between the village and the Dak Bla river landscape.",
+      "quiz": [
+        {
+          "q": "Nhà rông Kon Klor được dùng cho mục đích nào?",
+          "qEn": "What is Kon Klor communal house used for?",
+          "opts": [
+            "Làm hải đăng",
+            "Làm nhà máy thủy điện",
+            "Sinh hoạt cộng đồng",
+            "Làm nhà ga xe lửa"
+          ],
+          "optsEn": [
+            "A lighthouse",
+            "A hydropower plant",
+            "Community gatherings",
+            "A railway station"
+          ],
+          "correct": "C",
+          "explain": "Nhà rông là không gian sinh hoạt chung của cộng đồng làng.",
+          "explainEn": "The communal house is a shared village gathering space."
+        },
+        {
+          "q": "“Staircase” nghĩa là gì?",
+          "qEn": "What does “staircase” mean?",
+          "opts": [
+            "Mái nhà",
+            "Dòng sông",
+            "Cửa sổ",
+            "Cầu thang"
+          ],
+          "optsEn": [
+            "A roof",
+            "A river",
+            "A window",
+            "A set of stairs"
+          ],
+          "correct": "D",
+          "explain": "Staircase là cầu thang.",
+          "explainEn": "A staircase is a set of stairs."
+        }
+      ]
+    },
+    {
+      "slug": "nha-tho-da-da-lat",
+      "source": "Bảo tàng tỉnh Lâm Đồng: https://baotanglamdong.com.vn/research/kien-truc-phap-tai-da-lat-di-san-xu-ngan-thong",
+      "storyVi": "Nhà thờ Chính tòa Đà Lạt thường được gọi là nhà thờ Con Gà. Bảo tàng tỉnh Lâm Đồng giới thiệu công trình như một phần của di sản kiến trúc Pháp tại thành phố, với tháp chuông và mái ngói nổi bật trong cảnh quan đô thị.\n\nHãy thử nhận diện mặt đứng, tháp và những ô cửa; sau đó so sánh cách các chi tiết tổ chức không gian với một nhà thờ khác trong Language Hub. Đây vẫn là nơi sinh hoạt tôn giáo, vì vậy cần giữ yên lặng và tuân thủ hướng dẫn, đặc biệt khi cộng đoàn đang hành lễ.",
+      "storyEn": "Da Lat Cathedral is commonly called the Chicken Church. Lam Dong Provincial Museum presents it as part of the city's French-era architectural heritage, with a bell tower and tiled roof prominent in the urban landscape.\n\nLook for the facade, tower and windows, then compare how they organise space with another church in the Language Hub. It remains a place of worship, so visitors should be quiet and follow local guidance, particularly during services.",
+      "quiz": []
+    },
+    {
+      "slug": "nha-tho-gia-nghia",
+      "source": "Cổng du lịch Đắk Nông: https://dulich.daknong.gov.vn/vi/place/details/giao-xu-gia-nghia-62",
+      "storyVi": "Theo tư liệu của Cổng du lịch Đắk Nông, giáo xứ Gia Nghĩa được thành lập năm 1959. Giáo xứ từng thuộc giáo phận Đà Lạt trước khi gắn với giáo phận Ban Mê Thuột; thông tin này nói về lịch sử cộng đoàn, không đồng nghĩa toàn bộ công trình hiện nay được dựng năm 1959.\n\nTư liệu du lịch mô tả nhà thờ mới với dáng mái gợi nhà rông Tây Nguyên. Khi quan sát mặt đứng và sân, hãy lưu ý đây là nơi cộng đoàn thực hành đức tin. Giữ khoảng cách phù hợp, tôn trọng giờ lễ và xin phép trước khi chụp ảnh sinh hoạt của người khác.",
+      "storyEn": "The Dak Nong tourism portal records the establishment of Gia Nghia parish in 1959. The parish was first associated with the Da Lat diocese and later with Ban Me Thuot; this history of the community does not mean that the whole present building dates from 1959.\n\nThe portal describes the newer church's roof as evoking a Central Highlands communal house. When observing its facade and courtyard, remember that this is a living place of worship. Respect services and ask before photographing other people's activities.",
+      "quiz": [
+        {
+          "q": "Giáo xứ Gia Nghĩa được thành lập vào năm nào?",
+          "qEn": "When was Gia Nghia parish established?",
+          "opts": [
+            "1959",
+            "1859",
+            "1913",
+            "2008"
+          ],
+          "optsEn": [
+            "1959",
+            "1859",
+            "1913",
+            "2008"
+          ],
+          "correct": "A",
+          "explain": "Tư liệu du lịch ghi nhận giáo xứ được thành lập năm 1959.",
+          "explainEn": "The tourism portal records that the parish was established in 1959."
+        },
+        {
+          "q": "Năm thành lập giáo xứ có nhất thiết là năm xây toàn bộ nhà thờ hiện nay không?",
+          "qEn": "Does the parish's founding year necessarily date the whole present church building?",
+          "opts": [
+            "Chỉ vào ngày lễ",
+            "Không",
+            "Có, luôn luôn",
+            "Chỉ khi trời mưa"
+          ],
+          "optsEn": [
+            "Only on holidays",
+            "No",
+            "Yes, always",
+            "Only when it rains"
+          ],
+          "correct": "B",
+          "explain": "Lịch sử cộng đoàn và niên đại các công trình có thể khác nhau.",
+          "explainEn": "A community's history and the dates of its buildings can differ."
+        }
+      ]
+    },
+    {
+      "slug": "quang-truong-dai-doan-ket",
+      "source": "Cục Du lịch Quốc gia Việt Nam: https://vietnamtourism.gov.vn/post/61462",
+      "storyVi": "Quảng trường Đại Đoàn Kết là một không gian công cộng ở trung tâm Pleiku. Tượng đài Bác Hồ với các dân tộc Tây Nguyên, phù điêu và khoảng sân rộng tạo thành những điểm nhìn khác nhau trong quần thể.\n\nHãy quan sát cách hình ảnh lao động, sinh hoạt và lịch sử được lựa chọn để thể hiện trên phù điêu. Một công trình tưởng niệm vừa phản ánh sự kiện được ghi nhớ vừa phản ánh cách người đương thời kể về sự kiện đó. Giữ gìn vệ sinh và tôn trọng hoạt động cộng đồng giúp không gian chung luôn dễ tiếp cận.",
+      "storyEn": "Dai Doan Ket Square is a public space in central Pleiku. The monument to Ho Chi Minh with the peoples of the Central Highlands, relief panels and broad paved area create different viewpoints within the complex.\n\nLook at how images of work, everyday life and history have been selected for the relief. A memorial reflects both the events remembered and how later generations choose to tell their story. Keeping the space clean and respecting community activities helps keep it welcoming.",
+      "quiz": [
+        {
+          "q": "Những hình ảnh nào được thể hiện trên phù điêu của quảng trường?",
+          "qEn": "What kinds of images appear on the square's relief?",
+          "opts": [
+            "Chỉ có bản đồ đường phố",
+            "Chỉ có các hành tinh",
+            "Lao động, sinh hoạt và lịch sử",
+            "Chỉ có biển báo giao thông"
+          ],
+          "optsEn": [
+            "Only street maps",
+            "Only planets",
+            "Work, everyday life and history",
+            "Only traffic signs"
+          ],
+          "correct": "C",
+          "explain": "Phù điêu thể hiện những hình ảnh được lựa chọn về lao động, sinh hoạt và lịch sử.",
+          "explainEn": "The relief includes selected images of work, everyday life and history."
+        },
+        {
+          "q": "“Relief” trong mỹ thuật của quảng trường chỉ gì?",
+          "qEn": "What does “relief” mean in the square's art?",
+          "opts": [
+            "Cầu thang",
+            "Dòng suối",
+            "Mái tranh",
+            "Phù điêu"
+          ],
+          "optsEn": [
+            "A staircase",
+            "A stream",
+            "A thatched roof",
+            "A sculpture projecting from a surface"
+          ],
+          "correct": "D",
+          "explain": "Relief là phù điêu, hình được tạo nổi trên một bề mặt.",
+          "explainEn": "A relief is sculpture that projects from a surface."
+        }
+      ]
+    },
+    {
+      "slug": "thac-dray-nur",
+      "source": "Cục Du lịch Quốc gia Việt Nam: https://vietnamtourism.gov.vn/en/post/21404",
+      "storyVi": "Dray Nur là một thác nước trên hệ thống sông Sêrêpốk. Dòng nước, vách đá và hơi nước tạo nên cảnh quan luôn thay đổi theo lưu lượng và thời tiết; thay vì chỉ nhìn một bức ảnh, hãy thử nhận ra các lớp địa hình và hướng dòng chảy.\n\nSông và thác cũng liên hệ với đời sống của các cộng đồng trong lưu vực. Khi tìm hiểu những câu chuyện địa phương, cần ghi rõ ai kể và phân biệt truyền thuyết với giải thích địa chất. Kiểm tra điều kiện tham quan, tránh mép đá trơn và tuân thủ cảnh báo của người quản lý.",
+      "storyEn": "Dray Nur is a waterfall on the Serepok river system. Water, rock and spray create a landscape that changes with flow and weather; look beyond a single photograph to the layers of terrain and direction of the current.\n\nThe river and falls are also connected with communities in the watershed. When learning local stories, identify who tells them and distinguish legend from geological explanation. Check access conditions, avoid slippery edges and follow site warnings.",
+      "quiz": [
+        {
+          "q": "Thác Dray Nur gắn với hệ thống sông nào?",
+          "qEn": "Which river system is Dray Nur associated with?",
+          "opts": [
+            "Sêrêpốk",
+            "Hồng",
+            "Hương",
+            "Thu Bồn"
+          ],
+          "optsEn": [
+            "Serepok",
+            "Red River",
+            "Perfume River",
+            "Thu Bon"
+          ],
+          "correct": "A",
+          "explain": "Dray Nur thuộc hệ thống sông Sêrêpốk.",
+          "explainEn": "Dray Nur is on the Serepok river system."
+        },
+        {
+          "q": "Khi đến gần thác, lựa chọn nào an toàn hơn?",
+          "qEn": "Which is the safer choice near a waterfall?",
+          "opts": [
+            "Bỏ qua thời tiết",
+            "Theo lối được phép và chú ý cảnh báo",
+            "Leo qua hàng rào",
+            "Bước ra mép đá trơn"
+          ],
+          "optsEn": [
+            "Ignore the weather",
+            "Use permitted paths and heed warnings",
+            "Climb over barriers",
+            "Step onto slippery edges"
+          ],
+          "correct": "B",
+          "explain": "Đường đi được phép và cảnh báo giúp hạn chế rủi ro.",
+          "explainEn": "Permitted paths and warnings help reduce risk."
+        }
+      ]
+    },
+    {
+      "slug": "thac-dray-yong",
+      "source": "TravelViet, hồ sơ di tích: https://travelviet.net/vn/relics/dak-lak/thac-drai-yong",
+      "storyVi": "Thác Drai Yông được xếp hạng danh lam thắng cảnh cấp quốc gia năm 2017. Hồ sơ di tích ghi nhận thác nằm trên suối Ea Tul và khu vực bảo vệ trải trên địa bàn Ea M’nang và Cuôr Knia theo đơn vị hành chính được nêu trong hồ sơ thời điểm đó.\n\nKhi quan sát dòng nước và địa hình, hãy xem thác như một phần của môi trường rộng hơn, gồm cả đất, cây và nguồn nước quanh nó. Điều kiện tiếp cận có thể thay đổi; cần kiểm tra với đơn vị quản lý trước chuyến đi, đi đúng tuyến và không tự ý xuống khu vực nguy hiểm.",
+      "storyEn": "Drai Yong Waterfall was recognised as a national scenic site in 2017. Its heritage record places the waterfall on Ea Tul stream and locates the protected area across Ea M'nang and Cuor Knia using the administrative divisions recorded at that time.\n\nObserve the water and terrain as parts of a wider environment, including surrounding land, vegetation and water sources. Access conditions may change; check with site managers, use permitted routes and avoid hazardous areas.",
+      "quiz": [
+        {
+          "q": "Theo hồ sơ di tích, thác Drai Yông nằm trên dòng suối nào?",
+          "qEn": "According to the heritage record, which stream is Drai Yong Waterfall on?",
+          "opts": [
+            "Suối Vàng",
+            "Suối Yến",
+            "Suối Ea Tul",
+            "Suối Mơ"
+          ],
+          "optsEn": [
+            "Suoi Vang",
+            "Suoi Yen",
+            "Ea Tul",
+            "Suoi Mo"
+          ],
+          "correct": "C",
+          "explain": "Hồ sơ di tích ghi thác nằm trên dòng suối Ea Tul.",
+          "explainEn": "The heritage record places the waterfall on Ea Tul stream."
+        },
+        {
+          "q": "“Waterfall” nghĩa là gì?",
+          "qEn": "What does “waterfall” mean?",
+          "opts": [
+            "Nhà rông",
+            "Hồ nước",
+            "Bảo tàng",
+            "Thác nước"
+          ],
+          "optsEn": [
+            "A communal house",
+            "A lake",
+            "A museum",
+            "Water dropping over a steep edge"
+          ],
+          "correct": "D",
+          "explain": "Waterfall là thác nước.",
+          "explainEn": "A waterfall is a place where water drops over a steep edge."
+        }
+      ]
+    },
+    {
+      "slug": "thac-lieng-nung",
+      "source": "Thông tấn xã Việt Nam: https://vietnam.vnanet.vn/vietnamese/tin-van/phat-huy-hieu-qua-gia-tri-cua-cong-vien-dia-chat-toan-cau-unesco-dak-nong-449878.html",
+      "storyVi": "Liêng Nung là một điểm cảnh quan và di sản địa chất thuộc Công viên địa chất toàn cầu UNESCO Đắk Nông. Công viên được UNESCO công nhận năm 2020; sự công nhận dành cho cả khu vực công viên, không có nghĩa mỗi điểm riêng lẻ là một di sản thế giới độc lập.\n\nQuan sát vách đá, dòng nước và thảm thực vật từ nơi được phép giúp thấy cảnh quan địa chất gắn với môi trường sống. Theo dõi hướng dẫn địa phương, kiểm tra đường vào và thời tiết, không trèo qua rào chắn hoặc để rác lại gần thác.",
+      "storyEn": "Lieng Nung is a landscape and geological heritage site within Dak Nong UNESCO Global Geopark. UNESCO recognised the geopark in 2020; that designation applies to the wider geopark and does not make every individual stop a separate World Heritage site.\n\nObserve the cliff, water and vegetation from permitted viewpoints to see how geology relates to living environments. Follow local guidance, check access and weather, and do not cross barriers or leave litter near the falls.",
+      "quiz": [
+        {
+          "q": "Thác Liêng Nung thuộc không gian nào?",
+          "qEn": "Which wider area includes Lieng Nung Waterfall?",
+          "opts": [
+            "Công viên địa chất toàn cầu UNESCO Đắk Nông",
+            "Phố cổ Hội An",
+            "Vịnh Hạ Long",
+            "Cao nguyên đá Đồng Văn"
+          ],
+          "optsEn": [
+            "Dak Nong UNESCO Global Geopark",
+            "Hoi An Ancient Town",
+            "Ha Long Bay",
+            "Dong Van Karst Plateau"
+          ],
+          "correct": "A",
+          "explain": "Liêng Nung là một điểm thuộc Công viên địa chất toàn cầu UNESCO Đắk Nông.",
+          "explainEn": "Lieng Nung is a site within Dak Nong UNESCO Global Geopark."
+        },
+        {
+          "q": "Công viên địa chất được UNESCO công nhận có nghĩa mọi điểm bên trong đều là di sản thế giới riêng biệt không?",
+          "qEn": "Does recognition of a geopark make every site inside it a separate World Heritage site?",
+          "opts": [
+            "Chỉ với thác nước",
+            "Không",
+            "Có",
+            "Chỉ vào mùa mưa"
+          ],
+          "optsEn": [
+            "Only for waterfalls",
+            "No",
+            "Yes",
+            "Only in the rainy season"
+          ],
+          "correct": "B",
+          "explain": "Danh hiệu áp dụng cho công viên địa chất; không tự tạo danh hiệu di sản thế giới riêng cho từng điểm.",
+          "explainEn": "The geopark designation does not create separate World Heritage listings for each site."
+        }
+      ]
+    },
+    {
+      "slug": "thac-pongour",
+      "source": "NSSC Lâm Đồng: https://lamdong.nssc.gov.vn/thac-pongour-duc-trong-lam-dong/",
+      "storyVi": "Pongour là danh thắng nổi bật bởi dòng nước trải qua nhiều bậc đá, vì thế thường được gọi là thác bảy tầng. Tư liệu giới thiệu thác nằm trên lưu vực sông Đa Nhim và được xếp hạng danh thắng quốc gia năm 2000.\n\nCùng với quan sát địa hình, người học có thể tìm hiểu những câu chuyện dân gian K’Ho được kể về khu vực, đồng thời ghi rõ đó là truyền thuyết chứ không phải mô tả khoa học. Dòng chảy thay đổi theo mùa; hãy kiểm tra điều kiện tiếp cận và chỉ quan sát ở nơi an toàn.",
+      "storyEn": "Pongour is known for water spreading over several rock steps, giving rise to the name Seven-Tier Waterfall. Sources place it in the Da Nhim river basin and record its national scenic-site listing in 2000.\n\nAlongside observing the terrain, learners can explore K'Ho stories told about the area, identifying them as oral traditions rather than scientific descriptions. Flow changes with the seasons; check access conditions and observe only from safe areas.",
+      "quiz": []
+    },
+    {
+      "slug": "thien-vien-truc-lam",
+      "source": "Vietnam Tourism: https://www.vietnamtourism.com/en/truc-lam-zen-monastery-in-da-lat-history-what-to-see-and-how",
+      "storyVi": "Thiền viện Trúc Lâm Đà Lạt nằm trên đồi Phụng Hoàng, nhìn xuống hồ Tuyền Lâm. Không gian thiền viện kết nối các công trình Phật giáo với sân vườn và cảnh quan đồi thông; lối đi và những khoảng sân tạo ra các góc nhìn khác nhau về hồ.\n\nĐây là nơi tu học đang hoạt động, không chỉ là điểm ngắm cảnh. Hãy giữ yên lặng, ăn mặc phù hợp và chỉ đi vào khu vực được mở cho khách. Trước khi chụp ảnh hay vào chánh điện, nên xem hướng dẫn tại chỗ vì quy định có thể thay đổi.",
+      "storyEn": "Truc Lam Zen Monastery in Da Lat stands on Phoenix Hill above Tuyen Lam Lake. Its Buddhist buildings, gardens and pine-covered landscape are connected by paths and courtyards that offer different views of the lake.\n\nThis is an active place of religious practice, not only a viewpoint. Keep quiet, dress respectfully and enter only areas open to visitors. Check local guidance before photographing or entering the main hall, as rules may change.",
+      "quiz": [
+        {
+          "q": "Thiền viện Trúc Lâm Đà Lạt nhìn xuống hồ nào?",
+          "qEn": "Which lake lies below Truc Lam Zen Monastery in Da Lat?",
+          "opts": [
+            "Hồ Lắk",
+            "Hồ Tà Đùng",
+            "Hồ Tuyền Lâm",
+            "Hồ Tơ Nưng"
+          ],
+          "optsEn": [
+            "Lak Lake",
+            "Ta Dung Lake",
+            "Tuyen Lam Lake",
+            "T'Nung Lake"
+          ],
+          "correct": "C",
+          "explain": "Thiền viện nằm trên đồi Phụng Hoàng phía trên hồ Tuyền Lâm.",
+          "explainEn": "The monastery stands on Phoenix Hill above Tuyen Lam Lake."
+        },
+        {
+          "q": "Từ “garden” nghĩa là gì?",
+          "qEn": "What does “garden” mean?",
+          "opts": [
+            "Nhà giam",
+            "Thác nước",
+            "Nhà ga",
+            "Khu vườn"
+          ],
+          "optsEn": [
+            "A prison",
+            "A waterfall",
+            "A station",
+            "An area where plants are grown"
+          ],
+          "correct": "D",
+          "explain": "Garden là khu vườn.",
+          "explainEn": "A garden is an area where plants are grown."
+        }
+      ]
+    },
+    {
+      "slug": "toa-giam-muc-kon-tum",
+      "source": "Tư liệu du lịch Măng Đen: https://tourdulichmangden.vn/toa-giam-muc-kon-tum-noi-giao-thoa-giua-lich-su-va-van-hoa-tay-nguyen",
+      "storyVi": "Tòa Giám mục Kon Tum gắn với lịch sử của giáo phận và công trình Chủng viện Thừa sai. Tư liệu du lịch mô tả quá trình xây dựng từ năm 1935; hệ kết cấu gỗ và hành lang là những chi tiết có thể quan sát khi tìm hiểu kiến trúc.\n\nKhông gian này có chức năng tôn giáo và quản lý, vì vậy phạm vi tham quan có thể thay đổi. Hãy hỏi người phụ trách trước khi vào, tôn trọng khu vực riêng và xin phép khi chụp ảnh. Tìm hiểu lịch sử công trình cũng là dịp suy nghĩ về những cuộc tiếp xúc văn hóa phức tạp tại vùng Kon Tum.",
+      "storyEn": "The Bishop's Palace in Kon Tum is connected with the diocese's history and the former missionary seminary. A tourism account dates construction from 1935; its timber structure and galleries are features to observe when studying the architecture.\n\nThe complex has religious and administrative functions, so visitor access may change. Ask staff before entering, respect private areas and request permission to photograph. Its history also invites reflection on complex cultural encounters in the Kon Tum region.",
+      "quiz": [
+        {
+          "q": "Những chi tiết nào có thể quan sát khi tìm hiểu kiến trúc Tòa Giám mục?",
+          "qEn": "Which features can visitors observe when studying the Bishop's Palace architecture?",
+          "opts": [
+            "Kết cấu gỗ và hành lang",
+            "Đường băng sân bay",
+            "Cầu cảng biển",
+            "Đường hầm tàu điện"
+          ],
+          "optsEn": [
+            "Timber structure and galleries",
+            "An airport runway",
+            "A seaport pier",
+            "A metro tunnel"
+          ],
+          "correct": "A",
+          "explain": "Kết cấu gỗ và hành lang là những chi tiết được nhắc đến trong bài.",
+          "explainEn": "The text highlights the timber structure and galleries."
+        },
+        {
+          "q": "“Gallery” trong ngữ cảnh hành lang công trình có thể chỉ gì?",
+          "qEn": "What can “gallery” mean in the context of a building?",
+          "opts": [
+            "Cánh đồng",
+            "Hành lang",
+            "Dòng suối",
+            "Thác nước"
+          ],
+          "optsEn": [
+            "A field",
+            "A covered passage",
+            "A stream",
+            "A waterfall"
+          ],
+          "correct": "B",
+          "explain": "Gallery có thể chỉ một hành lang hoặc lối đi có mái.",
+          "explainEn": "A gallery can be a covered passage or corridor."
+        }
+      ]
+    }
+  ]
+}

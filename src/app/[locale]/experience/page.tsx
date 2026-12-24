@@ -5,6 +5,7 @@ import PageBanner from "@/components/PageBanner";
 import HeritageMapPicker from "@/components/HeritageMapPicker";
 import AudioPlayer from "@/components/AudioPlayer";
 import HeritageGame from "@/components/HeritageGame";
+import ModelViewer from "@/components/ModelViewer";
 import { listPublishedPlaces } from "@/lib/places";
 import { listInstruments, listPerformances } from "@/lib/music";
 import { listGameQuestions } from "@/lib/lessons";
@@ -38,6 +39,32 @@ export default async function ExperiencePage({
   return (
     <>
       <PageBanner eyebrow={p.eyebrow} title={p.title} desc={p.desc} />
+
+      <section id="3d" className="mx-auto max-w-6xl px-4 py-10">
+        <h2 className="text-lg font-bold text-forest-900">{p.modelTitle}</h2>
+        <p className="mt-1 max-w-3xl text-sm text-stone-600">{p.modelDesc}</p>
+        <article className="mt-6 max-w-3xl rounded-2xl border border-sage-200 bg-white p-4 shadow-sm">
+          <h3 className="text-base font-bold text-forest-900">{p.coffeeModelTitle}</h3>
+          <p className="mt-2 text-sm text-stone-600">{p.coffeeModelDesc}</p>
+          <ModelViewer
+            src="/models/coffee-sack.glb"
+            alt={p.coffeeModelTitle}
+            loadLabel={p.loadModel}
+            loadingLabel={p.loadingModel}
+            errorLabel={p.modelError}
+            retryLabel={p.retryModel}
+          />
+          <p className="mt-3 text-xs text-stone-500">
+            {p.creditLabel}{" "}
+            <a className="underline" href="https://3dassets.dev/assets/coffee-roastery-and-cupping-room-coffee-roastery-and-c-013240da" target="_blank" rel="noopener noreferrer">
+              3DAssets.dev
+            </a>{" · "}
+            <a className="underline" href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer">
+              CC0 1.0
+            </a>
+          </p>
+        </article>
+      </section>
 
       {pickerPlaces.length > 0 ? (
         <section className="mx-auto max-w-6xl px-4 py-10">

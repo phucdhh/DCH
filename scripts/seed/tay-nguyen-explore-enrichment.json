@@ -1,0 +1,115 @@
+{
+  "places": [
+    {
+      "slug": "ho-ta-dung",
+      "source": "Cục Bảo tồn thiên nhiên và Đa dạng sinh học: https://en.nbca.gov.vn/vuon-quoc-gia-ta-dung/",
+      "storyVi": "Nhìn từ trên cao, mặt nước Tà Đùng được chia thành nhiều nhánh ôm lấy các đảo và bán đảo. Đây không chỉ là một cảnh quan để ngắm: hồ gắn với công trình thủy điện Đồng Nai 3, nằm trong vùng đầu nguồn sông Đồng Nai và trong cảnh quan Vườn quốc gia Tà Đùng.\n\nVườn quốc gia được chuyển hạng từ khu bảo tồn thiên nhiên vào năm 2018. Bên cạnh hồ, những khu rừng và suối tạo nên môi trường sống đa dạng. Tìm hiểu cảnh quan vì thế cũng là dịp đặt câu hỏi về mối quan hệ giữa nguồn nước, sinh cảnh và hoạt động của con người.\n\nKhi tham quan, hãy đi theo tuyến được phép, mang rác ra khỏi khu vực và tôn trọng hướng dẫn của đơn vị quản lý. Một bức ảnh đẹp chỉ kể một phần câu chuyện; phần còn lại là trách nhiệm gìn giữ nơi sống của các loài và cộng đồng quanh vườn.",
+      "storyEn": "From above, the water at Ta Dung winds around islands and peninsulas. The view is more than a scenic backdrop: the reservoir is associated with the Dong Nai 3 hydropower project, in the upper Dong Nai watershed and the landscape of Ta Dung National Park.\n\nThe protected area became a national park in 2018. Forests and streams, as well as the reservoir, provide a variety of habitats. Exploring the landscape is an opportunity to consider how water, habitats and human activity are connected.\n\nVisitors can help by using permitted routes, taking litter away and following the park's guidance. A photograph captures only part of the story; caring for the habitats and communities around the park is part of it too.",
+      "quiz": [
+        {
+          "q": "Hồ Tà Đùng gắn với công trình nào?",
+          "qEn": "Which project is associated with Ta Dung Lake?",
+          "opts": ["Đường sắt Đà Lạt", "Thủy điện Đồng Nai 3", "Cảng biển", "Kênh đào"],
+          "optsEn": ["Da Lat railway", "Dong Nai 3 hydropower", "A seaport", "A canal"],
+          "correct": "B",
+          "explain": "Hồ gắn với công trình thủy điện Đồng Nai 3 trong vùng đầu nguồn sông Đồng Nai.",
+          "explainEn": "The reservoir is associated with the Dong Nai 3 hydropower project."
+        },
+        {
+          "q": "Cách tham quan nào giúp bảo vệ cảnh quan Tà Đùng?",
+          "qEn": "Which visitor action helps protect Ta Dung?",
+          "opts": ["Để rác lại trên đảo", "Đi vào mọi khu vực không cần hướng dẫn", "Đi theo tuyến được phép và mang rác ra ngoài", "Thu thập cây rừng làm kỷ niệm"],
+          "optsEn": ["Leave litter on an island", "Enter any area without guidance", "Use permitted routes and take litter away", "Collect forest plants as souvenirs"],
+          "correct": "C",
+          "explain": "Đi đúng tuyến và không bỏ rác giúp hạn chế tác động đến sinh cảnh.",
+          "explainEn": "Staying on permitted routes and taking litter away can reduce impacts on habitats."
+        }
+      ]
+    },
+    {
+      "slug": "nha-tho-go-kon-tum",
+      "source": "NSSC Quảng Ngãi: https://quangngai.nssc.gov.vn/nha-tho-go-kon-tum/",
+      "storyVi": "Nhà thờ Chính tòa Kon Tum thường được gọi là nhà thờ gỗ. Công trình được khởi dựng năm 1913 và hoàn thành năm 1918; tên gọi quen thuộc gợi nhắc vật liệu nổi bật trong hệ kết cấu của nhà thờ.\n\nHãy thử quan sát mặt đứng, tháp chuông và những hàng cột. Công trình kết hợp hình thức kiến trúc nhà thờ châu Âu với những nét gợi nhà sàn Ba Na; vách có phần sử dụng đất trộn rơm. Sự kết hợp ấy mời người xem tìm hiểu cả kỹ thuật xây dựng lẫn những cuộc gặp gỡ văn hóa ở vùng đất này.\n\nĐây vẫn là không gian tôn giáo đang được sử dụng. Khi đến thăm, hãy giữ yên lặng, ăn mặc phù hợp và hỏi trước khi chụp ảnh sinh hoạt của người khác.",
+      "storyEn": "Kon Tum Cathedral is commonly known as the Wooden Church. Work began in 1913 and was completed in 1918; its familiar name draws attention to the timber used in its structure.\n\nLook closely at the facade, bell tower and rows of columns. European church forms meet features recalling Ba Na stilt houses, while some walls use earth mixed with straw. The building offers a way to explore both construction techniques and cultural encounters in the region.\n\nThis remains a place of worship. Visitors should keep quiet, dress respectfully and ask before photographing other people's activities.",
+      "quiz": [
+        {
+          "q": "Nhà thờ gỗ Kon Tum được hoàn thành vào năm nào?",
+          "qEn": "In which year was Kon Tum Wooden Church completed?",
+          "opts": ["1918", "1818", "1954", "2008"],
+          "optsEn": ["1918", "1818", "1954", "2008"],
+          "correct": "A",
+          "explain": "Công trình được khởi dựng năm 1913 và hoàn thành năm 1918.",
+          "explainEn": "Construction began in 1913 and was completed in 1918."
+        },
+        {
+          "q": "Từ tiếng Anh “facade” chỉ bộ phận nào?",
+          "qEn": "What does “facade” mean?",
+          "opts": ["Cầu thang", "Mái nhà", "Mặt đứng của công trình", "Sân vườn"],
+          "optsEn": ["A staircase", "A roof", "The front of a building", "A garden"],
+          "correct": "C",
+          "explain": "Facade là mặt đứng hay mặt tiền của một công trình.",
+          "explainEn": "A facade is the front of a building."
+        }
+      ]
+    },
+    {
+      "slug": "bao-tang-lam-dong",
+      "source": "Bảo tàng tỉnh Lâm Đồng: https://baotanglamdong.com.vn/research/bao-tang-khong-gian-hoc-tap-truc-quan-ve-lich-su-van-hoa",
+      "storyVi": "Bảo tàng tỉnh Lâm Đồng là một điểm bắt đầu để tìm hiểu vùng đất qua hiện vật, hình ảnh và câu chuyện. Các chủ đề trưng bày bao gồm thiên nhiên, khảo cổ, Đà Lạt, lịch sử và văn hóa các cộng đồng trong tỉnh.\n\nTheo giới thiệu của bảo tàng, trong khuôn viên còn có cung Nam Phương Hoàng hậu và các ngôi nhà sàn giới thiệu đời sống người Mạ, Kơ Ho. Khi quan sát một hiện vật, hãy đọc chú thích và tự hỏi: vật này được ai làm, dùng trong hoàn cảnh nào và bảo tàng đã biết gì về nguồn gốc của nó?\n\nMột hiện vật không thể đại diện cho toàn bộ đời sống của một cộng đồng. Hãy xem thông tin trưng bày như điểm khởi đầu để tiếp tục lắng nghe nhiều tiếng nói và tìm hiểu thêm.",
+      "storyEn": "Lam Dong Provincial Museum is a starting point for exploring the region through objects, images and stories. Its displays include nature, archaeology, Da Lat, history and the cultures of communities in the province.\n\nThe museum also describes Nam Phuong Queen's Palace and stilt houses presenting aspects of Ma and K'Ho life in its grounds. When looking at an object, read its label and ask: who made it, how was it used, and what is known about its origin?\n\nOne object cannot represent an entire community. Treat a display as an invitation to keep learning and to listen to a range of voices.",
+      "quiz": [
+        {
+          "q": "Bảo tàng tỉnh Lâm Đồng giới thiệu những chủ đề nào?",
+          "qEn": "Which subjects are presented at Lam Dong Provincial Museum?",
+          "opts": ["Chỉ có thiên văn", "Thiên nhiên, khảo cổ và văn hóa", "Chỉ có giao thông hàng không", "Chỉ có sinh vật biển"],
+          "optsEn": ["Only astronomy", "Nature, archaeology and culture", "Only aviation", "Only marine life"],
+          "correct": "B",
+          "explain": "Các trưng bày bao gồm thiên nhiên, khảo cổ, lịch sử và văn hóa.",
+          "explainEn": "The displays include nature, archaeology, history and culture."
+        },
+        {
+          "q": "Khi xem một hiện vật, câu hỏi nào giúp hiểu bối cảnh của nó?",
+          "qEn": "Which question helps you understand an object's context?",
+          "opts": ["Ai làm và dùng hiện vật này?", "Hiện vật nào sáng bóng nhất?", "Có thể mang hiện vật về không?", "Có thể bỏ qua chú thích không?"],
+          "optsEn": ["Who made and used this object?", "Which object is shiniest?", "Can I take the object home?", "Can I ignore its label?"],
+          "correct": "A",
+          "explain": "Tác giả, người sử dụng và hoàn cảnh sử dụng giúp giải thích ý nghĩa của hiện vật.",
+          "explainEn": "Knowing who made and used an object helps explain its context."
+        }
+      ]
+    },
+    {
+      "slug": "ga-da-lat",
+      "source": "Bảo tàng tỉnh Lâm Đồng: https://baotanglamdong.com.vn/research/ga-da-lat-ga-xe-lua-doc-dao-nhat-viet-nam",
+      "storyVi": "Ga Đà Lạt được xây dựng trong giai đoạn 1932–1938 và được công nhận là di tích kiến trúc nghệ thuật cấp quốc gia năm 2001. Theo Bảo tàng tỉnh Lâm Đồng, nhà ga từng phục vụ việc đi lại, vận chuyển vật liệu và trao đổi nông sản.\n\nTừ phía trước, hãy tìm bố cục đối xứng và ba phần mái nhô cao. Bảo tàng giới thiệu hình thức này vừa gợi dãy Lang Biang vừa gợi mái nhà rông. Các ô kính màu và không gian sảnh là những chi tiết khác có thể quan sát khi tìm hiểu kiến trúc.\n\nLịch sử nhà ga còn gắn với tuyến đường sắt Phan Rang – Đà Lạt, trên đó có những đoạn dùng ray răng cưa để hỗ trợ tàu vượt dốc. Khi nhìn một hiện vật đường sắt, hãy nghĩ đến cả địa hình cao nguyên và kỹ thuật cần thiết để kết nối các vùng.",
+      "storyEn": "Da Lat railway station was built between 1932 and 1938 and recognised as a national architectural and artistic monument in 2001. Lam Dong Provincial Museum describes its role in travel, transporting building materials and exchanging agricultural produce.\n\nFrom the front, look for the symmetrical layout and three rising roof forms. The museum connects their shape with the Lang Biang mountains and the roof of a communal house. Coloured windows and the station hall offer more details to observe.\n\nThe station's history is also linked to the Phan Rang–Da Lat railway, whose steep sections used a rack rail to help trains climb. A railway object can tell a story about both highland terrain and the engineering used to connect places.",
+      "quiz": [
+        {
+          "q": "Một số đoạn tuyến Phan Rang – Đà Lạt dùng ray răng cưa để làm gì?",
+          "qEn": "Why did some sections of the Phan Rang–Da Lat railway use a rack rail?",
+          "opts": ["Để tàu vượt dốc", "Để tàu nổi trên nước", "Để thay nhà ga", "Để trang trí cửa sổ"],
+          "optsEn": ["To help trains climb steep slopes", "To make trains float", "To replace the station", "To decorate windows"],
+          "correct": "A",
+          "explain": "Bánh răng ăn khớp với ray răng cưa giúp tàu di chuyển trên đoạn dốc.",
+          "explainEn": "A gear engaging with the rack rail helps a train travel on steep sections."
+        },
+        {
+          "q": "Từ “symmetry” trong bài học có nghĩa là gì?",
+          "qEn": "What does “symmetry” mean in the lesson?",
+          "opts": ["Đường ray", "Màu kính", "Sự đối xứng", "Hành khách"],
+          "optsEn": ["A railway track", "The colour of glass", "A balanced arrangement of parts", "A passenger"],
+          "correct": "C",
+          "explain": "Symmetry nghĩa là sự đối xứng; mặt bằng nhà ga có bố cục đối xứng.",
+          "explainEn": "Symmetry describes a balanced arrangement of parts."
+        }
+      ]
+    },
+    {
+      "slug": "vu-quoc-gia-yok-don",
+      "source": "Vườn quốc gia Yok Đôn: https://yokdonnationalpark.vn/vuon-quoc-gia-yok-don.html",
+      "storyVi": "Yok Đôn là nơi có rừng khộp: kiểu rừng thưa với nhiều cây rụng lá theo mùa. Theo giới thiệu của vườn quốc gia, tán cây không khép kín cho phép ánh sáng xuống mặt đất, tạo điều kiện cho cây tái sinh và thảm cỏ phát triển.\n\nCảnh quan ở đây không chỉ có rừng khộp. Rừng thường xanh và những dải rừng ven sông suối cũng góp phần tạo nên sự đa dạng sinh cảnh. Mỗi mùa mang đến một góc nhìn khác, từ màu lá mùa khô đến sức sống khi mưa trở lại.\n\nBảo tồn không tách rời con người: cộng đồng sống quanh vườn có tri thức và sinh kế gắn với vùng đất này. Du khách có thể tìm hiểu cùng hướng dẫn viên địa phương, tuân thủ quy định bảo vệ rừng và chọn trải nghiệm tôn trọng động vật.",
+      "storyEn": "Yok Don is home to dry deciduous dipterocarp forest, known locally as rừng khộp. The national park explains that its open canopy lets light reach the ground, encouraging grass and young trees to grow.\n\nThe landscape includes more than this forest type. Evergreen forest and vegetation along waterways add to its range of habitats. The dry and rainy seasons offer different ways to observe the forest's changes.\n\nConservation also involves people: communities living around the park have knowledge and livelihoods connected to the landscape. Visitors can learn with local guides, follow forest protection rules and choose experiences that respect animals.",
+      "quiz": []
+    }
+  ]
+}

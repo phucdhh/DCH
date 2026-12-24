@@ -7,11 +7,12 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint",
+    "lint": "eslint src",
     "db:seed-admin": "node scripts/seed-admin.mjs",
     "postinstall": "prisma generate"
   },
   "dependencies": {
+    "@google/model-viewer": "^4.4.0",
     "@prisma/client": "^6.5.0",
     "maplibre-gl": "^6.23.1",
     "next": "^15.5.0",

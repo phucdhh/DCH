@@ -13,9 +13,11 @@ WorkingDirectory=/opt/dch/.next/standalone
 Environment=NODE_ENV=production
 Environment=PORT=3000
 Environment=HOSTNAME=127.0.0.1
+# Origin công khai, dùng khi Cloudflare Tunnel đổi Host sang localhost.
+Environment=PUBLIC_SITE_URL=https://dch.pedu.vn
 # Thư mục lưu ảnh upload (tạo sẵn: sudo mkdir -p /var/dch/media && sudo chown dch:dch /var/dch/media)
 Environment=MEDIA_DIR=/var/dch/media
-# DATABASE_URL nằm ở /etc/dch/db-secrets (chmod 600, không commit vào git)
+# DATABASE_URL và SESSION_SECRET nằm ở /etc/dch/db-secrets (chmod 600, không commit vào git).
 EnvironmentFile=/etc/dch/db-secrets
 ExecStart=/usr/bin/node server.js
 Restart=on-failure

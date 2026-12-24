@@ -3,6 +3,7 @@
 //   ssh -f -N -L 18787:127.0.0.1:8787 m2pro@m2pro.pedu.vn
 //   HEYTTS_API_KEY=*** node scripts/gen-lesson-audio.mjs
 // Đầu vào: scripts/audio-tasks.json — [{ id, slug, track, text }]
+// Thêm --examples để sinh câu mẫu từ seed/tay-nguyen-lesson-enrichment.json.
 // Đầu ra: out/audio/<track…>.opus + <…>.vtt  (rsync out/audio/ sang /var/dch/media/)
 import { execFileSync } from "node:child_process";
 import { mkdirSync, writeFileSync } from "node:fs";
@@ -22,9 +23,20 @@ if (!KEY) {
 const VOICES = ["bf_emma", "af_sky", "bm_daniel"];
 const SPEED = 0.95;
 
-const tasks = JSON.parse(
-  (await import("node:fs")).readFileSync(join(ROOT, "audio-tasks.json"), "utf8"),
-);
+const { readFileSync } = await import("node:fs");
+const examplesMode = process.argv.includes("--examples");
+const tasks = examplesMode
+  ? Object.entries(
+      JSON.parse(
+        readFileSync(join(ROOT, "seed/tay-nguyen-lesson-enrichment.json"), "utf8"),
+      ).listeningExamples,
+    ).flatMap(([slug, examples]) =>
+      Object.values(examples).map((text, index) => ({
+        track: `lesson-audio/examples-v1/${slug}/${index + 1}.opus`,
+        text,
+      })),
+    )
+  : JSON.parse(readFileSync(join(ROOT, "audio-tasks.json"), "utf8"));
 
 const fmt = (sec) => {
   const h = Math.floor(sec / 3600);
@@ -53,15 +65,20 @@ for (const [i, task] of tasks.entries()) {
   }
   const buf = Buffer.from(await res.arrayBuffer());
   writeFileSync(opusPath, buf);
+  if (examplesMode) {
+    execFileSync("ffmpeg", [
+      "-v", "error", "-y", "-i", opusPath,
+      "-codec:a", "libmp3lame", "-b:a", "64k",
+      opusPath.replace(/\.opus$/, ".mp3"),
+    ]);
+  }
   // Phụ đề một cue phủ toàn bộ thời lượng audio.
-  const tmp = join(OUT, ".tmp.opus");
-  writeFileSync(tmp, buf);
   const dur = Number(
     execFileSync("ffprobe", [
       "-v", "error",
       "-show_entries", "format=duration",
       "-of", "default=noprint_wrappers=1:nokey=1",
-      tmp,
+      opusPath,
     ]).toString().trim(),
   );
   writeFileSync(

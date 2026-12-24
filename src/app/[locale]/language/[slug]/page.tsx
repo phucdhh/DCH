@@ -6,6 +6,7 @@ import type { Metadata } from "next";
 import QuizBlock from "@/components/QuizBlock";
 import ListeningBlock from "@/components/ListeningBlock";
 import { getPublishedLesson } from "@/lib/lessons";
+import { exampleAudioPath } from "@/lib/listening-audio";
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
 
@@ -160,8 +161,16 @@ export default async function LessonDetailPage({ params }: Props) {
 
       <ListeningBlock
         items={lesson.vocab
-          .filter((v) => v.example)
-          .map((v, i) => ({ id: `v${i}`, en: v.example as string, vi: v.exampleVi }))}
+          .flatMap((v, i) => {
+            if (!v.example) return [];
+            const audioPath = exampleAudioPath(lesson.slug, v.termEn, v.example);
+            return [{
+              id: `v${i}`,
+              en: v.example,
+              vi: audioPath ? null : v.exampleVi,
+              audioPath,
+            }];
+          })}
         labels={{
           title: p.listeningTitle,
           repeat: p.listeningRepeat,
@@ -174,6 +183,7 @@ export default async function LessonDetailPage({ params }: Props) {
           correct: p.quizCorrect,
           wrong: p.quizWrong,
           unsupported: p.listeningUnsupported,
+          audioError: p.listeningAudioError,
         }}
       />
 

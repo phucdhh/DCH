@@ -39,7 +39,7 @@ export default async function HomePage({
   const [heritageCount, lessonCount, artifactCount] = await Promise.all([
     prisma.place.count({ where: { status: "published" } }),
     prisma.lesson.count({ where: { status: "published" } }),
-    prisma.artifact.count(),
+    prisma.artifact.count({ where: { status: "published" } }),
   ]);
   const liveCounts = [heritageCount, lessonCount, artifactCount];
   const stats = t.stats.map((s, i) => ({
