@@ -89,6 +89,9 @@
         "Nghề thủ công",
         "Văn học"
       ],
+      "modelCategory": "Mô hình 3D",
+      "modelsEmpty": "Chưa có mô hình 3D nào trong thư viện.",
+      "modelExperienceLink": "Trải nghiệm mô hình",
       "empty": "Chưa có địa điểm nào được xuất bản.",
       "mapTitle": "Bản đồ di sản",
       "mapListTitle": "Danh sách di sản",
@@ -224,6 +227,7 @@
       "loadingModel": "Đang tải mô hình 3D…",
       "modelError": "Không tải được mô hình 3D. Hãy thử lại hoặc kiểm tra hỗ trợ WebGL của trình duyệt.",
       "retryModel": "Thử tải lại",
+      "closeModel": "Đóng mô hình",
       "mapTitle": "Bản đồ di sản",
       "soundTitle": "Phòng âm thanh di sản",
       "soundDesc": "Nhấn phát để nghe âm mẫu nhạc cụ và diễn xướng Tây Nguyên; nguồn và giấy phép ghi chú dưới từng thẻ.",

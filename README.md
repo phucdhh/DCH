@@ -56,10 +56,13 @@
 |---|---|
 | 🗺️ Bản đồ số | Bản đồ không gian văn hoá Tây Nguyên |
 | 🔭 Tham quan 360° | Xem các địa điểm với góc nhìn toàn cảnh |
+| 🧊 Mô hình 3D | Xoay và khám phá mô hình số của di sản Tây Nguyên |
 | 🏺 Hiện vật | Thư viện hình ảnh hiện vật |
 | 🎵 Âm nhạc và nhạc cụ | Nghe và tìm hiểu nhạc cụ, nghệ thuật diễn xướng |
 | 🎮 Trò chơi tương tác | Học mà chơi, chơi mà học |
 | 🇬🇧 Học tiếng Anh | Học qua nội dung văn hoá bản địa |
+
+Mô hình 3D được phát hiện tự động từ `media/3D_models` (kể cả thư mục con); trình xem hỗ trợ `.glb`, `.gltf`, `.dae` và `.stl`. Với `.gltf` hoặc `.dae`, hãy giữ các tệp phụ thuộc như texture bên cạnh mô hình. Ảnh đại diện WebP đặt cạnh mô hình, thêm `.webp` vào tên tệp (ví dụ `model.glb.webp`); nếu chưa có ảnh, trang dùng hình thay thế.
 
 ## 6. Công nghệ
 

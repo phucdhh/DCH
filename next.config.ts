@@ -10,6 +10,7 @@ const nextConfig: NextConfig = {
       "./node_modules/.prisma/client/**/*",
       "./node_modules/sharp/**/*",
       "./node_modules/@img/**/*",
+      "./node_modules/maplibre-gl/dist/maplibre-gl-worker.mjs",
     ],
   },
 };

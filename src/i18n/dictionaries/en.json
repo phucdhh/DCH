@@ -89,6 +89,9 @@
         "Crafts",
         "Literature"
       ],
+      "modelCategory": "3D Models",
+      "modelsEmpty": "There are no 3D models in the library yet.",
+      "modelExperienceLink": "Experience this model",
       "empty": "No places have been published yet.",
       "mapTitle": "Heritage map",
       "mapListTitle": "Heritage list",
@@ -224,6 +227,7 @@
       "loadingModel": "Loading the 3D model…",
       "modelError": "The 3D model could not be loaded. Try again or check your browser's WebGL support.",
       "retryModel": "Try again",
+      "closeModel": "Close model",
       "mapTitle": "Heritage map",
       "soundTitle": "Heritage sound room",
       "soundDesc": "Press play for instrument and performance samples; source and license are noted under each card.",

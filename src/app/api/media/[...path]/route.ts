@@ -16,6 +16,9 @@ const CONTENT_TYPES: Record<string, string> = {
   ".wav": "audio/wav",
   ".mp4": "video/mp4",
   ".glb": "model/gltf-binary",
+  ".gltf": "model/gltf+json",
+  ".dae": "model/vnd.collada+xml",
+  ".stl": "model/stl",
 };
 
 // Phục vụ file media đã xử lý từ MEDIA_DIR (cache bất biến vì tên file có uuid).
@@ -35,7 +38,9 @@ export async function GET(
     return new NextResponse(data, {
       headers: {
         "Content-Type": CONTENT_TYPES[ext] ?? "application/octet-stream",
-        "Cache-Control": "public, max-age=31536000, immutable",
+        "Cache-Control": relative.startsWith("3D_models/")
+          ? "public, max-age=3600"
+          : "public, max-age=31536000, immutable",
       },
     });
   } catch {

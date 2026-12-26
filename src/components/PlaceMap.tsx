@@ -6,6 +6,7 @@ import {
   Marker,
   Popup,
   NavigationControl,
+  setWorkerUrl,
 } from "maplibre-gl";
 import type { Map as MapLibreMapType } from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
@@ -40,6 +41,7 @@ export default function PlaceMap({
 
   useEffect(() => {
     if (!containerRef.current || mapRef.current) return;
+    setWorkerUrl("/api/map-worker");
     const map = new MapLibreMap({
       container: containerRef.current,
       style: {

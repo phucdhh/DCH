@@ -6,9 +6,11 @@ import HeritageMapPicker from "@/components/HeritageMapPicker";
 import AudioPlayer from "@/components/AudioPlayer";
 import HeritageGame from "@/components/HeritageGame";
 import ModelViewer from "@/components/ModelViewer";
+import HeritageModelViewer from "@/components/HeritageModelViewer";
 import { listPublishedPlaces } from "@/lib/places";
 import { listInstruments, listPerformances } from "@/lib/music";
 import { listGameQuestions } from "@/lib/lessons";
+import { listHeritageModels } from "@/lib/heritage-models";
 
 // Không gian trải nghiệm số: bản đồ di sản,
 // phòng âm thanh di sản (nhạc cụ) và diễn xướng.
@@ -21,11 +23,12 @@ export default async function ExperiencePage({
   if (!isLocale(locale)) notFound();
   const dict = await getDictionary(locale);
   const p = dict.pages.experience;
-  const [places, instruments, performances, gameQuestions] = await Promise.all([
+  const [places, instruments, performances, gameQuestions, models] = await Promise.all([
     listPublishedPlaces(locale),
     listInstruments(locale),
     listPerformances(locale),
     listGameQuestions(locale, 10),
+    listHeritageModels(locale),
   ]);
   const pickerPlaces = places.map((pl) => ({
     slug: pl.slug,
@@ -43,6 +46,30 @@ export default async function ExperiencePage({
       <section id="3d" className="mx-auto max-w-6xl px-4 py-10">
         <h2 className="text-lg font-bold text-forest-900">{p.modelTitle}</h2>
         <p className="mt-1 max-w-3xl text-sm text-stone-600">{p.modelDesc}</p>
+        {models.length > 0 ? (
+          <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {models.map((model) => (
+              <article
+                id={`model-${model.slug}`}
+                key={model.slug}
+                className="scroll-mt-24 rounded-2xl border border-sage-200 bg-white p-4 shadow-sm"
+              >
+                <h3 className="text-base font-bold text-forest-900">{model.name}</h3>
+                <p className="mt-2 text-sm text-stone-600">{model.description}</p>
+                <HeritageModelViewer
+                  src={model.src}
+                  alt={model.name}
+                  thumbnail={model.thumbnail}
+                  loadLabel={p.loadModel}
+                  loadingLabel={p.loadingModel}
+                  errorLabel={p.modelError}
+                  retryLabel={p.retryModel}
+                  closeLabel={p.closeModel}
+                />
+              </article>
+            ))}
+          </div>
+        ) : null}
         <article className="mt-6 max-w-3xl rounded-2xl border border-sage-200 bg-white p-4 shadow-sm">
           <h3 className="text-base font-bold text-forest-900">{p.coffeeModelTitle}</h3>
           <p className="mt-2 text-sm text-stone-600">{p.coffeeModelDesc}</p>
